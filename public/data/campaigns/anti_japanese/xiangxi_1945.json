@@ -1,0 +1,897 @@
+{
+  "category": "anti_japanese",
+  "id": "xiangxi_1945",
+  "title": "1945 战略反攻与湘西会战",
+  "subtitle": "从雪峰山阻击到南京受降",
+  "dateRange": "1945.04 – 09",
+  "locationCoord": [
+    109.68,
+    27.443
+  ],
+  "summary": "日军试图摧毁湘西芷江机场。中国军队依靠雪峰山防线阻止日军西进，随后在广西等地反攻。兵力仅指湘西会战，采用国家档案局专题口径。",
+  "outcome": "日军在湘西退回原阵地。中国军队收复柳州、桂林。日本宣布投降后，先在芷江洽降，随后在南京举行中国战区受降仪式。",
+  "factions": {
+    "b": {
+      "name": "中国第四方面军等",
+      "shortName": "中国军队",
+      "commanders": [
+        "何应钦",
+        "王耀武"
+      ],
+      "initialStrength": "湘西约 11 万人",
+      "strengthNumber": 110000,
+      "color": "#2563EB"
+    },
+    "r": {
+      "name": "八路军、新四军",
+      "shortName": "敌后部队",
+      "commanders": [
+        "朱德",
+        "彭德怀"
+      ],
+      "initialStrength": "分区反攻",
+      "color": "#E11D48"
+    },
+    "j": {
+      "name": "侵华日军",
+      "shortName": "日军",
+      "commanders": [
+        "板西一良",
+        "冈村宁次"
+      ],
+      "initialStrength": "湘西约 8 万人",
+      "strengthNumber": 80000,
+      "color": "#D97706"
+    }
+  },
+  "keyLocations": [
+    {
+      "id": "loc-1",
+      "name": "芷江",
+      "coord": [
+        109.68,
+        27.443
+      ],
+      "importance": "major",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-2",
+      "name": "怀化",
+      "coord": [
+        109.97,
+        27.55
+      ],
+      "importance": "minor",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-3",
+      "name": "江口",
+      "coord": [
+        110.49,
+        27.12
+      ],
+      "importance": "minor",
+      "initialController": "b",
+      "modernNote": "今湖南洞口江口镇一带"
+    },
+    {
+      "id": "loc-4",
+      "name": "洞口",
+      "coord": [
+        110.57,
+        27.06
+      ],
+      "importance": "minor",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-5",
+      "name": "邵阳",
+      "coord": [
+        111.47,
+        27.24
+      ],
+      "importance": "minor",
+      "initialController": "j"
+    },
+    {
+      "id": "loc-6",
+      "name": "武冈",
+      "coord": [
+        110.63,
+        26.73
+      ],
+      "importance": "minor",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-7",
+      "name": "桂林",
+      "coord": [
+        110.28,
+        25.27
+      ],
+      "importance": "major",
+      "initialController": "j"
+    },
+    {
+      "id": "loc-8",
+      "name": "柳州",
+      "coord": [
+        109.42,
+        24.32
+      ],
+      "importance": "major",
+      "initialController": "j"
+    },
+    {
+      "id": "loc-9",
+      "name": "南京",
+      "coord": [
+        118.79,
+        32.06
+      ],
+      "importance": "major",
+      "initialController": "j"
+    }
+  ],
+  "phases": [
+    {
+      "id": "phase-1",
+      "index": 1,
+      "title": "保卫芷江机场",
+      "dateLabel": "1945.04.09 – 05 上旬",
+      "narrative": "日军第二十军从邵阳等地分路西进，目标是芷江机场。中国军队依托雪峰山各隘口组织阻击，迫使日军在狭窄山道分散兵力。",
+      "highlights": [
+        "正面依托山口阻击",
+        "两翼保留预备队"
+      ],
+      "durationMs": 16800,
+      "movements": [
+        {
+          "id": "m-1-1",
+          "factionId": "j",
+          "unitLabel": "第二十军",
+          "type": "advance",
+          "path": [
+            [
+              111.47,
+              27.24
+            ],
+            [
+              111.03,
+              27.1
+            ],
+            [
+              110.57,
+              27.06
+            ],
+            [
+              110.49,
+              27.12
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.0,
+          "endRatio": 0.7,
+          "width": 3
+        },
+        {
+          "id": "m-1-2",
+          "factionId": "j",
+          "unitLabel": "日军南翼",
+          "type": "flank",
+          "path": [
+            [
+              111.53,
+              26.61
+            ],
+            [
+              110.63,
+              26.73
+            ],
+            [
+              110.55,
+              26.88
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.1,
+          "endRatio": 0.76,
+          "width": 1
+        },
+        {
+          "id": "m-1-3",
+          "factionId": "b",
+          "unitLabel": "守军增援",
+          "type": "advance",
+          "path": [
+            [
+              109.68,
+              27.443
+            ],
+            [
+              109.97,
+              27.55
+            ],
+            [
+              110.28,
+              27.25
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.2,
+          "endRatio": 0.82,
+          "width": 2
+        }
+      ],
+      "frontlines": [
+        {
+          "id": "f-1-1",
+          "factionId": "b",
+          "label": "雪峰山防线",
+          "line": [
+            [
+              110.58,
+              27.59
+            ],
+            [
+              110.42,
+              27.32
+            ],
+            [
+              110.43,
+              27.08
+            ],
+            [
+              110.32,
+              26.81
+            ]
+          ],
+          "style": "defense"
+        }
+      ],
+      "encirclements": [],
+      "controlChanges": [],
+      "annotations": [],
+      "camera": {
+        "center": [
+          110.605,
+          27.1
+        ],
+        "zoom": 8.06,
+        "bounds": [
+          [
+            109.421,
+            26.4238
+          ],
+          [
+            111.789,
+            27.7762
+          ]
+        ]
+      },
+      "commentary": [
+        {
+          "at": 0,
+          "text": "日军从邵阳等地向西出发，要穿过雪峰山，摧毁芷江机场。",
+          "locations": [
+            "loc-5",
+            "loc-1"
+          ]
+        },
+        {
+          "at": 0.32,
+          "text": "中国守军扼住沿途山口，同时把预备队留在防线两翼。",
+          "locations": []
+        },
+        {
+          "at": 0.65,
+          "text": "狭窄的山道迫使日军分散推进，难以集中兵力闯过隘口。",
+          "locations": []
+        }
+      ]
+    },
+    {
+      "id": "phase-2",
+      "index": 2,
+      "title": "雪峰山东麓反击",
+      "dateLabel": "1945.05 – 06.07",
+      "narrative": "中国军队沿山间道路迂回，配合正面反击，切断部分日军补给线。日军在江口、青岩等地受挫，撤回邵阳方向。",
+      "highlights": [
+        "由隘口防御转入反攻",
+        "侧击突出在前的日军"
+      ],
+      "durationMs": 16800,
+      "movements": [
+        {
+          "id": "m-2-1",
+          "factionId": "b",
+          "unitLabel": "第四方面军右翼",
+          "type": "flank",
+          "path": [
+            [
+              110.25,
+              26.69
+            ],
+            [
+              110.46,
+              26.87
+            ],
+            [
+              110.64,
+              27.04
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.0,
+          "endRatio": 0.7,
+          "width": 1
+        },
+        {
+          "id": "m-2-2",
+          "factionId": "b",
+          "unitLabel": "正面部队",
+          "type": "advance",
+          "path": [
+            [
+              110.2,
+              27.29
+            ],
+            [
+              110.49,
+              27.12
+            ],
+            [
+              110.57,
+              27.06
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.1,
+          "endRatio": 0.76,
+          "width": 2
+        },
+        {
+          "id": "m-2-3",
+          "factionId": "j",
+          "unitLabel": "第二十军",
+          "type": "retreat",
+          "path": [
+            [
+              110.58,
+              27.09
+            ],
+            [
+              110.97,
+              27.19
+            ],
+            [
+              111.47,
+              27.24
+            ]
+          ],
+          "smooth": false,
+          "startRatio": 0.56,
+          "endRatio": 1.0,
+          "width": 1
+        }
+      ],
+      "frontlines": [],
+      "encirclements": [
+        {
+          "id": "e-2-1",
+          "attackerFactionId": "b",
+          "trappedFactionId": "j",
+          "label": "江口地区反击",
+          "center": [
+            110.49,
+            27.12
+          ],
+          "polygon": [
+            [
+              110.6088,
+              27.12
+            ],
+            [
+              110.60933,
+              27.13361
+            ],
+            [
+              110.60468,
+              27.14683
+            ],
+            [
+              110.59615,
+              27.15894
+            ],
+            [
+              110.58528,
+              27.16984
+            ],
+            [
+              110.57287,
+              27.17967
+            ],
+            [
+              110.55885,
+              27.18823
+            ],
+            [
+              110.54294,
+              27.1948
+            ],
+            [
+              110.52546,
+              27.19857
+            ],
+            [
+              110.50745,
+              27.19932
+            ],
+            [
+              110.49,
+              27.19783
+            ],
+            [
+              110.47339,
+              27.1955
+            ],
+            [
+              110.45689,
+              27.19337
+            ],
+            [
+              110.4395,
+              27.19136
+            ],
+            [
+              110.42115,
+              27.18823
+            ],
+            [
+              110.40334,
+              27.1824
+            ],
+            [
+              110.38858,
+              27.17305
+            ],
+            [
+              110.37907,
+              27.1607
+            ],
+            [
+              110.37532,
+              27.14683
+            ],
+            [
+              110.37597,
+              27.133
+            ],
+            [
+              110.37879,
+              27.12
+            ],
+            [
+              110.38216,
+              27.1077
+            ],
+            [
+              110.38594,
+              27.09566
+            ],
+            [
+              110.39122,
+              27.08376
+            ],
+            [
+              110.3992,
+              27.0725
+            ],
+            [
+              110.41024,
+              27.06257
+            ],
+            [
+              110.42366,
+              27.05426
+            ],
+            [
+              110.43852,
+              27.04725
+            ],
+            [
+              110.45438,
+              27.04107
+            ],
+            [
+              110.47147,
+              27.03576
+            ],
+            [
+              110.49,
+              27.03223
+            ],
+            [
+              110.50937,
+              27.03194
+            ],
+            [
+              110.52796,
+              27.03588
+            ],
+            [
+              110.54392,
+              27.04381
+            ],
+            [
+              110.55634,
+              27.05426
+            ],
+            [
+              110.56597,
+              27.0653
+            ],
+            [
+              110.57466,
+              27.07571
+            ],
+            [
+              110.584,
+              27.08551
+            ],
+            [
+              110.59406,
+              27.09566
+            ],
+            [
+              110.60314,
+              27.1071
+            ],
+            [
+              110.6088,
+              27.12
+            ]
+          ],
+          "appearAtRatio": 0.41
+        }
+      ],
+      "controlChanges": [],
+      "annotations": [
+        {
+          "coord": [
+            110.38,
+            27.28
+          ],
+          "text": "雪峰山大捷",
+          "type": "victory"
+        }
+      ],
+      "camera": {
+        "center": [
+          110.835,
+          26.99
+        ],
+        "zoom": 8.6,
+        "bounds": [
+          [
+            110.0222,
+            26.576
+          ],
+          [
+            111.6478,
+            27.404
+          ]
+        ]
+      },
+      "commentary": [
+        {
+          "at": 0,
+          "text": "雪峰山东麓，中国军队从山口防御转入反击，先沿山路绕向侧面。",
+          "locations": []
+        },
+        {
+          "at": 0.32,
+          "text": "正面部队从江口向洞口反击，配合侧翼切断部分日军的补给线。",
+          "locations": [
+            "loc-3",
+            "loc-4"
+          ]
+        },
+        {
+          "at": 0.65,
+          "text": "日军在江口、青岩一带受挫，沿来路向邵阳方向撤退。",
+          "locations": [
+            "loc-3",
+            "loc-5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phase-3",
+      "index": 3,
+      "title": "桂柳反攻",
+      "dateLabel": "1945.06 – 07",
+      "narrative": "中国军队向广西中部推进，收复柳州后沿湘桂铁路追击。七月底，桂林重回中国军队控制。",
+      "highlights": [
+        "收复柳州交通枢纽",
+        "沿铁路向桂林推进"
+      ],
+      "durationMs": 16800,
+      "movements": [
+        {
+          "id": "m-3-1",
+          "factionId": "b",
+          "unitLabel": "中国军队",
+          "type": "advance",
+          "path": [
+            [
+              108.32,
+              22.82
+            ],
+            [
+              109.22,
+              23.73
+            ],
+            [
+              109.42,
+              24.32
+            ],
+            [
+              110.0,
+              24.99
+            ],
+            [
+              110.28,
+              25.27
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.0,
+          "endRatio": 0.7,
+          "width": 2
+        },
+        {
+          "id": "m-3-2",
+          "factionId": "j",
+          "unitLabel": "日军",
+          "type": "retreat",
+          "path": [
+            [
+              109.42,
+              24.32
+            ],
+            [
+              110.18,
+              24.87
+            ],
+            [
+              110.28,
+              25.27
+            ],
+            [
+              110.9,
+              25.94
+            ]
+          ],
+          "smooth": false,
+          "startRatio": 0.1,
+          "endRatio": 0.76,
+          "width": 1
+        }
+      ],
+      "frontlines": [],
+      "encirclements": [],
+      "controlChanges": [
+        {
+          "locationId": "loc-8",
+          "newController": "b",
+          "triggerAtRatio": 0.37,
+          "eventNote": "6月收复柳州"
+        },
+        {
+          "locationId": "loc-7",
+          "newController": "b",
+          "triggerAtRatio": 0.82,
+          "eventNote": "7月收复桂林"
+        }
+      ],
+      "annotations": [],
+      "camera": {
+        "center": [
+          109.61,
+          24.38
+        ],
+        "zoom": 6.53,
+        "bounds": [
+          [
+            107.72463,
+            22.2272
+          ],
+          [
+            111.49537,
+            26.5328
+          ]
+        ]
+      },
+      "commentary": [
+        {
+          "at": 0,
+          "text": "战场转到广西中部，中国军队向交通枢纽柳州发起反攻。",
+          "locations": [
+            "loc-8"
+          ]
+        },
+        {
+          "at": 0.32,
+          "text": "柳州收复后，中国军队沿湘桂铁路追击，向桂林方向推进。",
+          "locations": [
+            "loc-8",
+            "loc-7"
+          ]
+        },
+        {
+          "at": 0.65,
+          "text": "到七月底，桂林也已收复，湘桂铁路上的两座重镇重新易手。",
+          "locations": [
+            "loc-7"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phase-4",
+      "index": 4,
+      "title": "敌后反攻与受降",
+      "dateLabel": "1945.08 – 09.09",
+      "narrative": "八路军、新四军等向日伪据点发起反攻。8 月 15 日日本宣布投降，21 日在芷江开始洽降。9 月 9 日，何应钦在南京接受冈村宁次递交的投降书。",
+      "highlights": [
+        "华北、华中敌后反攻",
+        "芷江洽降和南京签字"
+      ],
+      "durationMs": 16800,
+      "movements": [
+        {
+          "id": "m-4-1",
+          "factionId": "r",
+          "unitLabel": "华北敌后部队",
+          "type": "advance",
+          "path": [
+            [
+              113.63,
+              37.21
+            ],
+            [
+              114.07,
+              37.78
+            ],
+            [
+              114.49,
+              38.0
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.0,
+          "endRatio": 0.7,
+          "width": 2
+        },
+        {
+          "id": "m-4-2",
+          "factionId": "r",
+          "unitLabel": "新四军",
+          "type": "advance",
+          "path": [
+            [
+              120.19,
+              33.41
+            ],
+            [
+              119.56,
+              32.52
+            ],
+            [
+              119.0,
+              32.25
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.1,
+          "endRatio": 0.76,
+          "width": 2
+        }
+      ],
+      "frontlines": [],
+      "encirclements": [],
+      "controlChanges": [
+        {
+          "locationId": "loc-9",
+          "newController": "b",
+          "triggerAtRatio": 0.94,
+          "eventNote": "9月9日中国战区受降"
+        }
+      ],
+      "annotations": [
+        {
+          "coord": [
+            109.68,
+            27.443
+          ],
+          "text": "8月21日洽降",
+          "type": "note"
+        },
+        {
+          "coord": [
+            118.8,
+            31.15
+          ],
+          "text": "南京受降",
+          "type": "victory"
+        }
+      ],
+      "camera": {
+        "center": [
+          114.935,
+          32.7215
+        ],
+        "zoom": 4.65,
+        "bounds": [
+          [
+            108.02841,
+            25.43717
+          ],
+          [
+            121.84159,
+            40.00583
+          ]
+        ]
+      },
+      "commentary": [
+        {
+          "at": 0,
+          "text": "华北的八路军开始反攻，向日军和伪军占据的据点推进。",
+          "locations": []
+        },
+        {
+          "at": 0.32,
+          "text": "新四军也在华中出击，日本宣布投降后，双方在芷江洽降。",
+          "locations": [
+            "loc-1"
+          ]
+        },
+        {
+          "at": 0.65,
+          "text": "南京受降仪式上，何应钦接过冈村宁次递交的投降书。",
+          "locations": [
+            "loc-9"
+          ]
+        }
+      ]
+    }
+  ],
+  "dynastyId": "republic-prewar",
+  "defaultOverlay": {
+    "showRailways": true,
+    "showModernBorders": false
+  },
+  "overviewCamera": {
+    "center": [
+      114.255,
+      30.41
+    ],
+    "zoom": 4.17,
+    "bounds": [
+      [
+        104.56712,
+        19.9358
+      ],
+      [
+        123.94288,
+        40.8842
+      ]
+    ]
+  }
+}

@@ -1,0 +1,1009 @@
+{
+  "category": "ancient",
+  "id": "yuefei_1140",
+  "title": "岳飞北伐",
+  "subtitle": "绍兴十年郾城、颍昌之战",
+  "dateRange": "南宋绍兴十年（1140）",
+  "locationCoord": [
+    113.984,
+    33.587
+  ],
+  "summary": "本场取绍兴十年岳飞北伐。完颜宗弼率金军南下，宋军在数条战线上反击。岳飞派诸将分路进入河南，自己的兵力则集中在郾城一带。",
+  "outcome": "宋军在郾城、颍昌击退金军，随后奉诏班师。颍昌、蔡州、郑州等地又为金军控制。本场依据《宋史》本纪安排回师，不绘有争议的朱仙镇决战。",
+  "factions": {
+    "g": {
+      "name": "南宋岳家军",
+      "shortName": "宋军",
+      "commanders": [
+        "岳飞",
+        "岳云",
+        "王贵",
+        "张宪",
+        "杨再兴"
+      ],
+      "initialStrength": "背嵬、游奕等部",
+      "color": "#21B7A3"
+    },
+    "o": {
+      "name": "金军",
+      "shortName": "金军",
+      "commanders": [
+        "完颜宗弼",
+        "韩常"
+      ],
+      "initialStrength": "骑兵及步军各部",
+      "color": "#EAAC42"
+    }
+  },
+  "keyLocations": [
+    {
+      "id": "loc-1",
+      "name": "襄阳",
+      "coord": [
+        112.146,
+        32.011
+      ],
+      "importance": "major",
+      "initialController": "g",
+      "modernNote": "今湖北襄阳"
+    },
+    {
+      "id": "loc-2",
+      "name": "唐州",
+      "coord": [
+        112.83,
+        32.7
+      ],
+      "importance": "minor",
+      "initialController": "g",
+      "modernNote": "今河南唐河"
+    },
+    {
+      "id": "loc-3",
+      "name": "蔡州",
+      "coord": [
+        114.35,
+        33.0
+      ],
+      "importance": "major",
+      "initialController": "o",
+      "modernNote": "今河南汝南"
+    },
+    {
+      "id": "loc-4",
+      "name": "郾城",
+      "coord": [
+        113.984,
+        33.587
+      ],
+      "importance": "major",
+      "initialController": "o",
+      "modernNote": "今河南漯河郾城区一带"
+    },
+    {
+      "id": "loc-5",
+      "name": "颍昌",
+      "coord": [
+        113.825,
+        34.025
+      ],
+      "importance": "major",
+      "initialController": "o",
+      "modernNote": "今河南许昌"
+    },
+    {
+      "id": "loc-6",
+      "name": "郑州",
+      "coord": [
+        113.67,
+        34.75
+      ],
+      "importance": "major",
+      "initialController": "o"
+    },
+    {
+      "id": "loc-7",
+      "name": "汴京",
+      "coord": [
+        114.34,
+        34.8
+      ],
+      "importance": "minor",
+      "initialController": "o",
+      "modernNote": "今河南开封"
+    },
+    {
+      "id": "loc-8",
+      "name": "临颍",
+      "coord": [
+        113.939,
+        33.81
+      ],
+      "importance": "major",
+      "initialController": "o",
+      "modernNote": "今河南临颍县一带"
+    },
+    {
+      "id": "loc-9",
+      "name": "小商桥",
+      "coord": [
+        113.966,
+        33.71
+      ],
+      "importance": "major",
+      "initialController": "neutral",
+      "modernNote": "今河南漯河商桥镇一带"
+    },
+    {
+      "id": "loc-10",
+      "name": "颍昌西郊",
+      "coord": [
+        113.78,
+        34.015
+      ],
+      "importance": "minor",
+      "initialController": "neutral",
+      "modernNote": "城西战场示意"
+    }
+  ],
+  "phases": [
+    {
+      "id": "phase-1",
+      "index": 1,
+      "title": "分路进军河南",
+      "dateLabel": "绍兴十年夏",
+      "narrative": "岳飞以襄阳等地为后方，分遣各部向河南推进。宋军相继收复蔡州、颍昌等处，部分兵力继续向北。岳飞驻在郾城，协调各路行动。",
+      "highlights": [
+        "分兵夺取河南各州府",
+        "郾城与颍昌互为策应"
+      ],
+      "durationMs": 16800,
+      "movements": [
+        {
+          "id": "m-1-1",
+          "factionId": "g",
+          "unitLabel": "岳飞所部",
+          "type": "advance",
+          "path": [
+            [
+              112.146,
+              32.011
+            ],
+            [
+              112.83,
+              32.7
+            ],
+            [
+              113.432,
+              33.062
+            ],
+            [
+              113.984,
+              33.587
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.0,
+          "endRatio": 0.77,
+          "width": 3,
+          "commander": "岳飞"
+        },
+        {
+          "id": "m-1-2",
+          "factionId": "g",
+          "unitLabel": "东路部队",
+          "type": "flank",
+          "path": [
+            [
+              113.539,
+              32.276
+            ],
+            [
+              114.133,
+              32.612
+            ],
+            [
+              114.35,
+              33.0
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.14,
+          "endRatio": 0.45,
+          "width": 2
+        },
+        {
+          "id": "m-1-3",
+          "factionId": "g",
+          "unitLabel": "颍昌方向",
+          "type": "advance",
+          "path": [
+            [
+              113.042,
+              33.003
+            ],
+            [
+              113.461,
+              33.644
+            ],
+            [
+              113.825,
+              34.025
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.22,
+          "endRatio": 0.6,
+          "width": 2
+        },
+        {
+          "id": "m-1-4",
+          "factionId": "g",
+          "unitLabel": "北进部队",
+          "type": "flank",
+          "path": [
+            [
+              113.825,
+              34.025
+            ],
+            [
+              113.714,
+              34.391
+            ],
+            [
+              113.67,
+              34.75
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.54,
+          "endRatio": 0.94,
+          "width": 1
+        }
+      ],
+      "frontlines": [],
+      "encirclements": [],
+      "controlChanges": [
+        {
+          "locationId": "loc-3",
+          "newController": "g",
+          "triggerAtRatio": 0.44,
+          "eventNote": "宋军收复蔡州"
+        },
+        {
+          "locationId": "loc-5",
+          "newController": "g",
+          "triggerAtRatio": 0.6,
+          "eventNote": "宋军收复颍昌"
+        },
+        {
+          "locationId": "loc-4",
+          "newController": "g",
+          "triggerAtRatio": 0.77,
+          "eventNote": "岳飞进驻郾城"
+        },
+        {
+          "locationId": "loc-6",
+          "newController": "g",
+          "triggerAtRatio": 0.94,
+          "eventNote": "宋军进入郑州"
+        }
+      ],
+      "annotations": [],
+      "camera": {
+        "center": [
+          113.248,
+          33.3805
+        ],
+        "zoom": 6.59,
+        "bounds": [
+          [
+            111.44263,
+            31.49059
+          ],
+          [
+            115.05337,
+            35.27041
+          ]
+        ]
+      },
+      "commentary": [
+        {
+          "at": 0,
+          "text": "宋军以襄阳一线为后方，分路进入河南。",
+          "locations": [
+            "loc-1"
+          ]
+        },
+        {
+          "at": 0.32,
+          "text": "东侧部队收复蔡州，另一路向颍昌推进。",
+          "locations": [
+            "loc-3",
+            "loc-5"
+          ]
+        },
+        {
+          "at": 0.65,
+          "text": "前锋进至郑州，岳飞驻在郾城，各部之间相距渐远。",
+          "locations": [
+            "loc-6",
+            "loc-4"
+          ]
+        }
+      ],
+      "situation": [
+        {
+          "at": 0,
+          "date": "绍兴十年夏",
+          "caption": "宋军从襄阳一带分路北上。"
+        },
+        {
+          "at": 0.77,
+          "date": "绍兴十年夏",
+          "caption": "岳飞进驻郾城，各路兵力相距渐远。"
+        }
+      ]
+    },
+    {
+      "id": "phase-2",
+      "index": 2,
+      "title": "郾城迎击金军",
+      "dateLabel": "绍兴十年七月初八前后",
+      "narrative": "完颜宗弼集中骑兵直攻郾城，企图打击岳飞所在的中军。岳飞令岳云率骑兵接战，步兵随之投入。金军未能攻下郾城，退向北面。",
+      "highlights": [
+        "金军集中攻击宋军中军",
+        "宋军步骑协同"
+      ],
+      "durationMs": 16800,
+      "movements": [
+        {
+          "id": "m-2-1",
+          "factionId": "o",
+          "unitLabel": "金军主力",
+          "type": "advance",
+          "path": [
+            [
+              113.939,
+              33.81
+            ],
+            [
+              113.965,
+              33.744
+            ],
+            [
+              113.993,
+              33.645
+            ],
+            [
+              113.974,
+              33.626
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.0,
+          "endRatio": 0.42,
+          "width": 3,
+          "commander": "完颜宗弼"
+        },
+        {
+          "id": "m-2-2",
+          "factionId": "g",
+          "unitLabel": "宋军骑兵",
+          "type": "advance",
+          "path": [
+            [
+              113.984,
+              33.587
+            ],
+            [
+              113.98,
+              33.607
+            ],
+            [
+              113.974,
+              33.626
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.27,
+          "endRatio": 0.59,
+          "width": 2,
+          "commander": "岳云"
+        },
+        {
+          "id": "m-2-3",
+          "factionId": "g",
+          "unitLabel": "宋军步兵",
+          "type": "flank",
+          "path": [
+            [
+              113.952,
+              33.583
+            ],
+            [
+              113.945,
+              33.615
+            ],
+            [
+              113.967,
+              33.629
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.38,
+          "endRatio": 0.7,
+          "width": 2
+        },
+        {
+          "id": "m-2-4",
+          "factionId": "o",
+          "unitLabel": "金军退却",
+          "type": "retreat",
+          "path": [
+            [
+              113.979,
+              33.631
+            ],
+            [
+              113.954,
+              33.706
+            ],
+            [
+              113.939,
+              33.81
+            ]
+          ],
+          "smooth": false,
+          "startRatio": 0.64,
+          "endRatio": 0.96,
+          "width": 2
+        }
+      ],
+      "frontlines": [
+        {
+          "id": "f-2-1",
+          "factionId": "g",
+          "label": "郾城北面",
+          "line": [
+            [
+              113.947,
+              33.6
+            ],
+            [
+              113.984,
+              33.603
+            ],
+            [
+              114.019,
+              33.597
+            ]
+          ],
+          "style": "defense"
+        }
+      ],
+      "encirclements": [],
+      "controlChanges": [],
+      "annotations": [
+        {
+          "coord": [
+            113.97,
+            33.632
+          ],
+          "text": "郾城之战",
+          "type": "battle"
+        }
+      ],
+      "camera": {
+        "center": [
+          113.979,
+          33.6965
+        ],
+        "zoom": 10.18,
+        "bounds": [
+          [
+            113.82883,
+            33.53987
+          ],
+          [
+            114.12917,
+            33.85313
+          ]
+        ]
+      },
+      "commentary": [
+        {
+          "at": 0,
+          "text": "金军从北面直扑郾城，想趁宋军分散时击破中军。",
+          "locations": [
+            "loc-4"
+          ]
+        },
+        {
+          "at": 0.32,
+          "text": "岳云率部出郾城迎击，宋军步兵也投入战斗。",
+          "locations": [
+            "loc-4"
+          ]
+        },
+        {
+          "at": 0.65,
+          "text": "金军在郾城城北受挫，向临颍方向退走。",
+          "locations": [
+            "loc-4",
+            "loc-8"
+          ]
+        }
+      ],
+      "situation": [
+        {
+          "at": 0,
+          "date": "绍兴十年七月初八前后",
+          "caption": "金军骑兵直攻郾城中军。"
+        },
+        {
+          "at": 0.64,
+          "date": "绍兴十年七月初八前后",
+          "caption": "宋军步骑合击，金军北撤。"
+        }
+      ]
+    },
+    {
+      "id": "phase-3",
+      "index": 3,
+      "title": "小商桥与颍昌接战",
+      "dateLabel": "绍兴十年七月十三至十四日",
+      "narrative": "岳飞判断金军将转攻颍昌，派岳云支援王贵。杨再兴等在小商桥与金军遭遇，力战身亡。次日金军攻颍昌，宋军步骑在城西迎击。",
+      "highlights": [
+        "援军先行北上",
+        "两场战斗相隔一日"
+      ],
+      "durationMs": 16800,
+      "movements": [
+        {
+          "id": "m-3-1",
+          "factionId": "g",
+          "unitLabel": "北援骑兵",
+          "type": "flank",
+          "path": [
+            [
+              113.984,
+              33.587
+            ],
+            [
+              113.859,
+              33.723
+            ],
+            [
+              113.808,
+              33.897
+            ],
+            [
+              113.825,
+              34.025
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.0,
+          "endRatio": 0.43,
+          "width": 2,
+          "commander": "岳云"
+        },
+        {
+          "id": "m-3-2",
+          "factionId": "g",
+          "unitLabel": "前哨骑兵",
+          "type": "advance",
+          "path": [
+            [
+              113.984,
+              33.587
+            ],
+            [
+              113.971,
+              33.641
+            ],
+            [
+              113.966,
+              33.71
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.22,
+          "endRatio": 0.49,
+          "width": 2,
+          "commander": "杨再兴"
+        },
+        {
+          "id": "m-3-3",
+          "factionId": "o",
+          "unitLabel": "金军先头部队",
+          "type": "advance",
+          "path": [
+            [
+              113.939,
+              33.81
+            ],
+            [
+              113.954,
+              33.752
+            ],
+            [
+              113.966,
+              33.71
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.24,
+          "endRatio": 0.51,
+          "width": 2
+        },
+        {
+          "id": "m-3-4",
+          "factionId": "o",
+          "unitLabel": "进攻颍昌的金军",
+          "type": "advance",
+          "path": [
+            [
+              113.75,
+              33.78
+            ],
+            [
+              113.709,
+              33.959
+            ],
+            [
+              113.78,
+              34.015
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.51,
+          "endRatio": 0.8,
+          "width": 3
+        },
+        {
+          "id": "m-3-5",
+          "factionId": "g",
+          "unitLabel": "颍昌守军",
+          "type": "advance",
+          "path": [
+            [
+              113.825,
+              34.025
+            ],
+            [
+              113.799,
+              34.018
+            ],
+            [
+              113.78,
+              34.015
+            ],
+            [
+              113.741,
+              33.987
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.67,
+          "endRatio": 0.93,
+          "width": 2,
+          "commander": "王贵、岳云"
+        }
+      ],
+      "frontlines": [],
+      "encirclements": [],
+      "controlChanges": [
+        {
+          "locationId": "loc-10",
+          "newController": "g",
+          "triggerAtRatio": 0.92,
+          "eventNote": "宋军击退攻城的金军"
+        }
+      ],
+      "annotations": [
+        {
+          "coord": [
+            113.966,
+            33.71
+          ],
+          "text": "杨再兴战死",
+          "type": "battle"
+        }
+      ],
+      "camera": {
+        "center": [
+          113.8465,
+          33.806
+        ],
+        "zoom": 9.23,
+        "bounds": [
+          [
+            113.55637,
+            33.50378
+          ],
+          [
+            114.13663,
+            34.10822
+          ]
+        ]
+      },
+      "commentary": [
+        {
+          "at": 0,
+          "text": "岳飞从郾城调岳云北上，增援颍昌的王贵。",
+          "locations": [
+            "loc-4",
+            "loc-5"
+          ]
+        },
+        {
+          "at": 0.32,
+          "text": "杨再兴所部在小商桥遭遇金军，杨再兴等人战死。",
+          "locations": [
+            "loc-9"
+          ]
+        },
+        {
+          "at": 0.65,
+          "text": "次日，金军进攻颍昌。王贵、岳云等在城西将其击退。",
+          "locations": [
+            "loc-5"
+          ]
+        }
+      ],
+      "situation": [
+        {
+          "at": 0,
+          "date": "绍兴十年七月十三至十四日",
+          "caption": "岳飞派骑兵北上增援颍昌。"
+        },
+        {
+          "at": 0.51,
+          "date": "绍兴十年七月十三至十四日",
+          "caption": "小商桥遭遇战后，金军转攻颍昌。"
+        }
+      ]
+    },
+    {
+      "id": "phase-4",
+      "index": 4,
+      "title": "奉诏班师",
+      "dateLabel": "绍兴十年七月下旬",
+      "narrative": "宋廷接连下诏催促班师。岳飞自郾城南撤，先前收复的多处州府再度失守。图示回师与金军重新控制诸地的方向，省略无法确证的行军细节。",
+      "highlights": [
+        "朝廷催促班师",
+        "先前收复的州府再度易手"
+      ],
+      "durationMs": 16800,
+      "movements": [
+        {
+          "id": "m-4-1",
+          "factionId": "g",
+          "unitLabel": "宋军主力",
+          "type": "retreat",
+          "path": [
+            [
+              113.984,
+              33.587
+            ],
+            [
+              113.436,
+              33.059
+            ],
+            [
+              112.83,
+              32.7
+            ],
+            [
+              112.439,
+              32.287
+            ],
+            [
+              112.146,
+              32.011
+            ]
+          ],
+          "smooth": false,
+          "startRatio": 0.0,
+          "endRatio": 0.82,
+          "width": 3,
+          "commander": "岳飞"
+        },
+        {
+          "id": "m-4-2",
+          "factionId": "g",
+          "unitLabel": "颍昌撤军",
+          "type": "retreat",
+          "path": [
+            [
+              113.825,
+              34.025
+            ],
+            [
+              113.786,
+              33.65
+            ],
+            [
+              113.493,
+              33.224
+            ]
+          ],
+          "smooth": false,
+          "startRatio": 0.24,
+          "endRatio": 0.68,
+          "width": 2
+        },
+        {
+          "id": "m-4-3",
+          "factionId": "o",
+          "unitLabel": "金军西路",
+          "type": "advance",
+          "path": [
+            [
+              114.34,
+              34.8
+            ],
+            [
+              113.67,
+              34.75
+            ],
+            [
+              113.733,
+              34.413
+            ],
+            [
+              113.825,
+              34.025
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.54,
+          "endRatio": 0.85,
+          "width": 2
+        },
+        {
+          "id": "m-4-4",
+          "factionId": "o",
+          "unitLabel": "金军东路",
+          "type": "advance",
+          "path": [
+            [
+              114.372,
+              34.321
+            ],
+            [
+              114.252,
+              33.986
+            ],
+            [
+              114.126,
+              33.582
+            ],
+            [
+              114.35,
+              33.0
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.62,
+          "endRatio": 0.97,
+          "width": 2
+        }
+      ],
+      "frontlines": [],
+      "encirclements": [],
+      "controlChanges": [
+        {
+          "locationId": "loc-6",
+          "newController": "o",
+          "triggerAtRatio": 0.66,
+          "eventNote": "郑州复为金军控制"
+        },
+        {
+          "locationId": "loc-5",
+          "newController": "o",
+          "triggerAtRatio": 0.86,
+          "eventNote": "颍昌再度失守"
+        },
+        {
+          "locationId": "loc-10",
+          "newController": "o",
+          "triggerAtRatio": 0.87,
+          "eventNote": "颍昌城外随之易手"
+        },
+        {
+          "locationId": "loc-4",
+          "newController": "o",
+          "triggerAtRatio": 0.9,
+          "eventNote": "宋军撤离郾城"
+        },
+        {
+          "locationId": "loc-3",
+          "newController": "o",
+          "triggerAtRatio": 0.97,
+          "eventNote": "蔡州复为金军控制"
+        }
+      ],
+      "annotations": [],
+      "camera": {
+        "center": [
+          113.259,
+          33.4055
+        ],
+        "zoom": 6.56,
+        "bounds": [
+          [
+            111.42015,
+            31.48109
+          ],
+          [
+            115.09785,
+            35.32991
+          ]
+        ]
+      },
+      "commentary": [
+        {
+          "at": 0,
+          "text": "宋廷接连催促班师，岳飞率军从郾城撤回。",
+          "locations": [
+            "loc-4"
+          ]
+        },
+        {
+          "at": 0.32,
+          "text": "颍昌守军随之南下，宋军在河南的阵地逐渐收缩。",
+          "locations": [
+            "loc-5"
+          ]
+        },
+        {
+          "at": 0.65,
+          "text": "颍昌、郑州、蔡州又为金军控制，这次北伐结束。",
+          "locations": [
+            "loc-5",
+            "loc-6",
+            "loc-3"
+          ]
+        }
+      ],
+      "situation": [
+        {
+          "at": 0,
+          "date": "绍兴十年七月下旬",
+          "caption": "宋廷催促班师，宋军从郾城撤退。"
+        },
+        {
+          "at": 0.66,
+          "date": "绍兴十年七月下旬",
+          "caption": "金军陆续夺回郑州、颍昌等地。"
+        }
+      ]
+    }
+  ],
+  "dynastyId": "southern-song",
+  "defaultOverlay": {
+    "showRailways": false,
+    "showModernBorders": false
+  },
+  "persistTrail": true,
+  "overviewCamera": {
+    "center": [
+      113.259,
+      33.4055
+    ],
+    "zoom": 6.56,
+    "bounds": [
+      [
+        111.42015,
+        31.48109
+      ],
+      [
+        115.09785,
+        35.32991
+      ]
+    ]
+  }
+}

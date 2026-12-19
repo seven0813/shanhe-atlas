@@ -1,0 +1,60 @@
+.situation {
+  background: var(--weak);
+  padding: 11px 12px 10px;
+  border-radius: 7px;
+  margin: 12px 0 14px;
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+}
+.situation-head,
+.situation-counts,
+.situation-counts span,
+.balance {
+  display: flex;
+  align-items: center;
+}
+.situation-head,
+.situation-counts {
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 4px;
+}
+.situation-head b {
+  font-size: 14px;
+  font-family: var(--song);
+  color: var(--strong);
+}
+.situation time,
+.situation-note {
+  color: var(--muted);
+  line-height: 1.5;
+}
+.situation-counts {
+  margin: 6px 0;
+}
+.situation-counts span {
+  gap: 4px;
+}
+.situation-counts i {
+  height: 7px;
+  width: 7px;
+  border-radius: 2px;
+}
+.balance {
+  border-radius: 2px;
+  overflow: hidden;
+  margin: 0 0 7px;
+  background: var(--line);
+}
+.balance i {
+  height: 7px;
+  transition: width 650ms cubic-bezier(0.3, 0.04, 0.24, 1);
+}
+.balance i + i {
+  box-shadow: inset 1.5px 0 0 var(--panel);
+}
+@media (prefers-reduced-motion: reduce) {
+  .balance i {
+    transition: none;
+  }
+}

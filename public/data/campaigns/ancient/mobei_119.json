@@ -1,0 +1,546 @@
+{
+  "category": "ancient",
+  "id": "mobei_119",
+  "title": "漠北之战",
+  "subtitle": "卫青与霍去病分道出塞",
+  "dateRange": "前 119 年",
+  "locationCoord": [
+    111.84,
+    40.38
+  ],
+  "summary": "汉武帝调动大规模骑兵，从定襄、代郡分道越过大漠，寻求匈奴主力决战。漠北战场和狼居胥山位置有争议，路线仅表示大致方向。",
+  "outcome": "匈奴主力向北退却，汉军同样损失大量战马。史书记载霍去病在狼居胥山举行封祭。",
+  "factions": {
+    "g": {
+      "name": "西汉骑兵",
+      "shortName": "汉军",
+      "commanders": [
+        "卫青",
+        "霍去病",
+        "李广"
+      ],
+      "initialStrength": "两路各 5 万骑",
+      "strengthNumber": 100000,
+      "color": "#21B7A3"
+    },
+    "o": {
+      "name": "匈奴骑兵",
+      "shortName": "匈奴",
+      "commanders": [
+        "伊稚斜单于",
+        "左贤王"
+      ],
+      "initialStrength": "兵力不详",
+      "color": "#EAAC42"
+    }
+  },
+  "keyLocations": [
+    {
+      "id": "loc-1",
+      "name": "定襄",
+      "coord": [
+        111.84,
+        40.38
+      ],
+      "importance": "major",
+      "initialController": "g",
+      "modernNote": "汉郡治所约今内蒙古和林格尔附近"
+    },
+    {
+      "id": "loc-2",
+      "name": "代郡",
+      "coord": [
+        114.57,
+        39.88
+      ],
+      "importance": "major",
+      "initialController": "g",
+      "modernNote": "汉代郡北部出塞方向"
+    },
+    {
+      "id": "loc-3",
+      "name": "漠北",
+      "coord": [
+        109.5,
+        44.87
+      ],
+      "importance": "minor",
+      "initialController": "neutral",
+      "modernNote": "大漠以北相遇区示意"
+    },
+    {
+      "id": "loc-4",
+      "name": "狼居胥山",
+      "coord": [
+        109.15,
+        48.62
+      ],
+      "importance": "minor",
+      "initialController": "neutral",
+      "modernNote": "位置未定，取蒙古高原东部一说"
+    }
+  ],
+  "phases": [
+    {
+      "id": "phase-1",
+      "index": 1,
+      "title": "东西两路越过大漠",
+      "dateLabel": "元狩四年春",
+      "narrative": "汉军调整原定部署，卫青自定襄出发，霍去病自代郡北进。每路各有五万骑兵，后方另有步兵与辎重部队接续运输。",
+      "highlights": [
+        "分道穿越戈壁",
+        "骑兵先行，辎重随后"
+      ],
+      "durationMs": 16800,
+      "movements": [
+        {
+          "id": "m-1-1",
+          "factionId": "g",
+          "unitLabel": "卫青军",
+          "type": "flank",
+          "path": [
+            [
+              111.84,
+              40.38
+            ],
+            [
+              111.58,
+              41.61
+            ],
+            [
+              110.69,
+              43.41
+            ],
+            [
+              109.5,
+              44.87
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.0,
+          "endRatio": 0.7,
+          "width": 3
+        },
+        {
+          "id": "m-1-2",
+          "factionId": "g",
+          "unitLabel": "霍去病军",
+          "type": "flank",
+          "path": [
+            [
+              114.57,
+              39.88
+            ],
+            [
+              114.92,
+              41.36
+            ],
+            [
+              114.29,
+              43.47
+            ],
+            [
+              113.63,
+              45.6
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.1,
+          "endRatio": 0.76,
+          "width": 3
+        }
+      ],
+      "frontlines": [],
+      "encirclements": [],
+      "controlChanges": [],
+      "annotations": [
+        {
+          "coord": [
+            111.86,
+            43.31
+          ],
+          "text": "大漠",
+          "type": "note"
+        }
+      ],
+      "camera": {
+        "center": [
+          112.21,
+          42.74
+        ],
+        "zoom": 5.34,
+        "bounds": [
+          [
+            107.92335,
+            38.7932
+          ],
+          [
+            116.49665,
+            46.6868
+          ]
+        ]
+      },
+      "commentary": [
+        {
+          "at": 0,
+          "text": "汉军选了两个出发点，西路从定襄出发，东路从代郡北上。",
+          "locations": [
+            "loc-1",
+            "loc-2"
+          ]
+        },
+        {
+          "at": 0.32,
+          "text": "卫青和霍去病各领五万骑兵，分头穿越戈壁寻找匈奴主力。",
+          "locations": []
+        },
+        {
+          "at": 0.65,
+          "text": "步兵和运送物资的队伍在后接应，支撑骑兵深入漠北。",
+          "locations": [
+            "loc-3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phase-2",
+      "index": 2,
+      "title": "卫青与单于交战",
+      "dateLabel": "元狩四年 · 西路",
+      "narrative": "单于在漠北列阵。卫青用武刚车环列成营，派骑兵出击。风沙遮蔽战场，汉军骑兵从两翼绕出，单于乘夜脱离。",
+      "highlights": [
+        "车阵稳定中军",
+        "骑兵从两翼包抄"
+      ],
+      "durationMs": 16800,
+      "movements": [
+        {
+          "id": "m-2-1",
+          "factionId": "o",
+          "unitLabel": "单于骑兵",
+          "type": "advance",
+          "path": [
+            [
+              109.22,
+              46.43
+            ],
+            [
+              109.37,
+              45.72
+            ],
+            [
+              109.5,
+              44.87
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.0,
+          "endRatio": 0.7,
+          "width": 2
+        },
+        {
+          "id": "m-2-2",
+          "factionId": "g",
+          "unitLabel": "卫青中军",
+          "type": "advance",
+          "path": [
+            [
+              109.84,
+              43.99
+            ],
+            [
+              109.56,
+              44.38
+            ],
+            [
+              109.5,
+              44.78
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.1,
+          "endRatio": 0.76,
+          "width": 2
+        },
+        {
+          "id": "m-2-3",
+          "factionId": "g",
+          "unitLabel": "汉军右翼",
+          "type": "flank",
+          "path": [
+            [
+              109.72,
+              44.31
+            ],
+            [
+              110.46,
+              44.93
+            ],
+            [
+              109.89,
+              45.54
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.2,
+          "endRatio": 0.82,
+          "width": 1
+        },
+        {
+          "id": "m-2-4",
+          "factionId": "o",
+          "unitLabel": "单于北撤",
+          "type": "retreat",
+          "path": [
+            [
+              109.47,
+              44.95
+            ],
+            [
+              108.94,
+              45.6
+            ],
+            [
+              108.05,
+              46.02
+            ]
+          ],
+          "smooth": false,
+          "startRatio": 0.61,
+          "endRatio": 0.98,
+          "width": 1
+        }
+      ],
+      "frontlines": [
+        {
+          "id": "f-2-1",
+          "factionId": "g",
+          "label": "武刚车阵",
+          "line": [
+            [
+              109.08,
+              44.5
+            ],
+            [
+              109.52,
+              44.53
+            ],
+            [
+              109.92,
+              44.57
+            ]
+          ],
+          "style": "defense"
+        }
+      ],
+      "encirclements": [],
+      "controlChanges": [],
+      "annotations": [
+        {
+          "coord": [
+            108.75,
+            44.95
+          ],
+          "text": "风沙中交战",
+          "type": "battle"
+        }
+      ],
+      "camera": {
+        "center": [
+          109.255,
+          45.21
+        ],
+        "zoom": 6.51,
+        "bounds": [
+          [
+            107.34875,
+            43.5264
+          ],
+          [
+            111.16125,
+            46.8936
+          ]
+        ]
+      },
+      "commentary": [
+        {
+          "at": 0,
+          "text": "匈奴单于在漠北列阵，卫青把武刚车围成一圈稳住中军。",
+          "locations": [
+            "loc-3"
+          ]
+        },
+        {
+          "at": 0.32,
+          "text": "风沙遮住视线，汉军骑兵趁机从左右两翼绕向匈奴军。",
+          "locations": []
+        },
+        {
+          "at": 0.65,
+          "text": "单于乘夜向北撤离，汉军两翼的包抄未能将他留下。",
+          "locations": []
+        }
+      ]
+    },
+    {
+      "id": "phase-3",
+      "index": 3,
+      "title": "霍去病深入漠北",
+      "dateLabel": "元狩四年 · 东路",
+      "narrative": "东路汉军与左贤王部交战，随后继续向北。《史记》记载霍去病封狼居胥、禅于姑衍。地名无法精确比定，末段不作实测里程依据。",
+      "highlights": [
+        "东路独立作战",
+        "狼居胥位置存疑"
+      ],
+      "durationMs": 16800,
+      "movements": [
+        {
+          "id": "m-3-1",
+          "factionId": "g",
+          "unitLabel": "霍去病军",
+          "type": "advance",
+          "path": [
+            [
+              113.63,
+              45.6
+            ],
+            [
+              112.16,
+              46.39
+            ],
+            [
+              111.57,
+              47.08
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.0,
+          "endRatio": 0.7,
+          "width": 3
+        },
+        {
+          "id": "m-3-2",
+          "factionId": "o",
+          "unitLabel": "左贤王部",
+          "type": "retreat",
+          "path": [
+            [
+              111.38,
+              47.31
+            ],
+            [
+              111.14,
+              47.93
+            ],
+            [
+              111.83,
+              48.6
+            ]
+          ],
+          "smooth": false,
+          "startRatio": 0.1,
+          "endRatio": 0.76,
+          "width": 1
+        },
+        {
+          "id": "m-3-3",
+          "factionId": "g",
+          "unitLabel": "汉军追击",
+          "type": "flank",
+          "path": [
+            [
+              111.57,
+              47.08
+            ],
+            [
+              110.29,
+              48.03
+            ],
+            [
+              109.15,
+              48.62
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.47,
+          "endRatio": 0.94,
+          "width": 1
+        }
+      ],
+      "frontlines": [],
+      "encirclements": [],
+      "controlChanges": [],
+      "annotations": [
+        {
+          "coord": [
+            109.1,
+            48.91
+          ],
+          "text": "封狼居胥（示意）",
+          "type": "note"
+        }
+      ],
+      "camera": {
+        "center": [
+          111.365,
+          47.255
+        ],
+        "zoom": 6.02,
+        "bounds": [
+          [
+            108.4658,
+            44.9711
+          ],
+          [
+            114.2642,
+            49.5389
+          ]
+        ]
+      },
+      "commentary": [
+        {
+          "at": 0,
+          "text": "再看东路，霍去病率骑兵独自深入漠北，迎战左贤王部。",
+          "locations": [
+            "loc-3"
+          ]
+        },
+        {
+          "at": 0.32,
+          "text": "左贤王部向北退去，霍去病率骑兵继续追击，深入大漠以北。",
+          "locations": []
+        },
+        {
+          "at": 0.65,
+          "text": "史书记下霍去病在狼居胥山封祭，山的确切位置仍有争议。",
+          "locations": [
+            "loc-4"
+          ]
+        }
+      ]
+    }
+  ],
+  "dynastyId": "western-han",
+  "defaultOverlay": {
+    "showRailways": false,
+    "showModernBorders": false
+  },
+  "overviewCamera": {
+    "center": [
+      111.485,
+      44.395
+    ],
+    "zoom": 4.64,
+    "bounds": [
+      [
+        104.52926,
+        38.1643
+      ],
+      [
+        118.44074,
+        50.6257
+      ]
+    ]
+  }
+}

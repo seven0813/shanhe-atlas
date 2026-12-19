@@ -1,0 +1,944 @@
+{
+  "category": "ancient",
+  "id": "guandu_200",
+  "title": "官渡之战",
+  "subtitle": "白马解围、延津交锋与乌巢粮屯",
+  "dateRange": "建安五年（200）",
+  "locationCoord": [
+    114.083,
+    34.733
+  ],
+  "summary": "袁绍控制河北，率军南下。曹操以许县为后方，在官渡等地设防。双方先在当时黄河渡口附近交锋，随后相持于官渡。古河道与今河道有别。",
+  "outcome": "乌巢粮屯被袭，袁绍军溃败，袁绍渡河北撤。此战改变了双方力量对比，曹操此后仍用数年时间逐步控制河北。",
+  "factions": {
+    "g": {
+      "name": "曹操所部",
+      "shortName": "曹军",
+      "commanders": [
+        "曹操",
+        "荀攸",
+        "张辽",
+        "关羽"
+      ],
+      "initialStrength": "守营部队及机动兵力",
+      "color": "#21B7A3"
+    },
+    "o": {
+      "name": "袁绍所部",
+      "shortName": "袁军",
+      "commanders": [
+        "袁绍",
+        "颜良",
+        "文丑",
+        "淳于琼",
+        "张郃"
+      ],
+      "initialStrength": "河北主力与粮运部队",
+      "color": "#EAAC42"
+    }
+  },
+  "keyLocations": [
+    {
+      "id": "loc-1",
+      "name": "黎阳",
+      "coord": [
+        114.548,
+        35.667
+      ],
+      "importance": "major",
+      "initialController": "o",
+      "modernNote": "今河南浚县一带"
+    },
+    {
+      "id": "loc-2",
+      "name": "白马",
+      "coord": [
+        114.588,
+        35.535
+      ],
+      "importance": "major",
+      "initialController": "g",
+      "modernNote": "今河南滑县东北，古城约址"
+    },
+    {
+      "id": "loc-3",
+      "name": "延津",
+      "coord": [
+        114.172,
+        35.156
+      ],
+      "importance": "major",
+      "initialController": "neutral",
+      "modernNote": "今河南延津一带，古渡口位置有争议"
+    },
+    {
+      "id": "loc-4",
+      "name": "阳武",
+      "coord": [
+        114.024,
+        34.995
+      ],
+      "importance": "major",
+      "initialController": "neutral",
+      "modernNote": "今河南原阳东南一带"
+    },
+    {
+      "id": "loc-5",
+      "name": "官渡",
+      "coord": [
+        114.083,
+        34.733
+      ],
+      "importance": "major",
+      "initialController": "g",
+      "modernNote": "今河南中牟东北，战场示意"
+    },
+    {
+      "id": "loc-6",
+      "name": "许县",
+      "coord": [
+        113.914,
+        34.016
+      ],
+      "importance": "minor",
+      "initialController": "g",
+      "modernNote": "今河南许昌东部"
+    },
+    {
+      "id": "loc-7",
+      "name": "乌巢",
+      "coord": [
+        114.229,
+        35.097
+      ],
+      "importance": "major",
+      "initialController": "neutral",
+      "modernNote": "今河南延津一带，粮屯位置有争议"
+    },
+    {
+      "id": "loc-8",
+      "name": "袁军大营",
+      "coord": [
+        114.088,
+        34.791
+      ],
+      "importance": "minor",
+      "initialController": "o",
+      "modernNote": "官渡以北，营垒位置推测"
+    }
+  ],
+  "phases": [
+    {
+      "id": "phase-1",
+      "index": 1,
+      "title": "声向延津，急救白马",
+      "dateLabel": "建安五年二月至四月",
+      "narrative": "袁绍在黎阳集结，派颜良等围攻白马。荀攸建议曹操先到延津摆出渡河姿态，调动袁军后再以轻兵急救白马。张辽、关羽为前锋，颜良战死。",
+      "highlights": [
+        "西面佯渡分散袁军",
+        "轻兵回师救援白马"
+      ],
+      "durationMs": 16800,
+      "movements": [
+        {
+          "id": "m-1-1",
+          "factionId": "o",
+          "unitLabel": "颜良部",
+          "type": "advance",
+          "path": [
+            [
+              114.548,
+              35.667
+            ],
+            [
+              114.573,
+              35.601
+            ],
+            [
+              114.588,
+              35.535
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.0,
+          "endRatio": 0.31,
+          "width": 2,
+          "commander": "颜良"
+        },
+        {
+          "id": "m-1-2",
+          "factionId": "g",
+          "unitLabel": "曹军",
+          "type": "advance",
+          "path": [
+            [
+              114.083,
+              34.733
+            ],
+            [
+              114.033,
+              34.929
+            ],
+            [
+              114.172,
+              35.156
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.11,
+          "endRatio": 0.48,
+          "width": 2,
+          "commander": "曹操"
+        },
+        {
+          "id": "m-1-3",
+          "factionId": "o",
+          "unitLabel": "袁军西应部队",
+          "type": "flank",
+          "path": [
+            [
+              114.548,
+              35.667
+            ],
+            [
+              114.396,
+              35.56
+            ],
+            [
+              114.26,
+              35.382
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.32,
+          "endRatio": 0.63,
+          "width": 1
+        },
+        {
+          "id": "m-1-4",
+          "factionId": "g",
+          "unitLabel": "张辽、关羽部",
+          "type": "flank",
+          "path": [
+            [
+              114.172,
+              35.156
+            ],
+            [
+              114.272,
+              35.267
+            ],
+            [
+              114.438,
+              35.427
+            ],
+            [
+              114.588,
+              35.535
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.51,
+          "endRatio": 0.92,
+          "width": 3,
+          "commander": "张辽、关羽"
+        }
+      ],
+      "frontlines": [],
+      "encirclements": [],
+      "controlChanges": [
+        {
+          "locationId": "loc-3",
+          "newController": "g",
+          "triggerAtRatio": 0.48,
+          "eventNote": "曹军进至延津，作出渡河姿态"
+        }
+      ],
+      "annotations": [
+        {
+          "coord": [
+            114.588,
+            35.535
+          ],
+          "text": "白马解围",
+          "type": "victory"
+        }
+      ],
+      "camera": {
+        "center": [
+          114.3105,
+          35.2
+        ],
+        "zoom": 8.11,
+        "bounds": [
+          [
+            113.68139,
+            34.55554
+          ],
+          [
+            114.93961,
+            35.84446
+          ]
+        ]
+      },
+      "commentary": [
+        {
+          "at": 0,
+          "text": "袁绍主力进至黎阳，颜良等人围攻白马。",
+          "locations": [
+            "loc-1",
+            "loc-2"
+          ]
+        },
+        {
+          "at": 0.32,
+          "text": "曹操先向延津调兵，袁绍担心侧后受袭，分兵西应。",
+          "locations": [
+            "loc-3"
+          ]
+        },
+        {
+          "at": 0.65,
+          "text": "曹军随即转向白马，关羽斩颜良，白马解围。",
+          "locations": [
+            "loc-2"
+          ]
+        }
+      ],
+      "situation": [
+        {
+          "at": 0,
+          "date": "建安五年二月至四月",
+          "caption": "颜良围攻白马，袁绍主力在黎阳。"
+        },
+        {
+          "at": 0.48,
+          "date": "建安五年二月至四月",
+          "caption": "延津佯渡牵动袁军，曹军转救白马。"
+        }
+      ]
+    },
+    {
+      "id": "phase-2",
+      "index": 2,
+      "title": "延津南面的追击战",
+      "dateLabel": "建安五年四月以后",
+      "narrative": "曹操把白马居民迁往西面。袁绍渡河追击，文丑等率骑兵先至。曹军以辎重引诱追兵散开，趁势反击，文丑战死。随后两军各自收拢。",
+      "highlights": [
+        "迁移居民与掩护撤退",
+        "辎重引开袁军骑兵"
+      ],
+      "durationMs": 16800,
+      "movements": [
+        {
+          "id": "m-2-1",
+          "factionId": "g",
+          "unitLabel": "曹军与居民",
+          "type": "retreat",
+          "path": [
+            [
+              114.588,
+              35.535
+            ],
+            [
+              114.41,
+              35.358
+            ],
+            [
+              114.172,
+              35.156
+            ]
+          ],
+          "smooth": false,
+          "startRatio": 0.0,
+          "endRatio": 0.4,
+          "width": 2
+        },
+        {
+          "id": "m-2-2",
+          "factionId": "o",
+          "unitLabel": "追击骑兵",
+          "type": "advance",
+          "path": [
+            [
+              114.548,
+              35.667
+            ],
+            [
+              114.413,
+              35.465
+            ],
+            [
+              114.28,
+              35.239
+            ],
+            [
+              114.18,
+              35.128
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.12,
+          "endRatio": 0.55,
+          "width": 2,
+          "commander": "文丑"
+        },
+        {
+          "id": "m-2-3",
+          "factionId": "g",
+          "unitLabel": "曹军骑兵",
+          "type": "flank",
+          "path": [
+            [
+              114.151,
+              35.104
+            ],
+            [
+              114.177,
+              35.125
+            ],
+            [
+              114.172,
+              35.156
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.38,
+          "endRatio": 0.65,
+          "width": 1
+        },
+        {
+          "id": "m-2-4",
+          "factionId": "g",
+          "unitLabel": "曹军主力",
+          "type": "retreat",
+          "path": [
+            [
+              114.172,
+              35.156
+            ],
+            [
+              114.102,
+              34.982
+            ],
+            [
+              114.083,
+              34.733
+            ]
+          ],
+          "smooth": false,
+          "startRatio": 0.61,
+          "endRatio": 0.94,
+          "width": 2
+        },
+        {
+          "id": "m-2-5",
+          "factionId": "o",
+          "unitLabel": "袁军主力",
+          "type": "advance",
+          "path": [
+            [
+              114.313,
+              35.28
+            ],
+            [
+              114.107,
+              35.152
+            ],
+            [
+              114.024,
+              34.995
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.66,
+          "endRatio": 0.96,
+          "width": 2,
+          "commander": "袁绍"
+        }
+      ],
+      "frontlines": [],
+      "encirclements": [],
+      "controlChanges": [
+        {
+          "locationId": "loc-4",
+          "newController": "o",
+          "triggerAtRatio": 0.95,
+          "eventNote": "袁绍进驻阳武"
+        }
+      ],
+      "annotations": [],
+      "camera": {
+        "center": [
+          114.306,
+          35.2
+        ],
+        "zoom": 8.11,
+        "bounds": [
+          [
+            113.67689,
+            34.55554
+          ],
+          [
+            114.93511,
+            35.84446
+          ]
+        ]
+      },
+      "commentary": [
+        {
+          "at": 0,
+          "text": "白马解围后，曹操沿当时的黄河向西转移居民。",
+          "locations": [
+            "loc-2"
+          ]
+        },
+        {
+          "at": 0.32,
+          "text": "袁军追至延津南面，骑兵争夺辎重，曹军乘机反击。",
+          "locations": [
+            "loc-3"
+          ]
+        },
+        {
+          "at": 0.65,
+          "text": "文丑战死。曹军退回官渡，袁绍进驻阳武。",
+          "locations": [
+            "loc-5",
+            "loc-4"
+          ]
+        }
+      ],
+      "situation": [
+        {
+          "at": 0,
+          "date": "建安五年四月以后",
+          "caption": "曹操向西转移白马居民。"
+        },
+        {
+          "at": 0.64,
+          "date": "建安五年四月以后",
+          "caption": "袁军骑兵在延津受挫，两军重新集结。"
+        }
+      ]
+    },
+    {
+      "id": "phase-3",
+      "index": 3,
+      "title": "两军相持，粮运吃紧",
+      "dateLabel": "建安五年八月至九月",
+      "narrative": "袁绍自阳武逐步逼近官渡，筑起高橹压制曹营。曹军以发石车还击，又开挖横沟阻止袁军掘进。相持日久，双方都须保护漫长的粮道。",
+      "highlights": [
+        "营垒相对与攻防工事",
+        "相持加重粮运负担"
+      ],
+      "durationMs": 16800,
+      "movements": [
+        {
+          "id": "m-3-1",
+          "factionId": "o",
+          "unitLabel": "袁军主力",
+          "type": "advance",
+          "path": [
+            [
+              114.024,
+              34.995
+            ],
+            [
+              114.042,
+              34.89
+            ],
+            [
+              114.088,
+              34.791
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.0,
+          "endRatio": 0.42,
+          "width": 3
+        },
+        {
+          "id": "m-3-2",
+          "factionId": "o",
+          "unitLabel": "进击部队",
+          "type": "advance",
+          "path": [
+            [
+              114.088,
+              34.791
+            ],
+            [
+              114.08,
+              34.77
+            ],
+            [
+              114.084,
+              34.752
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.33,
+          "endRatio": 0.64,
+          "width": 2
+        },
+        {
+          "id": "m-3-3",
+          "factionId": "g",
+          "unitLabel": "曹军后方运输",
+          "type": "advance",
+          "path": [
+            [
+              113.914,
+              34.016
+            ],
+            [
+              113.928,
+              34.323
+            ],
+            [
+              113.969,
+              34.529
+            ],
+            [
+              114.083,
+              34.733
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.53,
+          "endRatio": 0.97,
+          "width": 2
+        }
+      ],
+      "frontlines": [
+        {
+          "id": "f-3-1",
+          "factionId": "g",
+          "label": "曹营",
+          "line": [
+            [
+              114.016,
+              34.742
+            ],
+            [
+              114.083,
+              34.733
+            ],
+            [
+              114.146,
+              34.732
+            ]
+          ],
+          "style": "defense"
+        },
+        {
+          "id": "f-3-2",
+          "factionId": "o",
+          "label": "袁营",
+          "line": [
+            [
+              114.009,
+              34.799
+            ],
+            [
+              114.088,
+              34.791
+            ],
+            [
+              114.177,
+              34.78
+            ]
+          ],
+          "style": "defense"
+        }
+      ],
+      "encirclements": [],
+      "controlChanges": [],
+      "annotations": [
+        {
+          "coord": [
+            114.128,
+            34.748
+          ],
+          "text": "营垒相持",
+          "type": "battle"
+        }
+      ],
+      "camera": {
+        "center": [
+          114.0455,
+          34.5055
+        ],
+        "zoom": 8.05,
+        "bounds": [
+          [
+            113.39162,
+            33.82999
+          ],
+          [
+            114.69938,
+            35.18101
+          ]
+        ]
+      },
+      "commentary": [
+        {
+          "at": 0,
+          "text": "袁绍从阳武向南推进，在官渡以北连营。",
+          "locations": [
+            "loc-4",
+            "loc-5"
+          ]
+        },
+        {
+          "at": 0.32,
+          "text": "袁军大营与曹军营垒相对，双方用高橹和发石车交锋。",
+          "locations": [
+            "loc-8"
+          ]
+        },
+        {
+          "at": 0.65,
+          "text": "官渡前线日久缺粮，曹军还要防护通往许县的道路。",
+          "locations": [
+            "loc-5",
+            "loc-6"
+          ]
+        }
+      ],
+      "situation": [
+        {
+          "at": 0,
+          "date": "建安五年八月至九月",
+          "caption": "袁绍从阳武南进，在官渡以北连营。"
+        },
+        {
+          "at": 0.65,
+          "date": "建安五年八月至九月",
+          "caption": "相持日久，双方粮道都面临威胁。"
+        }
+      ]
+    },
+    {
+      "id": "phase-4",
+      "index": 4,
+      "title": "夜袭乌巢，袁军溃退",
+      "dateLabel": "建安五年十月",
+      "narrative": "许攸来投后，曹操亲自率兵夜袭淳于琼等守卫的粮屯。袁绍分兵救援，同时令张郃、高览攻曹营。乌巢被破，两将降曹，袁军溃散。",
+      "highlights": [
+        "以夜袭打击粮运",
+        "袁军分兵救援与攻营"
+      ],
+      "durationMs": 16800,
+      "movements": [
+        {
+          "id": "m-4-1",
+          "factionId": "g",
+          "unitLabel": "夜袭部队",
+          "type": "flank",
+          "path": [
+            [
+              114.083,
+              34.733
+            ],
+            [
+              114.176,
+              34.804
+            ],
+            [
+              114.269,
+              34.943
+            ],
+            [
+              114.229,
+              35.097
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.0,
+          "endRatio": 0.6,
+          "width": 3,
+          "commander": "曹操"
+        },
+        {
+          "id": "m-4-2",
+          "factionId": "o",
+          "unitLabel": "攻营部队",
+          "type": "advance",
+          "path": [
+            [
+              114.088,
+              34.791
+            ],
+            [
+              114.092,
+              34.754
+            ],
+            [
+              114.083,
+              34.733
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.33,
+          "endRatio": 0.7,
+          "width": 2,
+          "commander": "张郃、高览"
+        },
+        {
+          "id": "m-4-3",
+          "factionId": "o",
+          "unitLabel": "增援骑兵",
+          "type": "flank",
+          "path": [
+            [
+              114.088,
+              34.791
+            ],
+            [
+              114.151,
+              34.929
+            ],
+            [
+              114.229,
+              35.097
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.38,
+          "endRatio": 0.71,
+          "width": 1
+        },
+        {
+          "id": "m-4-4",
+          "factionId": "o",
+          "unitLabel": "袁绍残部",
+          "type": "retreat",
+          "path": [
+            [
+              114.088,
+              34.791
+            ],
+            [
+              114.043,
+              34.929
+            ],
+            [
+              114.024,
+              34.995
+            ],
+            [
+              114.148,
+              35.228
+            ]
+          ],
+          "smooth": false,
+          "startRatio": 0.71,
+          "endRatio": 0.98,
+          "width": 2
+        }
+      ],
+      "frontlines": [],
+      "encirclements": [],
+      "controlChanges": [
+        {
+          "locationId": "loc-7",
+          "newController": "o",
+          "triggerAtRatio": 0.01,
+          "eventNote": "淳于琼等屯守粮草"
+        },
+        {
+          "locationId": "loc-7",
+          "newController": "g",
+          "triggerAtRatio": 0.67,
+          "eventNote": "曹军攻破粮屯"
+        },
+        {
+          "locationId": "loc-8",
+          "newController": "g",
+          "triggerAtRatio": 0.91,
+          "eventNote": "袁军溃退，曹军接收营地"
+        }
+      ],
+      "annotations": [],
+      "camera": {
+        "center": [
+          114.1465,
+          34.9805
+        ],
+        "zoom": 9.03,
+        "bounds": [
+          [
+            113.81398,
+            34.63895
+          ],
+          [
+            114.47902,
+            35.32205
+          ]
+        ]
+      },
+      "commentary": [
+        {
+          "at": 0,
+          "text": "曹操留下部队守官渡，亲率轻兵绕道夜袭乌巢。",
+          "locations": [
+            "loc-5",
+            "loc-7"
+          ]
+        },
+        {
+          "at": 0.32,
+          "text": "袁绍令张郃、高览攻打官渡，又派骑兵驰援乌巢。",
+          "locations": [
+            "loc-5",
+            "loc-7"
+          ]
+        },
+        {
+          "at": 0.65,
+          "text": "粮屯被攻破，张郃等降曹。袁军大营瓦解，袁绍北撤。",
+          "locations": [
+            "loc-8"
+          ]
+        }
+      ],
+      "situation": [
+        {
+          "at": 0,
+          "date": "建安五年十月",
+          "caption": "乌巢粮屯远离袁军大营。"
+        },
+        {
+          "at": 0.67,
+          "date": "建安五年十月",
+          "caption": "乌巢被攻破，袁军正面随之瓦解。"
+        }
+      ]
+    }
+  ],
+  "dynastyId": "eastern-han",
+  "defaultOverlay": {
+    "showRailways": false,
+    "showModernBorders": false
+  },
+  "persistTrail": true,
+  "overviewCamera": {
+    "center": [
+      114.251,
+      34.8415
+    ],
+    "zoom": 7.29,
+    "bounds": [
+      [
+        113.14381,
+        33.70231
+      ],
+      [
+        115.35819,
+        35.98069
+      ]
+    ]
+  }
+}

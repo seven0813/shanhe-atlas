@@ -1,0 +1,860 @@
+{
+  "category": "anti_japanese",
+  "id": "nanjing_1937",
+  "title": "南京保卫战",
+  "subtitle": "从东南外围到长江渡口",
+  "dateRange": "1937.12.01 – 12.13",
+  "locationCoord": [
+    118.79,
+    32.05
+  ],
+  "summary": "淞沪战场失利后，部分撤回部队与新调来的部队共同守卫南京。长江在城西与城北绕城而过，守军可供撤退的陆路日渐缩小。",
+  "outcome": "12 月 13 日南京沦陷。侵华日军随后对平民和放下武器的中国军人实施大规模屠杀，制造了南京大屠杀。",
+  "factions": {
+    "b": {
+      "name": "国民革命军",
+      "shortName": "中国守军",
+      "commanders": [
+        "唐生智",
+        "孙元良",
+        "桂永清"
+      ],
+      "initialStrength": "南京卫戍部队",
+      "color": "#2563EB"
+    },
+    "j": {
+      "name": "侵华日军",
+      "shortName": "日军",
+      "commanders": [
+        "松井石根",
+        "柳川平助"
+      ],
+      "initialStrength": "华中方面军",
+      "color": "#D97706"
+    }
+  },
+  "keyLocations": [
+    {
+      "id": "loc-1",
+      "name": "南京",
+      "coord": [
+        118.79,
+        32.05
+      ],
+      "importance": "major",
+      "initialController": "b",
+      "modernNote": "南京旧城"
+    },
+    {
+      "id": "loc-2",
+      "name": "镇江",
+      "coord": [
+        119.44,
+        32.2
+      ],
+      "importance": "major",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-3",
+      "name": "句容",
+      "coord": [
+        119.163,
+        31.947
+      ],
+      "importance": "major",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-4",
+      "name": "溧水",
+      "coord": [
+        119.023,
+        31.653
+      ],
+      "importance": "major",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-5",
+      "name": "汤山",
+      "coord": [
+        119.052,
+        32.052
+      ],
+      "importance": "minor",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-6",
+      "name": "淳化",
+      "coord": [
+        118.934,
+        31.946
+      ],
+      "importance": "major",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-7",
+      "name": "紫金山",
+      "coord": [
+        118.84,
+        32.074
+      ],
+      "importance": "minor",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-8",
+      "name": "光华门",
+      "coord": [
+        118.815,
+        32.024
+      ],
+      "importance": "major",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-9",
+      "name": "中华门",
+      "coord": [
+        118.776,
+        32.012
+      ],
+      "importance": "major",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-10",
+      "name": "雨花台",
+      "coord": [
+        118.775,
+        31.998
+      ],
+      "importance": "major",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-11",
+      "name": "挹江门",
+      "coord": [
+        118.75,
+        32.081
+      ],
+      "importance": "minor",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-12",
+      "name": "下关",
+      "coord": [
+        118.733,
+        32.089
+      ],
+      "importance": "major",
+      "initialController": "b",
+      "modernNote": "南京下关江岸"
+    },
+    {
+      "id": "loc-13",
+      "name": "浦口",
+      "coord": [
+        118.718,
+        32.103
+      ],
+      "importance": "minor",
+      "initialController": "b",
+      "modernNote": "浦口老火车站附近"
+    }
+  ],
+  "phases": [
+    {
+      "id": "phase-1",
+      "index": 1,
+      "title": "东南外围相继告急",
+      "dateLabel": "12 月 1 日至 8 日",
+      "narrative": "日军向南京分路进攻，东面沿沪宁交通线逼近，南面经溧水向北推进。外围战斗消耗了从上海撤回的守军，防线渐渐缩向城垣。",
+      "highlights": [
+        "沿江与南路同时受压",
+        "外围防线退向城垣"
+      ],
+      "durationMs": 16800,
+      "movements": [
+        {
+          "id": "m-1-1",
+          "factionId": "j",
+          "unitLabel": "沪宁线日军",
+          "type": "advance",
+          "path": [
+            [
+              119.64,
+              32.002
+            ],
+            [
+              119.52,
+              32.11
+            ],
+            [
+              119.44,
+              32.2
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.0,
+          "endRatio": 0.27,
+          "width": 2
+        },
+        {
+          "id": "m-1-2",
+          "factionId": "j",
+          "unitLabel": "南路日军",
+          "type": "advance",
+          "path": [
+            [
+              119.276,
+              31.496
+            ],
+            [
+              119.127,
+              31.578
+            ],
+            [
+              119.023,
+              31.653
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.01,
+          "endRatio": 0.39,
+          "width": 2
+        },
+        {
+          "id": "m-1-3",
+          "factionId": "j",
+          "unitLabel": "东路日军",
+          "type": "advance",
+          "path": [
+            [
+              119.398,
+              31.91
+            ],
+            [
+              119.163,
+              31.947
+            ],
+            [
+              119.052,
+              32.052
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.26,
+          "endRatio": 0.68,
+          "width": 3
+        },
+        {
+          "id": "m-1-4",
+          "factionId": "b",
+          "unitLabel": "外围守军",
+          "type": "retreat",
+          "path": [
+            [
+              119.052,
+              32.052
+            ],
+            [
+              118.946,
+              32.043
+            ],
+            [
+              118.84,
+              32.074
+            ]
+          ],
+          "smooth": false,
+          "startRatio": 0.6,
+          "endRatio": 0.92,
+          "width": 2
+        },
+        {
+          "id": "m-1-5",
+          "factionId": "j",
+          "unitLabel": "淳化方向",
+          "type": "advance",
+          "path": [
+            [
+              119.023,
+              31.653
+            ],
+            [
+              118.944,
+              31.796
+            ],
+            [
+              118.934,
+              31.946
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.54,
+          "endRatio": 0.95,
+          "width": 2
+        }
+      ],
+      "frontlines": [
+        {
+          "id": "f-1-1",
+          "factionId": "b",
+          "label": "外围阵地",
+          "line": [
+            [
+              119.052,
+              32.052
+            ],
+            [
+              118.934,
+              31.946
+            ],
+            [
+              118.833,
+              31.887
+            ]
+          ],
+          "style": "defense"
+        }
+      ],
+      "encirclements": [],
+      "controlChanges": [
+        {
+          "locationId": "loc-4",
+          "newController": "j",
+          "triggerAtRatio": 0.39,
+          "eventNote": "溧水失守"
+        },
+        {
+          "locationId": "loc-3",
+          "newController": "j",
+          "triggerAtRatio": 0.5,
+          "eventNote": "句容失守"
+        },
+        {
+          "locationId": "loc-2",
+          "newController": "j",
+          "triggerAtRatio": 0.54,
+          "eventNote": "镇江失守"
+        },
+        {
+          "locationId": "loc-5",
+          "newController": "j",
+          "triggerAtRatio": 0.73,
+          "eventNote": "东侧防线后撤"
+        }
+      ],
+      "annotations": [],
+      "camera": {
+        "center": [
+          119.215,
+          31.848
+        ],
+        "zoom": 8.57,
+        "bounds": [
+          [
+            118.671,
+            31.36224
+          ],
+          [
+            119.759,
+            32.33376
+          ]
+        ]
+      },
+      "commentary": [
+        {
+          "at": 0,
+          "text": "沿江一路日军攻向镇江，南面另一路向溧水推进。",
+          "locations": [
+            "loc-2",
+            "loc-4"
+          ]
+        },
+        {
+          "at": 0.32,
+          "text": "日军穿过句容，继续向汤山一带施压。",
+          "locations": [
+            "loc-3",
+            "loc-5"
+          ]
+        },
+        {
+          "at": 0.65,
+          "text": "守军从外围向南京收缩，淳化一带仍在交战。",
+          "locations": [
+            "loc-1",
+            "loc-6"
+          ]
+        }
+      ],
+      "situation": [
+        {
+          "at": 0,
+          "date": "12 月 1 日至 8 日",
+          "caption": "日军从东、南两面逼近南京。"
+        },
+        {
+          "at": 0.73,
+          "date": "12 月 1 日至 8 日",
+          "caption": "汤山失守，守军退向城墙。"
+        }
+      ]
+    },
+    {
+      "id": "phase-2",
+      "index": 2,
+      "title": "光华门与雨花台争夺",
+      "dateLabel": "12 月 9 日至 12 日白天",
+      "narrative": "日军由淳化、高桥门逼近光华门，守军数度反击。南面的第八十八师在雨花台遭受重大伤亡。雨花台失守后，中华门正面直接暴露。",
+      "highlights": [
+        "光华门城垣反击",
+        "第八十八师坚守城南"
+      ],
+      "durationMs": 16800,
+      "movements": [
+        {
+          "id": "m-2-1",
+          "factionId": "j",
+          "unitLabel": "东南日军",
+          "type": "advance",
+          "path": [
+            [
+              118.934,
+              31.946
+            ],
+            [
+              118.865,
+              31.995
+            ],
+            [
+              118.841,
+              32.008
+            ],
+            [
+              118.815,
+              32.024
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.0,
+          "endRatio": 0.39,
+          "width": 2
+        },
+        {
+          "id": "m-2-2",
+          "factionId": "b",
+          "unitLabel": "城门守军",
+          "type": "advance",
+          "path": [
+            [
+              118.79,
+              32.05
+            ],
+            [
+              118.803,
+              32.032
+            ],
+            [
+              118.815,
+              32.024
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.28,
+          "endRatio": 0.53,
+          "width": 2
+        },
+        {
+          "id": "m-2-3",
+          "factionId": "j",
+          "unitLabel": "南路日军",
+          "type": "advance",
+          "path": [
+            [
+              118.771,
+              31.953
+            ],
+            [
+              118.778,
+              31.981
+            ],
+            [
+              118.775,
+              31.998
+            ],
+            [
+              118.776,
+              32.012
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.36,
+          "endRatio": 0.9,
+          "width": 3
+        },
+        {
+          "id": "m-2-4",
+          "factionId": "b",
+          "unitLabel": "第八十八师",
+          "type": "advance",
+          "path": [
+            [
+              118.776,
+              32.012
+            ],
+            [
+              118.779,
+              32.006
+            ],
+            [
+              118.775,
+              31.998
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.4,
+          "endRatio": 0.68,
+          "width": 2
+        }
+      ],
+      "frontlines": [
+        {
+          "id": "f-2-1",
+          "factionId": "b",
+          "label": "城南防线",
+          "line": [
+            [
+              118.759,
+              32.012
+            ],
+            [
+              118.776,
+              32.012
+            ],
+            [
+              118.803,
+              32.017
+            ],
+            [
+              118.815,
+              32.024
+            ]
+          ],
+          "style": "defense"
+        }
+      ],
+      "encirclements": [],
+      "controlChanges": [
+        {
+          "locationId": "loc-6",
+          "newController": "j",
+          "triggerAtRatio": 0.12,
+          "eventNote": "淳化防线被突破"
+        },
+        {
+          "locationId": "loc-10",
+          "newController": "j",
+          "triggerAtRatio": 0.77,
+          "eventNote": "雨花台主阵地失守"
+        },
+        {
+          "locationId": "loc-9",
+          "newController": "j",
+          "triggerAtRatio": 0.94,
+          "eventNote": "中华门方向被突破"
+        }
+      ],
+      "annotations": [],
+      "camera": {
+        "center": [
+          118.8465,
+          31.998
+        ],
+        "zoom": 11,
+        "bounds": [
+          [
+            118.7345,
+            31.92624
+          ],
+          [
+            118.9585,
+            32.06976
+          ]
+        ]
+      },
+      "commentary": [
+        {
+          "at": 0,
+          "text": "日军越过淳化，突向南京东南面的光华门。",
+          "locations": [
+            "loc-6",
+            "loc-1",
+            "loc-8"
+          ]
+        },
+        {
+          "at": 0.32,
+          "text": "守军在光华门反击，南面的雨花台也陷入激战。",
+          "locations": [
+            "loc-8",
+            "loc-10"
+          ]
+        },
+        {
+          "at": 0.65,
+          "text": "雨花台阵地失守，日军迫近中华门。",
+          "locations": [
+            "loc-10",
+            "loc-9"
+          ]
+        }
+      ],
+      "situation": [
+        {
+          "at": 0,
+          "date": "12 月 9 日至 12 日白天",
+          "caption": "守军在光华门一带阻击日军。"
+        },
+        {
+          "at": 0.77,
+          "date": "12 月 9 日至 12 日白天",
+          "caption": "雨花台失守，中华门正面暴露。"
+        }
+      ]
+    },
+    {
+      "id": "phase-3",
+      "index": 3,
+      "title": "撤退令与下关渡口",
+      "dateLabel": "12 月 12 日夜至 13 日",
+      "narrative": "唐生智下令各部突围或渡江。命令未能有效传达，许多人拥向挹江门，试图从下关渡过长江。船只严重不足，大批官兵滞留，日军进入南京。",
+      "highlights": [
+        "失序撤退使渡口拥堵",
+        "过江路线只代表部分撤离人员"
+      ],
+      "durationMs": 16800,
+      "movements": [
+        {
+          "id": "m-3-1",
+          "factionId": "b",
+          "unitLabel": "向江边撤退",
+          "type": "retreat",
+          "path": [
+            [
+              118.79,
+              32.05
+            ],
+            [
+              118.771,
+              32.066
+            ],
+            [
+              118.75,
+              32.081
+            ],
+            [
+              118.733,
+              32.089
+            ]
+          ],
+          "smooth": false,
+          "startRatio": 0.0,
+          "endRatio": 0.6,
+          "width": 3
+        },
+        {
+          "id": "m-3-2",
+          "factionId": "b",
+          "unitLabel": "渡江人员",
+          "type": "retreat",
+          "path": [
+            [
+              118.733,
+              32.089
+            ],
+            [
+              118.725,
+              32.096
+            ],
+            [
+              118.718,
+              32.103
+            ]
+          ],
+          "smooth": false,
+          "startRatio": 0.43,
+          "endRatio": 0.78,
+          "width": 1
+        },
+        {
+          "id": "m-3-3",
+          "factionId": "j",
+          "unitLabel": "入城日军",
+          "type": "advance",
+          "path": [
+            [
+              118.776,
+              32.012
+            ],
+            [
+              118.782,
+              32.028
+            ],
+            [
+              118.79,
+              32.05
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.52,
+          "endRatio": 0.92,
+          "width": 2
+        },
+        {
+          "id": "m-3-4",
+          "factionId": "j",
+          "unitLabel": "东侧日军",
+          "type": "advance",
+          "path": [
+            [
+              118.815,
+              32.024
+            ],
+            [
+              118.808,
+              32.04
+            ],
+            [
+              118.79,
+              32.05
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.6,
+          "endRatio": 0.93,
+          "width": 2
+        }
+      ],
+      "frontlines": [],
+      "encirclements": [],
+      "controlChanges": [
+        {
+          "locationId": "loc-8",
+          "newController": "j",
+          "triggerAtRatio": 0.62,
+          "eventNote": "城门守军撤离"
+        },
+        {
+          "locationId": "loc-7",
+          "newController": "j",
+          "triggerAtRatio": 0.82,
+          "eventNote": "东郊守军突围"
+        },
+        {
+          "locationId": "loc-1",
+          "newController": "j",
+          "triggerAtRatio": 0.92,
+          "eventNote": "十二月十三日南京沦陷"
+        },
+        {
+          "locationId": "loc-11",
+          "newController": "j",
+          "triggerAtRatio": 0.96,
+          "eventNote": "城西北防线瓦解"
+        },
+        {
+          "locationId": "loc-12",
+          "newController": "j",
+          "triggerAtRatio": 0.98,
+          "eventNote": "日军进入江岸地区"
+        }
+      ],
+      "annotations": [],
+      "camera": {
+        "center": [
+          118.779,
+          32.0575
+        ],
+        "zoom": 11,
+        "bounds": [
+          [
+            118.6862,
+            31.99195
+          ],
+          [
+            118.8718,
+            32.12305
+          ]
+        ]
+      },
+      "commentary": [
+        {
+          "at": 0,
+          "text": "南京守军接到撤退命令，各部之间已很难协调。",
+          "locations": [
+            "loc-1"
+          ]
+        },
+        {
+          "at": 0.32,
+          "text": "许多官兵挤向挹江门，再到下关寻找渡船。",
+          "locations": [
+            "loc-11",
+            "loc-12"
+          ]
+        },
+        {
+          "at": 0.65,
+          "text": "只有部分人员渡向浦口，十三日南京沦陷。",
+          "locations": [
+            "loc-13",
+            "loc-1"
+          ]
+        }
+      ],
+      "situation": [
+        {
+          "at": 0,
+          "date": "12 月 12 日夜至 13 日",
+          "caption": "守军接到撤退令，陆路出口已少。"
+        },
+        {
+          "at": 0.65,
+          "date": "12 月 12 日夜至 13 日",
+          "caption": "下关船只不足，大量官兵滞留江边。"
+        }
+      ]
+    }
+  ],
+  "dynastyId": "republic-prewar",
+  "defaultOverlay": {
+    "showRailways": true,
+    "showModernBorders": false
+  },
+  "persistTrail": true,
+  "overviewCamera": {
+    "center": [
+      119.179,
+      31.848
+    ],
+    "zoom": 8.57,
+    "bounds": [
+      [
+        118.58892,
+        31.36224
+      ],
+      [
+        119.76908,
+        32.33376
+      ]
+    ]
+  }
+}

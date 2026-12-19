@@ -1,0 +1,1029 @@
+{
+  "category": "anti_japanese",
+  "id": "expedition_1943",
+  "title": "中国远征军",
+  "subtitle": "滇西反攻与缅北战役",
+  "dateRange": "1943.10 – 1945.03",
+  "locationCoord": [
+    98.49,
+    25.02
+  ],
+  "summary": "日军占领缅甸后，滇缅公路中断。中国驻印军在缅北推进，滇西远征军强渡怒江，两线作战以恢复陆路国际运输。",
+  "outcome": "中印公路经缅北与滇缅公路接通，首批车队驶抵昆明。盟军继续向缅甸腹地进攻。",
+  "factions": {
+    "b": {
+      "name": "中国驻印军、远征军及盟军",
+      "shortName": "中国军队与盟军",
+      "commanders": [
+        "卫立煌",
+        "郑洞国",
+        "孙立人",
+        "史迪威"
+      ],
+      "initialStrength": "驻印军及滇西远征军",
+      "color": "#2563EB"
+    },
+    "j": {
+      "name": "侵华日军",
+      "shortName": "日军",
+      "commanders": [
+        "河边正三",
+        "本多政材"
+      ],
+      "initialStrength": "第十八、第五十六师团等",
+      "color": "#D97706"
+    }
+  },
+  "keyLocations": [
+    {
+      "id": "loc-1",
+      "name": "利多",
+      "coord": [
+        95.76,
+        27.292
+      ],
+      "importance": "major",
+      "initialController": "b",
+      "modernNote": "今印度雷多"
+    },
+    {
+      "id": "loc-2",
+      "name": "新平洋",
+      "coord": [
+        96.15,
+        26.34
+      ],
+      "importance": "minor",
+      "initialController": "j"
+    },
+    {
+      "id": "loc-3",
+      "name": "密支那",
+      "coord": [
+        97.396,
+        25.383
+      ],
+      "importance": "major",
+      "initialController": "j"
+    },
+    {
+      "id": "loc-4",
+      "name": "孟拱",
+      "coord": [
+        96.936,
+        25.298
+      ],
+      "importance": "minor",
+      "initialController": "j"
+    },
+    {
+      "id": "loc-5",
+      "name": "八莫",
+      "coord": [
+        97.24,
+        24.27
+      ],
+      "importance": "minor",
+      "initialController": "j"
+    },
+    {
+      "id": "loc-6",
+      "name": "南坎",
+      "coord": [
+        97.693,
+        23.833
+      ],
+      "importance": "minor",
+      "initialController": "j"
+    },
+    {
+      "id": "loc-7",
+      "name": "芒友",
+      "coord": [
+        97.96,
+        24.05
+      ],
+      "importance": "minor",
+      "initialController": "j"
+    },
+    {
+      "id": "loc-8",
+      "name": "保山",
+      "coord": [
+        99.169,
+        25.112
+      ],
+      "importance": "major",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-9",
+      "name": "腾冲",
+      "coord": [
+        98.49,
+        25.02
+      ],
+      "importance": "major",
+      "initialController": "j"
+    },
+    {
+      "id": "loc-10",
+      "name": "松山",
+      "coord": [
+        98.825,
+        24.93
+      ],
+      "importance": "major",
+      "initialController": "j"
+    },
+    {
+      "id": "loc-11",
+      "name": "龙陵",
+      "coord": [
+        98.69,
+        24.59
+      ],
+      "importance": "major",
+      "initialController": "j"
+    },
+    {
+      "id": "loc-12",
+      "name": "畹町",
+      "coord": [
+        98.08,
+        24.083
+      ],
+      "importance": "minor",
+      "initialController": "j"
+    },
+    {
+      "id": "loc-13",
+      "name": "腊戍",
+      "coord": [
+        97.75,
+        22.93
+      ],
+      "importance": "minor",
+      "initialController": "j"
+    }
+  ],
+  "phases": [
+    {
+      "id": "phase-1",
+      "index": 1,
+      "title": "穿越胡康河谷",
+      "dateLabel": "1943.10 – 1944.04",
+      "narrative": "驻印军自印度东北部进入缅北，在新平洋以南逐次突破防御。工兵沿进军方向修筑公路，保障后续运输。",
+      "highlights": [
+        "前线推进与道路修筑同步",
+        "穿越缅北丛林"
+      ],
+      "durationMs": 16800,
+      "movements": [
+        {
+          "id": "m-1-1",
+          "factionId": "b",
+          "unitLabel": "新编第三十八师",
+          "type": "advance",
+          "path": [
+            [
+              95.76,
+              27.292
+            ],
+            [
+              96.07,
+              26.84
+            ],
+            [
+              96.15,
+              26.34
+            ],
+            [
+              96.46,
+              26.13
+            ],
+            [
+              96.64,
+              25.77
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.0,
+          "endRatio": 0.7,
+          "width": 2
+        },
+        {
+          "id": "m-1-2",
+          "factionId": "b",
+          "unitLabel": "驻印军侧翼",
+          "type": "flank",
+          "path": [
+            [
+              96.12,
+              26.61
+            ],
+            [
+              96.72,
+              26.26
+            ],
+            [
+              96.82,
+              25.94
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.1,
+          "endRatio": 0.76,
+          "width": 1
+        }
+      ],
+      "frontlines": [
+        {
+          "id": "f-1-1",
+          "factionId": "j",
+          "label": "河谷防御",
+          "line": [
+            [
+              96.21,
+              26.17
+            ],
+            [
+              96.54,
+              26.02
+            ],
+            [
+              96.87,
+              26.01
+            ]
+          ],
+          "style": "defense"
+        }
+      ],
+      "encirclements": [],
+      "controlChanges": [
+        {
+          "locationId": "loc-2",
+          "newController": "b",
+          "triggerAtRatio": 0.4,
+          "eventNote": "占领新平洋"
+        }
+      ],
+      "annotations": [],
+      "camera": {
+        "center": [
+          96.315,
+          26.531
+        ],
+        "zoom": 7.54,
+        "bounds": [
+          [
+            95.37869,
+            25.48082
+          ],
+          [
+            97.25131,
+            27.58118
+          ]
+        ]
+      },
+      "commentary": [
+        {
+          "at": 0,
+          "text": "滇缅公路被截断后，中国驻印军从印度东北部向缅北进发。",
+          "locations": []
+        },
+        {
+          "at": 0.32,
+          "text": "新编第三十八师进至新平洋，与侧翼部队一道向河谷南面推进。",
+          "locations": [
+            "loc-2"
+          ]
+        },
+        {
+          "at": 0.65,
+          "text": "前线部队穿过丛林，工兵跟着修路，让补给能沿新路运上来。",
+          "locations": []
+        }
+      ]
+    },
+    {
+      "id": "phase-2",
+      "index": 2,
+      "title": "密支那攻坚，滇西渡江",
+      "dateLabel": "1944.05 – 08",
+      "narrative": "中美突击部队迂回进抵密支那机场，经过两个多月攻坚占领城区。同时，滇西远征军分路强渡怒江，向高黎贡山西侧推进。",
+      "highlights": [
+        "先夺机场再攻城区",
+        "滇西兵分数路渡江"
+      ],
+      "durationMs": 16800,
+      "movements": [
+        {
+          "id": "m-2-1",
+          "factionId": "b",
+          "unitLabel": "中美突击部队",
+          "type": "flank",
+          "path": [
+            [
+              96.69,
+              26.07
+            ],
+            [
+              97.06,
+              25.93
+            ],
+            [
+              97.16,
+              25.56
+            ],
+            [
+              97.396,
+              25.383
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.0,
+          "endRatio": 0.7,
+          "width": 2
+        },
+        {
+          "id": "m-2-2",
+          "factionId": "b",
+          "unitLabel": "驻印军",
+          "type": "advance",
+          "path": [
+            [
+              96.63,
+              25.83
+            ],
+            [
+              96.936,
+              25.298
+            ],
+            [
+              97.26,
+              25.36
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.1,
+          "endRatio": 0.76,
+          "width": 2
+        },
+        {
+          "id": "m-2-3",
+          "factionId": "b",
+          "unitLabel": "远征军北路",
+          "type": "advance",
+          "path": [
+            [
+              99.04,
+              25.61
+            ],
+            [
+              98.77,
+              25.51
+            ],
+            [
+              98.59,
+              25.17
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.2,
+          "endRatio": 0.82,
+          "width": 2
+        },
+        {
+          "id": "m-2-4",
+          "factionId": "b",
+          "unitLabel": "远征军南路",
+          "type": "advance",
+          "path": [
+            [
+              99.169,
+              25.112
+            ],
+            [
+              98.97,
+              24.95
+            ],
+            [
+              98.88,
+              24.93
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.3,
+          "endRatio": 0.88,
+          "width": 2
+        }
+      ],
+      "frontlines": [
+        {
+          "id": "f-2-1",
+          "factionId": "j",
+          "label": "怒江西岸",
+          "line": [
+            [
+              98.83,
+              25.72
+            ],
+            [
+              98.82,
+              25.38
+            ],
+            [
+              98.89,
+              25.02
+            ],
+            [
+              98.9,
+              24.67
+            ]
+          ],
+          "style": "defense"
+        }
+      ],
+      "encirclements": [],
+      "controlChanges": [
+        {
+          "locationId": "loc-4",
+          "newController": "b",
+          "triggerAtRatio": 0.56,
+          "eventNote": "收复孟拱"
+        },
+        {
+          "locationId": "loc-3",
+          "newController": "b",
+          "triggerAtRatio": 0.92,
+          "eventNote": "密支那战斗结束"
+        }
+      ],
+      "annotations": [],
+      "camera": {
+        "center": [
+          97.8995,
+          25.37
+        ],
+        "zoom": 7.61,
+        "bounds": [
+          [
+            96.27454,
+            24.404
+          ],
+          [
+            99.52446,
+            26.336
+          ]
+        ]
+      },
+      "commentary": [
+        {
+          "at": 0,
+          "text": "缅北战场上，中美突击部队绕到密支那，先夺机场再攻城区。",
+          "locations": [
+            "loc-3"
+          ]
+        },
+        {
+          "at": 0.32,
+          "text": "东面也有行动，滇西远征军分路渡过怒江，向高黎贡山西侧推进。",
+          "locations": []
+        },
+        {
+          "at": 0.65,
+          "text": "缅北的驻印军收复孟拱，密支那城区也在两个多月的攻坚后被拿下。",
+          "locations": [
+            "loc-4",
+            "loc-3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phase-3",
+      "index": 3,
+      "title": "松山、腾冲与龙陵",
+      "dateLabel": "1944.06 – 11",
+      "narrative": "松山日军工事扼守公路，远征军以坑道爆破配合突击。北线逐街争夺腾冲，南线反复攻击龙陵。9 月松山、腾冲相继收复，11 月龙陵战斗结束。",
+      "highlights": [
+        "松山控制滇缅公路",
+        "南北两线压缩日军据点"
+      ],
+      "durationMs": 16800,
+      "movements": [
+        {
+          "id": "m-3-1",
+          "factionId": "b",
+          "unitLabel": "第八军",
+          "type": "advance",
+          "path": [
+            [
+              98.98,
+              24.967
+            ],
+            [
+              98.883,
+              24.94
+            ],
+            [
+              98.825,
+              24.93
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.0,
+          "endRatio": 0.7,
+          "width": 2
+        },
+        {
+          "id": "m-3-2",
+          "factionId": "b",
+          "unitLabel": "第二十集团军",
+          "type": "advance",
+          "path": [
+            [
+              98.58,
+              25.29
+            ],
+            [
+              98.47,
+              25.16
+            ],
+            [
+              98.49,
+              25.02
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.1,
+          "endRatio": 0.76,
+          "width": 2
+        },
+        {
+          "id": "m-3-3",
+          "factionId": "b",
+          "unitLabel": "第十一集团军",
+          "type": "advance",
+          "path": [
+            [
+              98.97,
+              24.87
+            ],
+            [
+              98.78,
+              24.64
+            ],
+            [
+              98.69,
+              24.59
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.2,
+          "endRatio": 0.82,
+          "width": 2
+        }
+      ],
+      "frontlines": [],
+      "encirclements": [
+        {
+          "id": "e-3-1",
+          "attackerFactionId": "b",
+          "trappedFactionId": "j",
+          "label": "松山攻坚",
+          "center": [
+            98.825,
+            24.93
+          ],
+          "polygon": [
+            [
+              98.88182,
+              24.93
+            ],
+            [
+              98.88207,
+              24.93651
+            ],
+            [
+              98.87985,
+              24.94283
+            ],
+            [
+              98.87577,
+              24.94862
+            ],
+            [
+              98.87057,
+              24.95384
+            ],
+            [
+              98.86463,
+              24.95854
+            ],
+            [
+              98.85793,
+              24.96263
+            ],
+            [
+              98.85032,
+              24.96578
+            ],
+            [
+              98.84196,
+              24.96758
+            ],
+            [
+              98.83334,
+              24.96793
+            ],
+            [
+              98.825,
+              24.96722
+            ],
+            [
+              98.81706,
+              24.96611
+            ],
+            [
+              98.80916,
+              24.96509
+            ],
+            [
+              98.80085,
+              24.96413
+            ],
+            [
+              98.79207,
+              24.96263
+            ],
+            [
+              98.78355,
+              24.95984
+            ],
+            [
+              98.7765,
+              24.95537
+            ],
+            [
+              98.77195,
+              24.94946
+            ],
+            [
+              98.77015,
+              24.94283
+            ],
+            [
+              98.77047,
+              24.93622
+            ],
+            [
+              98.77182,
+              24.93
+            ],
+            [
+              98.77342,
+              24.92412
+            ],
+            [
+              98.77523,
+              24.91836
+            ],
+            [
+              98.77776,
+              24.91267
+            ],
+            [
+              98.78157,
+              24.90728
+            ],
+            [
+              98.78685,
+              24.90253
+            ],
+            [
+              98.79327,
+              24.89856
+            ],
+            [
+              98.80038,
+              24.89521
+            ],
+            [
+              98.80797,
+              24.89225
+            ],
+            [
+              98.81614,
+              24.88971
+            ],
+            [
+              98.825,
+              24.88802
+            ],
+            [
+              98.83426,
+              24.88788
+            ],
+            [
+              98.84316,
+              24.88977
+            ],
+            [
+              98.85079,
+              24.89356
+            ],
+            [
+              98.85673,
+              24.89856
+            ],
+            [
+              98.86133,
+              24.90384
+            ],
+            [
+              98.86549,
+              24.90882
+            ],
+            [
+              98.86996,
+              24.91351
+            ],
+            [
+              98.87477,
+              24.91836
+            ],
+            [
+              98.87911,
+              24.92383
+            ],
+            [
+              98.88182,
+              24.93
+            ]
+          ],
+          "appearAtRatio": 0.41
+        }
+      ],
+      "controlChanges": [
+        {
+          "locationId": "loc-10",
+          "newController": "b",
+          "triggerAtRatio": 0.63,
+          "eventNote": "收复松山"
+        },
+        {
+          "locationId": "loc-9",
+          "newController": "b",
+          "triggerAtRatio": 0.72,
+          "eventNote": "收复腾冲"
+        },
+        {
+          "locationId": "loc-11",
+          "newController": "b",
+          "triggerAtRatio": 0.94,
+          "eventNote": "收复龙陵"
+        }
+      ],
+      "annotations": [],
+      "camera": {
+        "center": [
+          98.725,
+          24.94
+        ],
+        "zoom": 8.68,
+        "bounds": [
+          [
+            98.3001,
+            24.457
+          ],
+          [
+            99.1499,
+            25.423
+          ]
+        ]
+      },
+      "commentary": [
+        {
+          "at": 0,
+          "text": "松山工事卡住滇缅公路，第八军挖掘坑道，用爆破掩护突击。",
+          "locations": [
+            "loc-10"
+          ]
+        },
+        {
+          "at": 0.32,
+          "text": "北面的部队在腾冲逐街争夺，南面的部队反复进攻龙陵。",
+          "locations": [
+            "loc-9",
+            "loc-11"
+          ]
+        },
+        {
+          "at": 0.65,
+          "text": "松山、腾冲先后收复，龙陵战斗结束后，远征军继续向畹町推进。",
+          "locations": [
+            "loc-10",
+            "loc-9",
+            "loc-11",
+            "loc-12"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phase-4",
+      "index": 4,
+      "title": "芒友会师，公路接通",
+      "dateLabel": "1944.12 – 1945.03",
+      "narrative": "驻印军经八莫、南坎向东北推进，远征军经畹町进入缅北。1945 年 1 月两军在芒友一带会师，公路运输恢复，随后部队继续向腊戍推进。",
+      "highlights": [
+        "两支部队打通陆路交通",
+        "车队沿公路进入云南"
+      ],
+      "durationMs": 16800,
+      "movements": [
+        {
+          "id": "m-4-1",
+          "factionId": "b",
+          "unitLabel": "驻印军",
+          "type": "advance",
+          "path": [
+            [
+              97.396,
+              25.383
+            ],
+            [
+              97.24,
+              24.27
+            ],
+            [
+              97.693,
+              23.833
+            ],
+            [
+              97.96,
+              24.05
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.0,
+          "endRatio": 0.7,
+          "width": 2
+        },
+        {
+          "id": "m-4-2",
+          "factionId": "b",
+          "unitLabel": "远征军",
+          "type": "advance",
+          "path": [
+            [
+              98.69,
+              24.59
+            ],
+            [
+              98.58,
+              24.43
+            ],
+            [
+              98.08,
+              24.083
+            ],
+            [
+              97.96,
+              24.05
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.1,
+          "endRatio": 0.76,
+          "width": 2
+        },
+        {
+          "id": "m-4-3",
+          "factionId": "b",
+          "unitLabel": "南进部队",
+          "type": "advance",
+          "path": [
+            [
+              97.693,
+              23.833
+            ],
+            [
+              97.93,
+              23.32
+            ],
+            [
+              97.75,
+              22.93
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.55,
+          "endRatio": 0.97,
+          "width": 2
+        }
+      ],
+      "frontlines": [],
+      "encirclements": [],
+      "controlChanges": [
+        {
+          "locationId": "loc-5",
+          "newController": "b",
+          "triggerAtRatio": 0.21,
+          "eventNote": "驻印军占领八莫"
+        },
+        {
+          "locationId": "loc-6",
+          "newController": "b",
+          "triggerAtRatio": 0.43,
+          "eventNote": "驻印军进入南坎"
+        },
+        {
+          "locationId": "loc-12",
+          "newController": "b",
+          "triggerAtRatio": 0.49,
+          "eventNote": "远征军收复畹町"
+        },
+        {
+          "locationId": "loc-7",
+          "newController": "b",
+          "triggerAtRatio": 0.76,
+          "eventNote": "芒友会师"
+        },
+        {
+          "locationId": "loc-13",
+          "newController": "b",
+          "triggerAtRatio": 0.98,
+          "eventNote": "占领腊戍"
+        }
+      ],
+      "annotations": [],
+      "camera": {
+        "center": [
+          97.965,
+          24.1565
+        ],
+        "zoom": 6.88,
+        "bounds": [
+          [
+            96.48529,
+            22.46393
+          ],
+          [
+            99.44471,
+            25.84907
+          ]
+        ]
+      },
+      "commentary": [
+        {
+          "at": 0,
+          "text": "驻印军经过八莫和南坎向东北走，远征军从畹町进入缅北。",
+          "locations": [
+            "loc-5",
+            "loc-6",
+            "loc-12"
+          ]
+        },
+        {
+          "at": 0.32,
+          "text": "两支队伍在芒友会合，中印公路终于接上了滇缅公路。",
+          "locations": [
+            "loc-7"
+          ]
+        },
+        {
+          "at": 0.65,
+          "text": "首批车队沿公路驶抵昆明，前线部队则继续向腊戍推进。",
+          "locations": [
+            "loc-13"
+          ]
+        }
+      ]
+    }
+  ],
+  "dynastyId": "republic-prewar",
+  "defaultOverlay": {
+    "showRailways": true,
+    "showModernBorders": false
+  },
+  "overviewCamera": {
+    "center": [
+      97.4645,
+      25.111
+    ],
+    "zoom": 6.04,
+    "bounds": [
+      [
+        94.81306,
+        22.10122
+      ],
+      [
+        100.11594,
+        28.12078
+      ]
+    ]
+  }
+}

@@ -1,0 +1,599 @@
+{
+  "category": "ancient",
+  "id": "feishui_383",
+  "title": "淝水之战",
+  "subtitle": "寿阳城下的渡河决战",
+  "dateRange": "383 年",
+  "locationCoord": [
+    116.785,
+    32.575
+  ],
+  "summary": "前秦灭前燕、前凉后大举南征。各路军队相距甚远。东晋集中北府兵向淮南增援，力图在前秦大军到齐之前击破其前锋。",
+  "outcome": "前秦军队在淝水西岸溃败，东晋得以维持江南统治。前秦对北方的控制迅速瓦解。",
+  "factions": {
+    "g": {
+      "name": "东晋北府兵等",
+      "shortName": "晋军",
+      "commanders": [
+        "谢石",
+        "谢玄",
+        "刘牢之"
+      ],
+      "initialStrength": "史载约 8 万人",
+      "strengthNumber": 80000,
+      "color": "#21B7A3"
+    },
+    "o": {
+      "name": "前秦南征军",
+      "shortName": "秦军",
+      "commanders": [
+        "苻坚",
+        "苻融",
+        "梁成"
+      ],
+      "initialStrength": "各路号称百万，临阵数未定",
+      "color": "#EAAC42"
+    }
+  },
+  "keyLocations": [
+    {
+      "id": "loc-1",
+      "name": "长安",
+      "coord": [
+        108.94,
+        34.26
+      ],
+      "importance": "major",
+      "initialController": "o",
+      "modernNote": "今陕西西安"
+    },
+    {
+      "id": "loc-2",
+      "name": "项城",
+      "coord": [
+        114.87,
+        33.44
+      ],
+      "importance": "minor",
+      "initialController": "o",
+      "modernNote": "今河南项城附近"
+    },
+    {
+      "id": "loc-3",
+      "name": "寿阳",
+      "coord": [
+        116.785,
+        32.575
+      ],
+      "importance": "major",
+      "initialController": "g",
+      "modernNote": "今安徽寿县古城，亦称寿春"
+    },
+    {
+      "id": "loc-4",
+      "name": "洛涧",
+      "coord": [
+        117.125,
+        32.677
+      ],
+      "importance": "minor",
+      "initialController": "o",
+      "modernNote": "今安徽淮南洛河一带"
+    },
+    {
+      "id": "loc-5",
+      "name": "八公山",
+      "coord": [
+        116.8,
+        32.655
+      ],
+      "importance": "minor",
+      "initialController": "neutral"
+    },
+    {
+      "id": "loc-6",
+      "name": "京口",
+      "coord": [
+        119.44,
+        32.2
+      ],
+      "importance": "major",
+      "initialController": "g",
+      "modernNote": "今江苏镇江"
+    },
+    {
+      "id": "loc-7",
+      "name": "建康",
+      "coord": [
+        118.78,
+        32.06
+      ],
+      "importance": "minor",
+      "initialController": "g",
+      "modernNote": "今江苏南京"
+    }
+  ],
+  "phases": [
+    {
+      "id": "phase-1",
+      "index": 1,
+      "title": "前秦南下，攻占寿阳",
+      "dateLabel": "太元八年秋",
+      "narrative": "苻融率前锋攻取寿阳，梁成屯兵洛涧，阻拦晋军增援。苻坚的后续兵力仍在途中，晋军由京口等地向淮南集中。",
+      "highlights": [
+        "秦军各部尚未会齐",
+        "晋军从东面增援"
+      ],
+      "durationMs": 16800,
+      "movements": [
+        {
+          "id": "m-1-1",
+          "factionId": "o",
+          "unitLabel": "前秦大军",
+          "type": "advance",
+          "path": [
+            [
+              108.94,
+              34.26
+            ],
+            [
+              112.47,
+              34.64
+            ],
+            [
+              114.87,
+              33.44
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.0,
+          "endRatio": 0.7,
+          "width": 3
+        },
+        {
+          "id": "m-1-2",
+          "factionId": "o",
+          "unitLabel": "苻融前锋",
+          "type": "advance",
+          "path": [
+            [
+              114.85,
+              33.66
+            ],
+            [
+              115.81,
+              32.91
+            ],
+            [
+              116.785,
+              32.575
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.1,
+          "endRatio": 0.76,
+          "width": 2
+        },
+        {
+          "id": "m-1-3",
+          "factionId": "g",
+          "unitLabel": "晋军",
+          "type": "advance",
+          "path": [
+            [
+              119.44,
+              32.2
+            ],
+            [
+              119.22,
+              32.46
+            ],
+            [
+              118.07,
+              32.89
+            ],
+            [
+              117.36,
+              32.73
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.2,
+          "endRatio": 0.82,
+          "width": 2
+        }
+      ],
+      "frontlines": [],
+      "encirclements": [],
+      "controlChanges": [
+        {
+          "locationId": "loc-3",
+          "newController": "o",
+          "triggerAtRatio": 0.72,
+          "eventNote": "秦军占领寿阳"
+        }
+      ],
+      "annotations": [],
+      "camera": {
+        "center": [
+          114.19,
+          33.42
+        ],
+        "zoom": 5.56,
+        "bounds": [
+          [
+            107.47,
+            30.88023
+          ],
+          [
+            120.91,
+            35.95977
+          ]
+        ]
+      },
+      "commentary": [
+        {
+          "at": 0,
+          "text": "前秦各路大军相距很远，苻融率领的前锋先到寿阳。",
+          "locations": [
+            "loc-3"
+          ]
+        },
+        {
+          "at": 0.32,
+          "text": "苻融攻占寿阳，梁成驻守东面的洛涧，拦住晋军增援路线。",
+          "locations": [
+            "loc-3",
+            "loc-4"
+          ]
+        },
+        {
+          "at": 0.65,
+          "text": "晋军向淮南集结，准备赶在前秦大军会合前先打前锋。",
+          "locations": []
+        }
+      ]
+    },
+    {
+      "id": "phase-2",
+      "index": 2,
+      "title": "刘牢之突袭洛涧",
+      "dateLabel": "太元八年冬 · 洛涧",
+      "narrative": "朱序告知晋军前秦各部尚未到齐。刘牢之率精兵攻击洛涧，分兵截断秦军退向渡口的道路，晋军主力得以继续向西。",
+      "highlights": [
+        "先破秦军前哨",
+        "水陆并进至淝水"
+      ],
+      "durationMs": 16800,
+      "movements": [
+        {
+          "id": "m-2-1",
+          "factionId": "g",
+          "unitLabel": "刘牢之部",
+          "type": "advance",
+          "path": [
+            [
+              117.52,
+              32.7
+            ],
+            [
+              117.3,
+              32.65
+            ],
+            [
+              117.125,
+              32.677
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.0,
+          "endRatio": 0.7,
+          "width": 2
+        },
+        {
+          "id": "m-2-2",
+          "factionId": "g",
+          "unitLabel": "侧翼部队",
+          "type": "flank",
+          "path": [
+            [
+              117.29,
+              32.56
+            ],
+            [
+              117.12,
+              32.59
+            ],
+            [
+              117.058,
+              32.711
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.1,
+          "endRatio": 0.76,
+          "width": 1
+        },
+        {
+          "id": "m-2-3",
+          "factionId": "g",
+          "unitLabel": "晋军主力",
+          "type": "advance",
+          "path": [
+            [
+              117.34,
+              32.75
+            ],
+            [
+              117.125,
+              32.677
+            ],
+            [
+              116.925,
+              32.621
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.47,
+          "endRatio": 0.91,
+          "width": 2
+        }
+      ],
+      "frontlines": [
+        {
+          "id": "f-2-1",
+          "factionId": "o",
+          "label": "洛涧阵地",
+          "line": [
+            [
+              117.11,
+              32.77
+            ],
+            [
+              117.125,
+              32.677
+            ],
+            [
+              117.14,
+              32.559
+            ]
+          ],
+          "style": "defense"
+        }
+      ],
+      "encirclements": [],
+      "controlChanges": [
+        {
+          "locationId": "loc-4",
+          "newController": "g",
+          "triggerAtRatio": 0.64,
+          "eventNote": "晋军攻克洛涧"
+        }
+      ],
+      "annotations": [],
+      "camera": {
+        "center": [
+          117.2225,
+          32.6645
+        ],
+        "zoom": 9.7,
+        "bounds": [
+          [
+            116.8417,
+            32.51891
+          ],
+          [
+            117.6033,
+            32.81009
+          ]
+        ]
+      },
+      "commentary": [
+        {
+          "at": 0,
+          "text": "朱序带来消息，秦军还没到齐，晋军决定先攻洛涧。",
+          "locations": [
+            "loc-4"
+          ]
+        },
+        {
+          "at": 0.32,
+          "text": "刘牢之率精兵正面突击，另派一支部队截断通往渡口的退路。",
+          "locations": []
+        },
+        {
+          "at": 0.65,
+          "text": "洛涧阵地被攻破，晋军主力得以水陆并进，向西抵达淝水。",
+          "locations": [
+            "loc-4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phase-3",
+      "index": 3,
+      "title": "秦军退阵，晋军渡水",
+      "dateLabel": "太元八年冬 · 淝水",
+      "narrative": "两军隔淝水对峙。秦军同意稍退，准备趁晋军半渡发起攻击。后退旋即演变为溃散，谢玄等率军渡水，秦军主将苻融战死。",
+      "highlights": [
+        "后退命令引发失序",
+        "晋军渡河追击"
+      ],
+      "durationMs": 16800,
+      "movements": [
+        {
+          "id": "m-3-1",
+          "factionId": "o",
+          "unitLabel": "前秦前排",
+          "type": "retreat",
+          "path": [
+            [
+              116.825,
+              32.57
+            ],
+            [
+              116.778,
+              32.55
+            ],
+            [
+              116.71,
+              32.589
+            ]
+          ],
+          "smooth": false,
+          "startRatio": 0.0,
+          "endRatio": 0.56,
+          "width": 1
+        },
+        {
+          "id": "m-3-2",
+          "factionId": "g",
+          "unitLabel": "晋军",
+          "type": "advance",
+          "path": [
+            [
+              116.972,
+              32.574
+            ],
+            [
+              116.883,
+              32.565
+            ],
+            [
+              116.785,
+              32.575
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.3,
+          "endRatio": 0.82,
+          "width": 3
+        },
+        {
+          "id": "m-3-3",
+          "factionId": "g",
+          "unitLabel": "晋军追兵",
+          "type": "flank",
+          "path": [
+            [
+              116.921,
+              32.61
+            ],
+            [
+              116.829,
+              32.627
+            ],
+            [
+              116.715,
+              32.67
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.48,
+          "endRatio": 0.95,
+          "width": 1
+        }
+      ],
+      "frontlines": [
+        {
+          "id": "f-3-1",
+          "factionId": "o",
+          "label": "秦军临水阵线",
+          "line": [
+            [
+              116.831,
+              32.617
+            ],
+            [
+              116.825,
+              32.57
+            ],
+            [
+              116.831,
+              32.511
+            ]
+          ],
+          "style": "defense"
+        }
+      ],
+      "encirclements": [],
+      "controlChanges": [
+        {
+          "locationId": "loc-3",
+          "newController": "g",
+          "triggerAtRatio": 0.94,
+          "eventNote": "晋军收复寿阳"
+        }
+      ],
+      "annotations": [
+        {
+          "coord": [
+            116.851,
+            32.548
+          ],
+          "text": "渡淝水",
+          "type": "battle"
+        }
+      ],
+      "camera": {
+        "center": [
+          116.841,
+          32.5905
+        ],
+        "zoom": 10.71,
+        "bounds": [
+          [
+            116.6554,
+            32.48079
+          ],
+          [
+            117.0266,
+            32.70021
+          ]
+        ]
+      },
+      "commentary": [
+        {
+          "at": 0,
+          "text": "两军隔淝水对峙，秦军打算稍稍后退，等晋军渡到一半再打。",
+          "locations": []
+        },
+        {
+          "at": 0.32,
+          "text": "秦军一退便阵形大乱，谢玄等人抓住机会率军渡水。",
+          "locations": []
+        },
+        {
+          "at": 0.65,
+          "text": "晋军乘势追击，苻融战死，寿阳重新回到东晋手中。",
+          "locations": [
+            "loc-3"
+          ]
+        }
+      ]
+    }
+  ],
+  "dynastyId": "northern-southern",
+  "defaultOverlay": {
+    "showRailways": false,
+    "showModernBorders": false
+  },
+  "overviewCamera": {
+    "center": [
+      114.19,
+      33.35
+    ],
+    "zoom": 5.56,
+    "bounds": [
+      [
+        107.47,
+        30.80818
+      ],
+      [
+        120.91,
+        35.89182
+      ]
+    ]
+  }
+}

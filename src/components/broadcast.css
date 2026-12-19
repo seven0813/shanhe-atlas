@@ -1,0 +1,160 @@
+.timeline .broadcast {
+  flex: none;
+  display: grid;
+  justify-items: stretch;
+  color: var(--muted);
+  gap: 3px;
+  padding-left: 14px;
+  border-left: 1px solid var(--line);
+}
+.broadcast .series-status {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 28px;
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  font-variant-numeric: tabular-nums;
+}
+.series-status strong {
+  margin-left: 10px;
+  font-weight: 500;
+  color: var(--accent);
+}
+.broadcast .next-battle {
+  padding: 5px 9px;
+  border-radius: 5px;
+  background: var(--accent);
+  color: var(--bg);
+  font-size: 12px;
+  gap: 6px;
+  white-space: nowrap;
+}
+.broadcast .next-battle:hover {
+  background: var(--accent-mid);
+}
+.next-battle b {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 13em;
+}
+.broadcast-actions {
+  display: flex;
+  gap: 4px;
+}
+.broadcast-actions button {
+  height: 30px;
+  padding: 0 6px;
+  font-size: 12px;
+  gap: 4px;
+  border-radius: 5px;
+  white-space: nowrap;
+  flex-direction: row;
+}
+.broadcast-actions i {
+  font-style: normal;
+}
+.broadcast-actions button.on {
+  color: var(--accent);
+  background: var(--weak);
+}
+.broadcast-actions button:hover {
+  background: var(--weak);
+}
+.broadcast-actions svg.lucide {
+  width: 16px;
+  height: 16px;
+}
+.speech-notice {
+  position: absolute;
+  bottom: calc(100% + 8px);
+  right: 0;
+  z-index: 3;
+  max-width: min(320px, 88vw);
+  padding: 10px 15px;
+  font-size: 13px;
+  color: var(--fg);
+  pointer-events: none;
+}
+.guide .story-line.now > span:first-child {
+  display: grid;
+  place-items: center;
+}
+@media (max-width: 1180px) {
+  .timeline .broadcast {
+    padding-left: 8px;
+  }
+  .broadcast-actions i {
+    display: none;
+  }
+  .broadcast .next-battle b {
+    max-width: 8em;
+  }
+}
+@media (max-width: 760px) {
+  .battling .timeline {
+    display: grid;
+    grid-template-columns: max-content minmax(0, 1fr);
+    grid-template-rows: 37px 37px;
+    gap: 0 5px;
+  }
+  .battling .timeline .controls {
+    border: 0;
+    padding-right: 0;
+    gap: clamp(5px, 2.5vw, 13px);
+  }
+  .battling .timeline .scroller {
+    grid-area: 2 / 1 / 3 / -1;
+  }
+  .battling .track.phases {
+    height: 36px;
+  }
+  .battling .phases .line {
+    top: 8px;
+  }
+  .battling .phases i {
+    top: 5px;
+  }
+  .battling .phases .current i {
+    top: 3px;
+  }
+  .battling .phases span {
+    top: 16px;
+  }
+  .timeline .broadcast {
+    border: 0;
+    padding-left: 0;
+    justify-self: end;
+    max-width: 100%;
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .broadcast:not(.complete) .series-status,
+  .broadcast.complete .broadcast-actions {
+    display: none;
+  }
+  .broadcast .next-battle {
+    max-width: 100%;
+    padding: 6px 8px;
+  }
+  .broadcast .next-battle b {
+    max-width: none;
+  }
+  .broadcast-actions button {
+    padding: 0 clamp(2px, 1vw, 8px);
+  }
+  .broadcast-actions {
+    gap: clamp(1px, 0.6vw, 5px);
+  }
+}
+@media (max-width: 345px) {
+  .broadcast-actions button {
+    padding: 0 2px;
+    font-size: 11px;
+    gap: 2px;
+  }
+  .broadcast .next-battle {
+    padding: 6px;
+    gap: 4px;
+    font-size: 11px;
+  }
+}

@@ -1,0 +1,986 @@
+{
+  "category": "ancient",
+  "id": "anshi_755",
+  "title": "安史之乱",
+  "subtitle": "范阳起兵、两京争夺与睢阳守战",
+  "dateRange": "755 – 763 年",
+  "locationCoord": [
+    112.45,
+    34.63
+  ],
+  "summary": "安禄山掌握河北边军，起兵后沿华北平原迅速南下。洛阳和长安接连陷落，唐廷依靠朔方军、各地守军与回纥援军逐步反攻。",
+  "outcome": "唐军最终收复两京，史朝义兵败身死。战乱重创北方社会，地方军镇在战后继续保持较强的独立性。",
+  "factions": {
+    "g": {
+      "name": "唐军及援军",
+      "shortName": "唐军",
+      "commanders": [
+        "郭子仪",
+        "李光弼",
+        "张巡",
+        "李俶"
+      ],
+      "initialStrength": "各镇军及回纥援军",
+      "color": "#21B7A3"
+    },
+    "o": {
+      "name": "安史叛军",
+      "shortName": "叛军",
+      "commanders": [
+        "安禄山",
+        "安庆绪",
+        "史思明",
+        "史朝义"
+      ],
+      "initialStrength": "范阳等镇兵力",
+      "color": "#EAAC42"
+    }
+  },
+  "keyLocations": [
+    {
+      "id": "loc-1",
+      "name": "范阳",
+      "coord": [
+        116.33,
+        39.88
+      ],
+      "importance": "major",
+      "initialController": "o",
+      "modernNote": "今北京西南"
+    },
+    {
+      "id": "loc-2",
+      "name": "邺城",
+      "coord": [
+        114.41,
+        36.28
+      ],
+      "importance": "minor",
+      "initialController": "g",
+      "modernNote": "今河北临漳西南"
+    },
+    {
+      "id": "loc-3",
+      "name": "洛阳",
+      "coord": [
+        112.45,
+        34.63
+      ],
+      "importance": "major",
+      "initialController": "g"
+    },
+    {
+      "id": "loc-4",
+      "name": "潼关",
+      "coord": [
+        110.28,
+        34.55
+      ],
+      "importance": "minor",
+      "initialController": "g"
+    },
+    {
+      "id": "loc-5",
+      "name": "长安",
+      "coord": [
+        108.94,
+        34.26
+      ],
+      "importance": "major",
+      "initialController": "g",
+      "modernNote": "今陕西西安"
+    },
+    {
+      "id": "loc-6",
+      "name": "睢阳",
+      "coord": [
+        115.61,
+        34.38
+      ],
+      "importance": "major",
+      "initialController": "g",
+      "modernNote": "今河南商丘南"
+    },
+    {
+      "id": "loc-7",
+      "name": "灵武",
+      "coord": [
+        106.34,
+        38.1
+      ],
+      "importance": "minor",
+      "initialController": "g",
+      "modernNote": "今宁夏灵武一带"
+    },
+    {
+      "id": "loc-8",
+      "name": "凤翔",
+      "coord": [
+        107.4,
+        34.52
+      ],
+      "importance": "minor",
+      "initialController": "g"
+    },
+    {
+      "id": "loc-9",
+      "name": "成都",
+      "coord": [
+        104.06,
+        30.67
+      ],
+      "importance": "major",
+      "initialController": "g"
+    },
+    {
+      "id": "loc-10",
+      "name": "太原",
+      "coord": [
+        112.55,
+        37.87
+      ],
+      "importance": "minor",
+      "initialController": "g"
+    }
+  ],
+  "phases": [
+    {
+      "id": "phase-1",
+      "index": 1,
+      "title": "范阳起兵，洛阳失守",
+      "dateLabel": "755 年末 – 756 年初",
+      "narrative": "安禄山从范阳出发，沿河北平原南下。叛军在灵昌一带渡过黄河，攻占洛阳，随即向关中门户潼关推进。",
+      "highlights": [
+        "沿河北驿路快速南下",
+        "洛阳成为叛军政治中心"
+      ],
+      "durationMs": 16800,
+      "movements": [
+        {
+          "id": "m-1-1",
+          "factionId": "o",
+          "unitLabel": "安禄山军",
+          "type": "advance",
+          "path": [
+            [
+              116.33,
+              39.88
+            ],
+            [
+              115.46,
+              38.87
+            ],
+            [
+              114.55,
+              38.14
+            ],
+            [
+              114.41,
+              36.28
+            ],
+            [
+              114.57,
+              35.53
+            ],
+            [
+              113.63,
+              34.83
+            ],
+            [
+              112.45,
+              34.63
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.0,
+          "endRatio": 0.7,
+          "width": 3
+        },
+        {
+          "id": "m-1-2",
+          "factionId": "o",
+          "unitLabel": "西进部队",
+          "type": "advance",
+          "path": [
+            [
+              112.45,
+              34.63
+            ],
+            [
+              111.19,
+              34.79
+            ],
+            [
+              110.28,
+              34.55
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.1,
+          "endRatio": 0.76,
+          "width": 2
+        }
+      ],
+      "frontlines": [
+        {
+          "id": "f-1-1",
+          "factionId": "g",
+          "label": "潼关防线",
+          "line": [
+            [
+              110.25,
+              34.65
+            ],
+            [
+              110.28,
+              34.55
+            ],
+            [
+              110.27,
+              34.42
+            ]
+          ],
+          "style": "defense"
+        }
+      ],
+      "encirclements": [],
+      "controlChanges": [
+        {
+          "locationId": "loc-2",
+          "newController": "o",
+          "triggerAtRatio": 0.39,
+          "eventNote": "叛军南下"
+        },
+        {
+          "locationId": "loc-3",
+          "newController": "o",
+          "triggerAtRatio": 0.74,
+          "eventNote": "洛阳陷落"
+        }
+      ],
+      "annotations": [],
+      "camera": {
+        "center": [
+          113.29,
+          37.15
+        ],
+        "zoom": 5.53,
+        "bounds": [
+          [
+            109.3988,
+            33.3826
+          ],
+          [
+            117.1812,
+            40.9174
+          ]
+        ]
+      },
+      "commentary": [
+        {
+          "at": 0,
+          "text": "安禄山从范阳起兵，沿河北平原的驿路向南疾进。",
+          "locations": [
+            "loc-1"
+          ]
+        },
+        {
+          "at": 0.32,
+          "text": "叛军在灵昌一带渡过黄河，直取黄河南岸的洛阳。",
+          "locations": [
+            "loc-3"
+          ]
+        },
+        {
+          "at": 0.65,
+          "text": "占据洛阳后，叛军转向西面的潼关，威胁关中。",
+          "locations": [
+            "loc-3",
+            "loc-4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phase-2",
+      "index": 2,
+      "title": "潼关失守，两路西行",
+      "dateLabel": "756 年夏",
+      "narrative": "哥舒翰被迫出关作战，战败后潼关失守。叛军进入长安，唐玄宗向蜀地转移。太子李亨北上灵武即位，组织反攻。",
+      "highlights": [
+        "潼关成为关中门户",
+        "唐廷转移，朔方军集结"
+      ],
+      "durationMs": 16800,
+      "movements": [
+        {
+          "id": "m-2-1",
+          "factionId": "o",
+          "unitLabel": "叛军",
+          "type": "advance",
+          "path": [
+            [
+              111.19,
+              34.79
+            ],
+            [
+              110.28,
+              34.55
+            ],
+            [
+              109.68,
+              34.5
+            ],
+            [
+              108.94,
+              34.26
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.0,
+          "endRatio": 0.7,
+          "width": 3
+        },
+        {
+          "id": "m-2-2",
+          "factionId": "g",
+          "unitLabel": "玄宗一行",
+          "type": "retreat",
+          "path": [
+            [
+              108.94,
+              34.26
+            ],
+            [
+              108.36,
+              34.3
+            ],
+            [
+              107.15,
+              34.37
+            ],
+            [
+              106.31,
+              33.6
+            ],
+            [
+              105.83,
+              32.44
+            ],
+            [
+              104.06,
+              30.67
+            ]
+          ],
+          "smooth": false,
+          "startRatio": 0.1,
+          "endRatio": 0.76,
+          "width": 1
+        },
+        {
+          "id": "m-2-3",
+          "factionId": "g",
+          "unitLabel": "太子北上",
+          "type": "flank",
+          "path": [
+            [
+              108.36,
+              34.3
+            ],
+            [
+              107.64,
+              35.34
+            ],
+            [
+              106.28,
+              36.02
+            ],
+            [
+              106.34,
+              38.1
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.2,
+          "endRatio": 0.82,
+          "width": 1
+        }
+      ],
+      "frontlines": [],
+      "encirclements": [],
+      "controlChanges": [
+        {
+          "locationId": "loc-4",
+          "newController": "o",
+          "triggerAtRatio": 0.36,
+          "eventNote": "潼关陷落"
+        },
+        {
+          "locationId": "loc-5",
+          "newController": "o",
+          "triggerAtRatio": 0.66,
+          "eventNote": "长安失守"
+        }
+      ],
+      "annotations": [],
+      "camera": {
+        "center": [
+          107.625,
+          34.385
+        ],
+        "zoom": 5.13,
+        "bounds": [
+          [
+            102.66963,
+            29.2583
+          ],
+          [
+            112.58037,
+            39.5117
+          ]
+        ]
+      },
+      "commentary": [
+        {
+          "at": 0,
+          "text": "潼关挡在长安以东，哥舒翰却被迫离开关隘迎战。",
+          "locations": [
+            "loc-4",
+            "loc-5"
+          ]
+        },
+        {
+          "at": 0.32,
+          "text": "唐军战败，叛军越过潼关进入长安，玄宗转往蜀地。",
+          "locations": [
+            "loc-4",
+            "loc-5"
+          ]
+        },
+        {
+          "at": 0.65,
+          "text": "太子李亨走了另一条路，北上灵武即位，组织反攻。",
+          "locations": [
+            "loc-7"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phase-3",
+      "index": 3,
+      "title": "睢阳坚守，收复两京",
+      "dateLabel": "757 年",
+      "narrative": "张巡、许远坚守睢阳，长期牵制向江淮进攻的叛军。西线，郭子仪等部联合回纥兵在长安以南作战，收复长安后东进洛阳。",
+      "highlights": [
+        "睢阳扼守江淮交通",
+        "西线唐军沿渭河与黄河东进"
+      ],
+      "durationMs": 16800,
+      "movements": [
+        {
+          "id": "m-3-1",
+          "factionId": "o",
+          "unitLabel": "尹子奇部",
+          "type": "advance",
+          "path": [
+            [
+              114.35,
+              34.8
+            ],
+            [
+              115.08,
+              34.51
+            ],
+            [
+              115.61,
+              34.38
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.0,
+          "endRatio": 0.7,
+          "width": 2
+        },
+        {
+          "id": "m-3-2",
+          "factionId": "g",
+          "unitLabel": "唐军主力",
+          "type": "advance",
+          "path": [
+            [
+              107.4,
+              34.52
+            ],
+            [
+              108.22,
+              34.2
+            ],
+            [
+              108.94,
+              34.26
+            ],
+            [
+              110.28,
+              34.55
+            ],
+            [
+              112.45,
+              34.63
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.1,
+          "endRatio": 0.76,
+          "width": 3
+        },
+        {
+          "id": "m-3-3",
+          "factionId": "g",
+          "unitLabel": "协同作战的回纥骑兵",
+          "type": "flank",
+          "path": [
+            [
+              108.07,
+              34.63
+            ],
+            [
+              108.42,
+              34.27
+            ],
+            [
+              108.88,
+              34.13
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.2,
+          "endRatio": 0.82,
+          "width": 1
+        }
+      ],
+      "frontlines": [],
+      "encirclements": [
+        {
+          "id": "e-3-1",
+          "attackerFactionId": "o",
+          "trappedFactionId": "g",
+          "label": "睢阳被围",
+          "center": [
+            115.61,
+            34.38
+          ],
+          "polygon": [
+            [
+              116.00357,
+              34.38
+            ],
+            [
+              116.00534,
+              34.42508
+            ],
+            [
+              115.98994,
+              34.46888
+            ],
+            [
+              115.96167,
+              34.50901
+            ],
+            [
+              115.92565,
+              34.54512
+            ],
+            [
+              115.88455,
+              34.57768
+            ],
+            [
+              115.8381,
+              34.60604
+            ],
+            [
+              115.78538,
+              34.62783
+            ],
+            [
+              115.72747,
+              34.6403
+            ],
+            [
+              115.66781,
+              34.64278
+            ],
+            [
+              115.61,
+              34.63786
+            ],
+            [
+              115.55498,
+              34.63014
+            ],
+            [
+              115.5003,
+              34.62308
+            ],
+            [
+              115.44269,
+              34.61642
+            ],
+            [
+              115.3819,
+              34.60604
+            ],
+            [
+              115.32288,
+              34.58673
+            ],
+            [
+              115.274,
+              34.55576
+            ],
+            [
+              115.24249,
+              34.51483
+            ],
+            [
+              115.23006,
+              34.46888
+            ],
+            [
+              115.23222,
+              34.42308
+            ],
+            [
+              115.24157,
+              34.38
+            ],
+            [
+              115.25272,
+              34.33926
+            ],
+            [
+              115.26524,
+              34.29935
+            ],
+            [
+              115.28272,
+              34.25994
+            ],
+            [
+              115.30918,
+              34.22264
+            ],
+            [
+              115.34574,
+              34.18973
+            ],
+            [
+              115.39021,
+              34.16219
+            ],
+            [
+              115.43944,
+              34.13899
+            ],
+            [
+              115.492,
+              34.11851
+            ],
+            [
+              115.5486,
+              34.10089
+            ],
+            [
+              115.61,
+              34.08922
+            ],
+            [
+              115.67418,
+              34.08825
+            ],
+            [
+              115.73577,
+              34.1013
+            ],
+            [
+              115.78863,
+              34.12758
+            ],
+            [
+              115.82979,
+              34.16219
+            ],
+            [
+              115.86169,
+              34.19878
+            ],
+            [
+              115.89047,
+              34.23328
+            ],
+            [
+              115.92143,
+              34.26575
+            ],
+            [
+              115.95476,
+              34.29935
+            ],
+            [
+              115.98484,
+              34.33725
+            ],
+            [
+              116.00357,
+              34.38
+            ]
+          ],
+          "appearAtRatio": 0.1
+        }
+      ],
+      "controlChanges": [
+        {
+          "locationId": "loc-5",
+          "newController": "g",
+          "triggerAtRatio": 0.45,
+          "eventNote": "唐军收复长安"
+        },
+        {
+          "locationId": "loc-6",
+          "newController": "o",
+          "triggerAtRatio": 0.67,
+          "eventNote": "睢阳城陷"
+        },
+        {
+          "locationId": "loc-3",
+          "newController": "g",
+          "triggerAtRatio": 0.83,
+          "eventNote": "唐军收复洛阳"
+        }
+      ],
+      "annotations": [],
+      "camera": {
+        "center": [
+          111.70267,
+          34.44412
+        ],
+        "zoom": 5.84,
+        "bounds": [
+          [
+            106.19525,
+            32.38752
+          ],
+          [
+            117.21009,
+            36.50073
+          ]
+        ]
+      },
+      "commentary": [
+        {
+          "at": 0,
+          "text": "睢阳扼守通往江淮的道路，张巡、许远在这里牵制叛军。",
+          "locations": [
+            "loc-6"
+          ]
+        },
+        {
+          "at": 0.32,
+          "text": "转看西线，郭子仪等部从凤翔出发，联合回纥骑兵在长安以南作战。",
+          "locations": [
+            "loc-8",
+            "loc-5"
+          ]
+        },
+        {
+          "at": 0.65,
+          "text": "睢阳最终失守，西线唐军则收复长安，向东夺回洛阳。",
+          "locations": [
+            "loc-6",
+            "loc-5",
+            "loc-3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phase-4",
+      "index": 4,
+      "title": "邺城失利与最后反攻",
+      "dateLabel": "758 – 763 年",
+      "narrative": "唐军围攻邺城失利，史思明重新占领洛阳。此后叛军内部再起纷争。762 年唐军联合回纥援军重夺洛阳，追击史朝义至河北，次年战事结束。",
+      "highlights": [
+        "邺城解围后叛军反扑",
+        "重夺洛阳，追击至河北"
+      ],
+      "durationMs": 16800,
+      "movements": [
+        {
+          "id": "m-4-1",
+          "factionId": "o",
+          "unitLabel": "史思明军",
+          "type": "advance",
+          "path": [
+            [
+              116.33,
+              39.88
+            ],
+            [
+              114.59,
+              38.15
+            ],
+            [
+              114.41,
+              36.28
+            ],
+            [
+              112.45,
+              34.63
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.0,
+          "endRatio": 0.43,
+          "width": 2
+        },
+        {
+          "id": "m-4-2",
+          "factionId": "g",
+          "unitLabel": "唐军与援军",
+          "type": "advance",
+          "path": [
+            [
+              110.28,
+              34.55
+            ],
+            [
+              111.16,
+              34.76
+            ],
+            [
+              112.45,
+              34.63
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.42,
+          "endRatio": 0.76,
+          "width": 3
+        },
+        {
+          "id": "m-4-3",
+          "factionId": "g",
+          "unitLabel": "唐军追击",
+          "type": "flank",
+          "path": [
+            [
+              112.45,
+              34.63
+            ],
+            [
+              114.27,
+              35.17
+            ],
+            [
+              115.55,
+              38.01
+            ],
+            [
+              117.07,
+              39.41
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.72,
+          "endRatio": 1.0,
+          "width": 1
+        }
+      ],
+      "frontlines": [],
+      "encirclements": [],
+      "controlChanges": [
+        {
+          "locationId": "loc-3",
+          "newController": "o",
+          "triggerAtRatio": 0.43,
+          "eventNote": "759年叛军再占洛阳"
+        },
+        {
+          "locationId": "loc-3",
+          "newController": "g",
+          "triggerAtRatio": 0.77,
+          "eventNote": "762年唐军再克洛阳"
+        },
+        {
+          "locationId": "loc-1",
+          "newController": "g",
+          "triggerAtRatio": 0.98,
+          "eventNote": "河北各镇归唐"
+        }
+      ],
+      "annotations": [],
+      "camera": {
+        "center": [
+          113.675,
+          37.215
+        ],
+        "zoom": 5.56,
+        "bounds": [
+          [
+            109.3294,
+            33.5373
+          ],
+          [
+            118.0206,
+            40.8927
+          ]
+        ]
+      },
+      "commentary": [
+        {
+          "at": 0,
+          "text": "唐军围攻邺城受挫，史思明乘势反扑，重新占领洛阳。",
+          "locations": [
+            "loc-2",
+            "loc-3"
+          ]
+        },
+        {
+          "at": 0.32,
+          "text": "叛军内部再起纷争，唐军与回纥援军合力重夺洛阳。",
+          "locations": [
+            "loc-3"
+          ]
+        },
+        {
+          "at": 0.65,
+          "text": "唐军追入河北，史朝义兵败身死，持续多年的战事告终。",
+          "locations": []
+        }
+      ]
+    }
+  ],
+  "dynastyId": "tang-high",
+  "defaultOverlay": {
+    "showRailways": false,
+    "showModernBorders": false
+  },
+  "overviewCamera": {
+    "center": [
+      110.565,
+      35.275
+    ],
+    "zoom": 4.81,
+    "bounds": [
+      [
+        102.2386,
+        28.9201
+      ],
+      [
+        118.8914,
+        41.6299
+      ]
+    ]
+  }
+}

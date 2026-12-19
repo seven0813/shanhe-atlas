@@ -1,0 +1,1087 @@
+{
+  "category": "anti_japanese",
+  "id": "taierzhuang_1938",
+  "title": "徐州会战与台儿庄大捷",
+  "subtitle": "津浦线上的夹击、坚守与反击",
+  "dateRange": "1938.01 – 05",
+  "locationCoord": [
+    117.728,
+    34.561
+  ],
+  "summary": "日军企图打通津浦铁路。第五战区在淮河、鲁南组织防御，依靠徐州与陇海铁路调动援军，争取各个击破南下的日军。",
+  "outcome": "中国军队取得台儿庄大捷。日军增兵合围徐州后，第五战区主力分路突围，保存了大部兵力。",
+  "factions": {
+    "b": {
+      "name": "中国第五战区",
+      "shortName": "中国军队",
+      "commanders": [
+        "李宗仁",
+        "孙连仲",
+        "汤恩伯",
+        "张自忠"
+      ],
+      "initialStrength": "累计约 60 万人",
+      "strengthNumber": 600000,
+      "color": "#2563EB"
+    },
+    "j": {
+      "name": "侵华日军",
+      "shortName": "日军",
+      "commanders": [
+        "矶谷廉介",
+        "板垣征四郎",
+        "濑谷启"
+      ],
+      "initialStrength": "累计约 24 万人",
+      "strengthNumber": 240000,
+      "color": "#D97706"
+    }
+  },
+  "keyLocations": [
+    {
+      "id": "loc-1",
+      "name": "徐州",
+      "coord": [
+        117.185,
+        34.265
+      ],
+      "importance": "major",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-2",
+      "name": "台儿庄",
+      "coord": [
+        117.728,
+        34.561
+      ],
+      "importance": "major",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-3",
+      "name": "临沂",
+      "coord": [
+        118.346,
+        35.064
+      ],
+      "importance": "major",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-4",
+      "name": "滕县",
+      "coord": [
+        117.165,
+        35.09
+      ],
+      "importance": "major",
+      "initialController": "b",
+      "modernNote": "今山东滕州"
+    },
+    {
+      "id": "loc-5",
+      "name": "峄县",
+      "coord": [
+        117.584,
+        34.773
+      ],
+      "importance": "minor",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-6",
+      "name": "枣庄",
+      "coord": [
+        117.57,
+        34.856
+      ],
+      "importance": "minor",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-7",
+      "name": "兰陵",
+      "coord": [
+        117.86,
+        34.74
+      ],
+      "importance": "minor",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-8",
+      "name": "蚌埠",
+      "coord": [
+        117.39,
+        32.93
+      ],
+      "importance": "major",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-9",
+      "name": "济宁",
+      "coord": [
+        116.59,
+        35.41
+      ],
+      "importance": "minor",
+      "initialController": "j"
+    },
+    {
+      "id": "loc-10",
+      "name": "韩庄",
+      "coord": [
+        117.43,
+        34.601
+      ],
+      "importance": "minor",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-11",
+      "name": "宿县",
+      "coord": [
+        116.98,
+        33.64
+      ],
+      "importance": "minor",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-12",
+      "name": "萧县",
+      "coord": [
+        116.94,
+        34.184
+      ],
+      "importance": "minor",
+      "initialController": "b"
+    }
+  ],
+  "phases": [
+    {
+      "id": "phase-1",
+      "index": 1,
+      "title": "南北两线夹击",
+      "dateLabel": "1938.01 – 02",
+      "narrative": "日军从南京方向北进，占领蚌埠。中国守军退至淮河北岸组织防御。北线日军沿津浦铁路向鲁南集结，徐州面临两个方向的压力。",
+      "highlights": [
+        "淮河迟滞北进部队",
+        "陇海铁路调运援军"
+      ],
+      "durationMs": 16800,
+      "movements": [
+        {
+          "id": "m-1-1",
+          "factionId": "j",
+          "unitLabel": "南京方向日军",
+          "type": "advance",
+          "path": [
+            [
+              118.72,
+              32.17
+            ],
+            [
+              118.31,
+              32.32
+            ],
+            [
+              117.57,
+              32.86
+            ],
+            [
+              117.39,
+              32.93
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.0,
+          "endRatio": 0.7,
+          "width": 2
+        },
+        {
+          "id": "m-1-2",
+          "factionId": "j",
+          "unitLabel": "华北方面军",
+          "type": "advance",
+          "path": [
+            [
+              116.59,
+              35.41
+            ],
+            [
+              116.98,
+              35.56
+            ],
+            [
+              116.99,
+              35.27
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.1,
+          "endRatio": 0.76,
+          "width": 2
+        },
+        {
+          "id": "m-1-3",
+          "factionId": "b",
+          "unitLabel": "第五战区援军",
+          "type": "advance",
+          "path": [
+            [
+              117.185,
+              34.265
+            ],
+            [
+              116.98,
+              33.64
+            ],
+            [
+              117.34,
+              33.09
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.2,
+          "endRatio": 0.82,
+          "width": 2
+        }
+      ],
+      "frontlines": [
+        {
+          "id": "f-1-1",
+          "factionId": "b",
+          "label": "淮河北岸",
+          "line": [
+            [
+              116.8,
+              32.99
+            ],
+            [
+              117.25,
+              33.01
+            ],
+            [
+              117.61,
+              32.98
+            ],
+            [
+              117.9,
+              33.08
+            ]
+          ],
+          "style": "defense"
+        }
+      ],
+      "encirclements": [],
+      "controlChanges": [
+        {
+          "locationId": "loc-8",
+          "newController": "j",
+          "triggerAtRatio": 0.77,
+          "eventNote": "日军进入蚌埠"
+        }
+      ],
+      "annotations": [],
+      "camera": {
+        "center": [
+          117.655,
+          33.865
+        ],
+        "zoom": 6.27,
+        "bounds": [
+          [
+            115.40794,
+            31.5259
+          ],
+          [
+            119.90206,
+            36.2041
+          ]
+        ]
+      },
+      "commentary": [
+        {
+          "at": 0,
+          "text": "日军要打通津浦铁路，从南京方向北进，先向蚌埠逼近。",
+          "locations": [
+            "loc-8"
+          ]
+        },
+        {
+          "at": 0.32,
+          "text": "南线守军退到淮河北岸阻击，北线日军又沿铁路向鲁南集结。",
+          "locations": []
+        },
+        {
+          "at": 0.65,
+          "text": "徐州面临南北夹击，第五战区借东西向的陇海铁路调运援军。",
+          "locations": [
+            "loc-1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phase-2",
+      "index": 2,
+      "title": "滕县与临沂阻击",
+      "dateLabel": "1938.03 上中旬",
+      "narrative": "川军在滕县坚守，王铭章殉国。东侧，庞炳勋部和赶来增援的张自忠部在临沂击退日军，使两路日军未能同时抵达台儿庄。",
+      "highlights": [
+        "滕县守军掩护后方部署",
+        "临沂阻击分隔两路日军"
+      ],
+      "durationMs": 16800,
+      "movements": [
+        {
+          "id": "m-2-1",
+          "factionId": "j",
+          "unitLabel": "第十师团",
+          "type": "advance",
+          "path": [
+            [
+              116.99,
+              35.42
+            ],
+            [
+              117.165,
+              35.09
+            ],
+            [
+              117.3,
+              34.93
+            ],
+            [
+              117.584,
+              34.773
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.0,
+          "endRatio": 0.7,
+          "width": 2
+        },
+        {
+          "id": "m-2-2",
+          "factionId": "j",
+          "unitLabel": "第五师团",
+          "type": "advance",
+          "path": [
+            [
+              118.83,
+              35.56
+            ],
+            [
+              118.52,
+              35.25
+            ],
+            [
+              118.4,
+              35.1
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.1,
+          "endRatio": 0.76,
+          "width": 2
+        },
+        {
+          "id": "m-2-3",
+          "factionId": "b",
+          "unitLabel": "第五十九军",
+          "type": "flank",
+          "path": [
+            [
+              117.72,
+              34.63
+            ],
+            [
+              118.13,
+              34.94
+            ],
+            [
+              118.31,
+              35.18
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.2,
+          "endRatio": 0.82,
+          "width": 1
+        }
+      ],
+      "frontlines": [
+        {
+          "id": "f-2-1",
+          "factionId": "b",
+          "label": "临沂防线",
+          "line": [
+            [
+              118.34,
+              35.27
+            ],
+            [
+              118.37,
+              35.14
+            ],
+            [
+              118.42,
+              34.97
+            ]
+          ],
+          "style": "defense"
+        }
+      ],
+      "encirclements": [],
+      "controlChanges": [
+        {
+          "locationId": "loc-4",
+          "newController": "j",
+          "triggerAtRatio": 0.42,
+          "eventNote": "3月18日滕县失守"
+        },
+        {
+          "locationId": "loc-6",
+          "newController": "j",
+          "triggerAtRatio": 0.72,
+          "eventNote": "日军进入枣庄"
+        },
+        {
+          "locationId": "loc-5",
+          "newController": "j",
+          "triggerAtRatio": 0.84,
+          "eventNote": "日军进占峄县"
+        }
+      ],
+      "annotations": [
+        {
+          "coord": [
+            117.02,
+            35.18
+          ],
+          "text": "川军守城",
+          "type": "battle"
+        }
+      ],
+      "camera": {
+        "center": [
+          117.91,
+          35.095
+        ],
+        "zoom": 8.07,
+        "bounds": [
+          [
+            116.7324,
+            34.4533
+          ],
+          [
+            119.0876,
+            35.7367
+          ]
+        ]
+      },
+      "commentary": [
+        {
+          "at": 0,
+          "text": "北线日军沿铁路攻向滕县，川军坚守县城，掩护后方部署。",
+          "locations": [
+            "loc-4"
+          ]
+        },
+        {
+          "at": 0.32,
+          "text": "滕县失守，王铭章殉国，东面的临沂也在阻挡另一路日军。",
+          "locations": [
+            "loc-4",
+            "loc-3"
+          ]
+        },
+        {
+          "at": 0.65,
+          "text": "张自忠部赶到临沂，协助庞炳勋击退东路日军，打乱了两路会合的计划。",
+          "locations": [
+            "loc-3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phase-3",
+      "index": 3,
+      "title": "运河两岸的反包围",
+      "dateLabel": "1938.03 下旬 – 04.07",
+      "narrative": "濑谷支队自峄县南下，孙连仲部依托运河死守台儿庄，逐街逐屋争夺。汤恩伯部从东北压向日军侧后。4 月初内外夹击，残余日军向峄县方向撤退。",
+      "highlights": [
+        "第三十一师据守街巷",
+        "第二十军团从侧后投入反击"
+      ],
+      "durationMs": 16800,
+      "movements": [
+        {
+          "id": "m-3-1",
+          "factionId": "j",
+          "unitLabel": "濑谷支队",
+          "type": "advance",
+          "path": [
+            [
+              117.584,
+              34.773
+            ],
+            [
+              117.622,
+              34.672
+            ],
+            [
+              117.719,
+              34.577
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.0,
+          "endRatio": 0.39,
+          "width": 3
+        },
+        {
+          "id": "m-3-2",
+          "factionId": "b",
+          "unitLabel": "汤恩伯部",
+          "type": "flank",
+          "path": [
+            [
+              117.98,
+              34.8
+            ],
+            [
+              117.824,
+              34.705
+            ],
+            [
+              117.711,
+              34.639
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.19,
+          "endRatio": 0.64,
+          "width": 2
+        },
+        {
+          "id": "m-3-3",
+          "factionId": "b",
+          "unitLabel": "孙连仲部",
+          "type": "advance",
+          "path": [
+            [
+              117.68,
+              34.47
+            ],
+            [
+              117.719,
+              34.52
+            ],
+            [
+              117.728,
+              34.561
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.41,
+          "endRatio": 0.8,
+          "width": 3
+        },
+        {
+          "id": "m-3-4",
+          "factionId": "j",
+          "unitLabel": "日军残部",
+          "type": "retreat",
+          "path": [
+            [
+              117.744,
+              34.59
+            ],
+            [
+              117.676,
+              34.688
+            ],
+            [
+              117.595,
+              34.756
+            ]
+          ],
+          "smooth": false,
+          "startRatio": 0.76,
+          "endRatio": 1.0,
+          "width": 1
+        }
+      ],
+      "frontlines": [
+        {
+          "id": "f-3-1",
+          "factionId": "b",
+          "label": "运河防线",
+          "line": [
+            [
+              117.52,
+              34.589
+            ],
+            [
+              117.644,
+              34.556
+            ],
+            [
+              117.73,
+              34.549
+            ],
+            [
+              117.82,
+              34.517
+            ]
+          ],
+          "style": "defense"
+        }
+      ],
+      "encirclements": [
+        {
+          "id": "e-3-1",
+          "attackerFactionId": "b",
+          "trappedFactionId": "j",
+          "label": "台儿庄反包围",
+          "center": [
+            117.717,
+            34.593
+          ],
+          "polygon": [
+            [
+              117.78621,
+              34.593
+            ],
+            [
+              117.78652,
+              34.60093
+            ],
+            [
+              117.78381,
+              34.60863
+            ],
+            [
+              117.77884,
+              34.61569
+            ],
+            [
+              117.77251,
+              34.62204
+            ],
+            [
+              117.76528,
+              34.62776
+            ],
+            [
+              117.75711,
+              34.63275
+            ],
+            [
+              117.74784,
+              34.63658
+            ],
+            [
+              117.73766,
+              34.63877
+            ],
+            [
+              117.72717,
+              34.63921
+            ],
+            [
+              117.717,
+              34.63835
+            ],
+            [
+              117.70732,
+              34.63699
+            ],
+            [
+              117.69771,
+              34.63575
+            ],
+            [
+              117.68758,
+              34.63458
+            ],
+            [
+              117.67689,
+              34.63275
+            ],
+            [
+              117.66651,
+              34.62935
+            ],
+            [
+              117.65791,
+              34.62391
+            ],
+            [
+              117.65237,
+              34.61671
+            ],
+            [
+              117.65019,
+              34.60863
+            ],
+            [
+              117.65057,
+              34.60058
+            ],
+            [
+              117.65221,
+              34.593
+            ],
+            [
+              117.65417,
+              34.58584
+            ],
+            [
+              117.65637,
+              34.57882
+            ],
+            [
+              117.65945,
+              34.57189
+            ],
+            [
+              117.6641,
+              34.56533
+            ],
+            [
+              117.67053,
+              34.55954
+            ],
+            [
+              117.67835,
+              34.5547
+            ],
+            [
+              117.68701,
+              34.55062
+            ],
+            [
+              117.69625,
+              34.54702
+            ],
+            [
+              117.7062,
+              34.54392
+            ],
+            [
+              117.717,
+              34.54187
+            ],
+            [
+              117.72829,
+              34.54169
+            ],
+            [
+              117.73912,
+              34.54399
+            ],
+            [
+              117.74841,
+              34.54861
+            ],
+            [
+              117.75565,
+              34.5547
+            ],
+            [
+              117.76126,
+              34.56113
+            ],
+            [
+              117.76632,
+              34.5672
+            ],
+            [
+              117.77177,
+              34.57291
+            ],
+            [
+              117.77763,
+              34.57882
+            ],
+            [
+              117.78292,
+              34.58548
+            ],
+            [
+              117.78621,
+              34.593
+            ]
+          ],
+          "appearAtRatio": 0.52
+        }
+      ],
+      "controlChanges": [],
+      "annotations": [
+        {
+          "coord": [
+            117.852,
+            34.585
+          ],
+          "text": "4月上旬反击",
+          "type": "victory"
+        }
+      ],
+      "camera": {
+        "center": [
+          117.75,
+          34.635
+        ],
+        "zoom": 9.62,
+        "bounds": [
+          [
+            117.4556,
+            34.4073
+          ],
+          [
+            118.0444,
+            34.8627
+          ]
+        ]
+      },
+      "commentary": [
+        {
+          "at": 0,
+          "text": "濑谷支队从峄县南下，孙连仲部背靠运河，在台儿庄逐街抵抗。",
+          "locations": [
+            "loc-5",
+            "loc-2"
+          ]
+        },
+        {
+          "at": 0.32,
+          "text": "庄内守军拖住日军，汤恩伯部从东北绕向日军侧后。",
+          "locations": []
+        },
+        {
+          "at": 0.65,
+          "text": "庄内外的中国军队同时反击，日军残部沿来路退向峄县。",
+          "locations": [
+            "loc-5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phase-4",
+      "index": 4,
+      "title": "徐州分路突围",
+      "dateLabel": "1938.04 下旬 – 05",
+      "narrative": "日军扩大进攻范围，向徐州西侧迂回，试图切断陇海铁路。中国军队利用包围线空隙向豫东和皖北转移。5 月 19 日，日军占领徐州。",
+      "highlights": [
+        "日军绕向徐州以西",
+        "第五战区主力撤出"
+      ],
+      "durationMs": 16800,
+      "movements": [
+        {
+          "id": "m-4-1",
+          "factionId": "j",
+          "unitLabel": "北路日军",
+          "type": "flank",
+          "path": [
+            [
+              116.83,
+              35.04
+            ],
+            [
+              116.61,
+              34.72
+            ],
+            [
+              116.62,
+              34.33
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.0,
+          "endRatio": 0.7,
+          "width": 2
+        },
+        {
+          "id": "m-4-2",
+          "factionId": "j",
+          "unitLabel": "南路日军",
+          "type": "flank",
+          "path": [
+            [
+              117.39,
+              32.93
+            ],
+            [
+              116.57,
+              33.44
+            ],
+            [
+              116.56,
+              34.1
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.1,
+          "endRatio": 0.76,
+          "width": 2
+        },
+        {
+          "id": "m-4-3",
+          "factionId": "b",
+          "unitLabel": "第五战区西撤",
+          "type": "retreat",
+          "path": [
+            [
+              117.185,
+              34.265
+            ],
+            [
+              116.82,
+              34.2
+            ],
+            [
+              116.32,
+              34.25
+            ],
+            [
+              115.67,
+              34.36
+            ]
+          ],
+          "smooth": false,
+          "startRatio": 0.2,
+          "endRatio": 0.82,
+          "width": 1
+        },
+        {
+          "id": "m-4-4",
+          "factionId": "b",
+          "unitLabel": "向皖北转移",
+          "type": "retreat",
+          "path": [
+            [
+              117.185,
+              34.265
+            ],
+            [
+              116.97,
+              33.99
+            ],
+            [
+              116.68,
+              33.65
+            ]
+          ],
+          "smooth": false,
+          "startRatio": 0.3,
+          "endRatio": 0.88,
+          "width": 1
+        },
+        {
+          "id": "m-4-5",
+          "factionId": "j",
+          "unitLabel": "日军南进",
+          "type": "advance",
+          "path": [
+            [
+              117.43,
+              34.601
+            ],
+            [
+              117.31,
+              34.37
+            ],
+            [
+              117.185,
+              34.265
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.4,
+          "endRatio": 0.94,
+          "width": 2
+        }
+      ],
+      "frontlines": [],
+      "encirclements": [],
+      "controlChanges": [
+        {
+          "locationId": "loc-1",
+          "newController": "j",
+          "triggerAtRatio": 0.96,
+          "eventNote": "5月19日徐州失守"
+        }
+      ],
+      "annotations": [],
+      "camera": {
+        "center": [
+          116.55,
+          33.985
+        ],
+        "zoom": 6.96,
+        "bounds": [
+          [
+            115.14941,
+            32.5291
+          ],
+          [
+            117.95059,
+            35.4409
+          ]
+        ]
+      },
+      "commentary": [
+        {
+          "at": 0,
+          "text": "日军增兵后把包围线向徐州以西推，想切断陇海铁路。",
+          "locations": [
+            "loc-1"
+          ]
+        },
+        {
+          "at": 0.32,
+          "text": "南北两路日军尚未合拢，第五战区抓住空隙，分路向外转移。",
+          "locations": []
+        },
+        {
+          "at": 0.65,
+          "text": "日军占领徐州时，中国军队主力已撤向豫东、皖北，保存了大部兵力。",
+          "locations": [
+            "loc-1"
+          ]
+        }
+      ]
+    }
+  ],
+  "dynastyId": "republic-prewar",
+  "defaultOverlay": {
+    "showRailways": true,
+    "showModernBorders": false
+  },
+  "overviewCamera": {
+    "center": [
+      117.25,
+      33.865
+    ],
+    "zoom": 6.27,
+    "bounds": [
+      [
+        115.00294,
+        31.5259
+      ],
+      [
+        119.49706,
+        36.2041
+      ]
+    ]
+  }
+}

@@ -1,0 +1,782 @@
+{
+  "category": "anti_japanese",
+  "id": "hengyang_1944",
+  "title": "衡阳保卫战",
+  "subtitle": "湘江两岸的机场与守城高地",
+  "dateRange": "1944.06 – 08.08",
+  "locationCoord": [
+    112.61,
+    26.897
+  ],
+  "summary": "衡阳扼粤汉、湘桂两路交会处。长沙失守后，方先觉指挥第十军守城。湘江、蒸水在城东和城北形成屏障，城西南的丘陵成为日军主攻方向。",
+  "outcome": "第十军坚持四十余日。援军未能解围，守军伤亡严重，8 月 8 日停止抵抗，衡阳陷落。日军随后沿湘桂铁路继续南进。",
+  "factions": {
+    "b": {
+      "name": "国民革命军",
+      "shortName": "中国守军",
+      "commanders": [
+        "方先觉",
+        "葛先才"
+      ],
+      "initialStrength": "第十军约 1.8 万人",
+      "color": "#2563EB"
+    },
+    "j": {
+      "name": "侵华日军",
+      "shortName": "日军",
+      "commanders": [
+        "横山勇",
+        "佐久间为人"
+      ],
+      "initialStrength": "第十一军各部先后投入",
+      "color": "#D97706"
+    }
+  },
+  "keyLocations": [
+    {
+      "id": "loc-1",
+      "name": "长沙",
+      "coord": [
+        112.98,
+        28.19
+      ],
+      "importance": "major",
+      "initialController": "j"
+    },
+    {
+      "id": "loc-2",
+      "name": "湘潭",
+      "coord": [
+        112.92,
+        27.86
+      ],
+      "importance": "major",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-3",
+      "name": "株洲",
+      "coord": [
+        113.13,
+        27.83
+      ],
+      "importance": "major",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-4",
+      "name": "衡山",
+      "coord": [
+        112.87,
+        27.23
+      ],
+      "importance": "minor",
+      "initialController": "b",
+      "modernNote": "今湖南衡山县"
+    },
+    {
+      "id": "loc-5",
+      "name": "衡阳",
+      "coord": [
+        112.61,
+        26.897
+      ],
+      "importance": "major",
+      "initialController": "b",
+      "modernNote": "旧城中心一带"
+    },
+    {
+      "id": "loc-6",
+      "name": "衡阳机场",
+      "coord": [
+        112.644,
+        26.903
+      ],
+      "importance": "major",
+      "initialController": "b",
+      "modernNote": "今湘江东岸原机场附近"
+    },
+    {
+      "id": "loc-7",
+      "name": "东阳渡",
+      "coord": [
+        112.665,
+        26.812
+      ],
+      "importance": "minor",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-8",
+      "name": "张家山",
+      "coord": [
+        112.588,
+        26.892
+      ],
+      "importance": "major",
+      "initialController": "b",
+      "modernNote": "城西高地，位置约"
+    },
+    {
+      "id": "loc-9",
+      "name": "枫树山",
+      "coord": [
+        112.598,
+        26.872
+      ],
+      "importance": "minor",
+      "initialController": "b",
+      "modernNote": "城南高地，位置约"
+    },
+    {
+      "id": "loc-10",
+      "name": "回雁峰",
+      "coord": [
+        112.608,
+        26.885
+      ],
+      "importance": "minor",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-11",
+      "name": "岳屏山",
+      "coord": [
+        112.601,
+        26.889
+      ],
+      "importance": "minor",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-12",
+      "name": "雨母山",
+      "coord": [
+        112.493,
+        26.855
+      ],
+      "importance": "minor",
+      "initialController": "b"
+    }
+  ],
+  "phases": [
+    {
+      "id": "phase-1",
+      "index": 1,
+      "title": "长沙失守后沿湘江南下",
+      "dateLabel": "6 月中下旬",
+      "narrative": "长沙失守，日军分路推进。湘江以东有粤汉铁路和衡阳机场，江以西是城区。守军在外围迟滞日军，把守城主力集中在西岸。",
+      "highlights": [
+        "粤汉铁路通往湘南",
+        "主阵地在湘江西岸"
+      ],
+      "durationMs": 16800,
+      "movements": [
+        {
+          "id": "m-1-1",
+          "factionId": "j",
+          "unitLabel": "沿江部队",
+          "type": "advance",
+          "path": [
+            [
+              112.98,
+              28.19
+            ],
+            [
+              112.92,
+              27.86
+            ],
+            [
+              112.875,
+              27.585
+            ],
+            [
+              112.87,
+              27.23
+            ],
+            [
+              112.669,
+              27.04
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.0,
+          "endRatio": 0.64,
+          "width": 3
+        },
+        {
+          "id": "m-1-2",
+          "factionId": "j",
+          "unitLabel": "铁路沿线日军",
+          "type": "advance",
+          "path": [
+            [
+              113.053,
+              28.126
+            ],
+            [
+              113.13,
+              27.83
+            ],
+            [
+              113.01,
+              27.596
+            ],
+            [
+              112.93,
+              27.24
+            ],
+            [
+              112.644,
+              26.903
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.08,
+          "endRatio": 0.8,
+          "width": 2
+        },
+        {
+          "id": "m-1-3",
+          "factionId": "b",
+          "unitLabel": "机场守军",
+          "type": "retreat",
+          "path": [
+            [
+              112.644,
+              26.903
+            ],
+            [
+              112.622,
+              26.895
+            ],
+            [
+              112.61,
+              26.897
+            ]
+          ],
+          "smooth": false,
+          "startRatio": 0.73,
+          "endRatio": 0.97,
+          "width": 1
+        }
+      ],
+      "frontlines": [],
+      "encirclements": [],
+      "controlChanges": [
+        {
+          "locationId": "loc-2",
+          "newController": "j",
+          "triggerAtRatio": 0.22,
+          "eventNote": "日军进入湘潭"
+        },
+        {
+          "locationId": "loc-3",
+          "newController": "j",
+          "triggerAtRatio": 0.28,
+          "eventNote": "株洲失守"
+        },
+        {
+          "locationId": "loc-4",
+          "newController": "j",
+          "triggerAtRatio": 0.55,
+          "eventNote": "日军逼近衡阳"
+        },
+        {
+          "locationId": "loc-6",
+          "newController": "j",
+          "triggerAtRatio": 0.95,
+          "eventNote": "机场争夺后日军控制东岸要点"
+        }
+      ],
+      "annotations": [],
+      "camera": {
+        "center": [
+          112.87,
+          27.5425
+        ],
+        "zoom": 7.76,
+        "bounds": [
+          [
+            112.06613,
+            26.64895
+          ],
+          [
+            113.67387,
+            28.43605
+          ]
+        ]
+      },
+      "commentary": [
+        {
+          "at": 0,
+          "text": "日军从长沙向南推进，湘潭和株洲先后告急。",
+          "locations": [
+            "loc-1",
+            "loc-2",
+            "loc-3"
+          ]
+        },
+        {
+          "at": 0.32,
+          "text": "沿江的部队向衡山推进，逼近衡阳北郊。",
+          "locations": [
+            "loc-4",
+            "loc-5"
+          ]
+        },
+        {
+          "at": 0.65,
+          "text": "湘江东岸的衡阳机场遭到攻击，守军转向西岸。",
+          "locations": [
+            "loc-6"
+          ]
+        }
+      ],
+      "situation": [
+        {
+          "at": 0,
+          "date": "6 月中下旬",
+          "caption": "长沙失守，日军沿湘江两岸南下。"
+        },
+        {
+          "at": 0.55,
+          "date": "6 月中下旬",
+          "caption": "机场受威胁，守军集中在湘江西岸。"
+        }
+      ]
+    },
+    {
+      "id": "phase-2",
+      "index": 2,
+      "title": "西南高地反复争夺",
+      "dateLabel": "6 月下旬至 7 月下旬",
+      "narrative": "日军第六十八师团、第一一六师团等部从南面和西南面发动强攻。守军把山坡削成陡壁，在高地间组织交叉火力。日军第二次总攻仍未能迅速攻入城区。",
+      "highlights": [
+        "两次强攻消耗守军预备队",
+        "山地工事掩护城西南"
+      ],
+      "durationMs": 16800,
+      "movements": [
+        {
+          "id": "m-2-1",
+          "factionId": "j",
+          "unitLabel": "西南攻城部队",
+          "type": "advance",
+          "path": [
+            [
+              112.543,
+              26.843
+            ],
+            [
+              112.564,
+              26.872
+            ],
+            [
+              112.588,
+              26.892
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.0,
+          "endRatio": 0.37,
+          "width": 2
+        },
+        {
+          "id": "m-2-2",
+          "factionId": "b",
+          "unitLabel": "预备第十师",
+          "type": "advance",
+          "path": [
+            [
+              112.601,
+              26.889
+            ],
+            [
+              112.594,
+              26.89
+            ],
+            [
+              112.588,
+              26.892
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.24,
+          "endRatio": 0.6,
+          "width": 2,
+          "commander": "葛先才"
+        },
+        {
+          "id": "m-2-3",
+          "factionId": "j",
+          "unitLabel": "南面日军",
+          "type": "advance",
+          "path": [
+            [
+              112.592,
+              26.823
+            ],
+            [
+              112.606,
+              26.856
+            ],
+            [
+              112.598,
+              26.872
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.58,
+          "endRatio": 0.89,
+          "width": 2
+        },
+        {
+          "id": "m-2-4",
+          "factionId": "b",
+          "unitLabel": "守军增援",
+          "type": "flank",
+          "path": [
+            [
+              112.608,
+              26.885
+            ],
+            [
+              112.603,
+              26.877
+            ],
+            [
+              112.598,
+              26.872
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.69,
+          "endRatio": 0.95,
+          "width": 1
+        }
+      ],
+      "frontlines": [
+        {
+          "id": "f-2-1",
+          "factionId": "b",
+          "label": "西南高地",
+          "line": [
+            [
+              112.583,
+              26.902
+            ],
+            [
+              112.588,
+              26.892
+            ],
+            [
+              112.589,
+              26.879
+            ],
+            [
+              112.598,
+              26.872
+            ],
+            [
+              112.611,
+              26.873
+            ]
+          ],
+          "style": "defense"
+        }
+      ],
+      "encirclements": [],
+      "controlChanges": [],
+      "annotations": [
+        {
+          "coord": [
+            112.576,
+            26.889
+          ],
+          "text": "高地拉锯",
+          "type": "battle"
+        }
+      ],
+      "camera": {
+        "center": [
+          112.577,
+          26.8625
+        ],
+        "zoom": 11,
+        "bounds": [
+          [
+            112.4842,
+            26.79695
+          ],
+          [
+            112.6698,
+            26.92805
+          ]
+        ]
+      },
+      "commentary": [
+        {
+          "at": 0,
+          "text": "日军一部绕至衡阳城南，从西南方向攻击张家山。",
+          "locations": [
+            "loc-5",
+            "loc-8"
+          ]
+        },
+        {
+          "at": 0.32,
+          "text": "预备第十师依托陡壁和掩体，在张家山附近反击。",
+          "locations": [
+            "loc-8"
+          ]
+        },
+        {
+          "at": 0.65,
+          "text": "七月，炮火又覆盖枫树山一线，双方反复争夺高地。",
+          "locations": [
+            "loc-9"
+          ]
+        }
+      ],
+      "situation": [
+        {
+          "at": 0,
+          "date": "6 月下旬至 7 月下旬",
+          "caption": "日军从城南和西南面强攻。"
+        },
+        {
+          "at": 0.65,
+          "date": "6 月下旬至 7 月下旬",
+          "caption": "守军依托高地，阻止日军进入城区。"
+        }
+      ]
+    },
+    {
+      "id": "phase-3",
+      "index": 3,
+      "title": "外援受阻，守城终结",
+      "dateLabel": "8 月上旬至 8 月 8 日",
+      "narrative": "城外援军在雨母山方向苦战，没能打通与城内的联系。日军集中兵力发起第三次总攻，突破外围阵地，进入巷战。城内积聚大批伤员，守军已难继续作战。",
+      "highlights": [
+        "外围援军受阻",
+        "阵地战转为巷战"
+      ],
+      "durationMs": 16800,
+      "movements": [
+        {
+          "id": "m-3-1",
+          "factionId": "b",
+          "unitLabel": "外围援军",
+          "type": "advance",
+          "path": [
+            [
+              112.432,
+              26.822
+            ],
+            [
+              112.493,
+              26.855
+            ],
+            [
+              112.515,
+              26.859
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.0,
+          "endRatio": 0.42,
+          "width": 2
+        },
+        {
+          "id": "m-3-2",
+          "factionId": "j",
+          "unitLabel": "西侧突击部队",
+          "type": "advance",
+          "path": [
+            [
+              112.549,
+              26.892
+            ],
+            [
+              112.588,
+              26.892
+            ],
+            [
+              112.601,
+              26.889
+            ],
+            [
+              112.61,
+              26.897
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.2,
+          "endRatio": 0.85,
+          "width": 3
+        },
+        {
+          "id": "m-3-3",
+          "factionId": "j",
+          "unitLabel": "南侧突击部队",
+          "type": "advance",
+          "path": [
+            [
+              112.585,
+              26.841
+            ],
+            [
+              112.598,
+              26.872
+            ],
+            [
+              112.608,
+              26.885
+            ],
+            [
+              112.61,
+              26.897
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.33,
+          "endRatio": 0.9,
+          "width": 2
+        }
+      ],
+      "frontlines": [
+        {
+          "id": "f-3-1",
+          "factionId": "j",
+          "label": "阻援线",
+          "line": [
+            [
+              112.52,
+              26.837
+            ],
+            [
+              112.528,
+              26.868
+            ],
+            [
+              112.516,
+              26.891
+            ]
+          ],
+          "style": "blockade"
+        }
+      ],
+      "encirclements": [],
+      "controlChanges": [
+        {
+          "locationId": "loc-8",
+          "newController": "j",
+          "triggerAtRatio": 0.52,
+          "eventNote": "西侧高地失守"
+        },
+        {
+          "locationId": "loc-9",
+          "newController": "j",
+          "triggerAtRatio": 0.6,
+          "eventNote": "南面阵地被突破"
+        },
+        {
+          "locationId": "loc-11",
+          "newController": "j",
+          "triggerAtRatio": 0.74,
+          "eventNote": "日军逼入城内"
+        },
+        {
+          "locationId": "loc-10",
+          "newController": "j",
+          "triggerAtRatio": 0.8,
+          "eventNote": "守军退至街巷"
+        },
+        {
+          "locationId": "loc-5",
+          "newController": "j",
+          "triggerAtRatio": 0.94,
+          "eventNote": "八月八日衡阳失守"
+        }
+      ],
+      "annotations": [],
+      "camera": {
+        "center": [
+          112.521,
+          26.8595
+        ],
+        "zoom": 11,
+        "bounds": [
+          [
+            112.40708,
+            26.79395
+          ],
+          [
+            112.63492,
+            26.92505
+          ]
+        ]
+      },
+      "commentary": [
+        {
+          "at": 0,
+          "text": "援军向雨母山一带推进，仍无法同衡阳守军会合。",
+          "locations": [
+            "loc-12",
+            "loc-5"
+          ]
+        },
+        {
+          "at": 0.32,
+          "text": "日军再次总攻，张家山等外围阵地相继失守。",
+          "locations": [
+            "loc-8"
+          ]
+        },
+        {
+          "at": 0.65,
+          "text": "战斗蔓延到衡阳城内。八月八日，第十军停止抵抗。",
+          "locations": [
+            "loc-5"
+          ]
+        }
+      ],
+      "situation": [
+        {
+          "at": 0,
+          "date": "8 月上旬至 8 月 8 日",
+          "caption": "衡阳守军与外围援军仍被隔开。"
+        },
+        {
+          "at": 0.74,
+          "date": "8 月上旬至 8 月 8 日",
+          "caption": "城南高地失守，战斗转入街巷。"
+        }
+      ]
+    }
+  ],
+  "dynastyId": "republic-prewar",
+  "defaultOverlay": {
+    "showRailways": true,
+    "showModernBorders": false
+  },
+  "persistTrail": true,
+  "overviewCamera": {
+    "center": [
+      112.781,
+      27.501
+    ],
+    "zoom": 7.67,
+    "bounds": [
+      [
+        111.92593,
+        26.55018
+      ],
+      [
+        113.63607,
+        28.45182
+      ]
+    ]
+  }
+}

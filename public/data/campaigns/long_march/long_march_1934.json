@@ -1,0 +1,2005 @@
+{
+  "category": "long_march",
+  "id": "long_march_1934",
+  "title": "红军长征",
+  "subtitle": "从于都河到会宁、将台堡",
+  "dateRange": "1934.10 – 1936.10",
+  "locationCoord": [
+    106.922,
+    27.687
+  ],
+  "summary": "中央红军从赣南、闽西出发，在行进中多次改变目的地。地图以中央红军为主线，最后一幕补入红二、红四方面军北上会师的方向。",
+  "outcome": "中央红军抵达陕北。1936 年 10 月，红一、二、四方面军先后在会宁和将台堡一带会师，红军主力长征结束。",
+  "factions": {
+    "r": {
+      "name": "中国工农红军",
+      "shortName": "红军",
+      "commanders": [
+        "毛泽东",
+        "朱德",
+        "周恩来",
+        "贺龙",
+        "徐向前"
+      ],
+      "initialStrength": "中央红军出发时约 8.6 万人",
+      "strengthNumber": 86000,
+      "color": "#E11D48"
+    },
+    "b": {
+      "name": "国民党军",
+      "shortName": "国民党军",
+      "commanders": [
+        "蒋介石",
+        "何键",
+        "薛岳"
+      ],
+      "initialStrength": "沿途各路追堵部队",
+      "color": "#2563EB"
+    }
+  },
+  "keyLocations": [
+    {
+      "id": "loc-1",
+      "name": "瑞金",
+      "coord": [
+        116.025,
+        25.89
+      ],
+      "importance": "major",
+      "initialController": "r"
+    },
+    {
+      "id": "loc-2",
+      "name": "于都",
+      "coord": [
+        115.414,
+        25.95
+      ],
+      "importance": "major",
+      "initialController": "r"
+    },
+    {
+      "id": "loc-3",
+      "name": "道县",
+      "coord": [
+        111.6,
+        25.53
+      ],
+      "importance": "minor",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-4",
+      "name": "全州",
+      "coord": [
+        111.07,
+        25.93
+      ],
+      "importance": "minor",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-5",
+      "name": "兴安",
+      "coord": [
+        110.67,
+        25.61
+      ],
+      "importance": "minor",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-6",
+      "name": "界首",
+      "coord": [
+        110.81,
+        25.79
+      ],
+      "importance": "minor",
+      "initialController": "neutral"
+    },
+    {
+      "id": "loc-7",
+      "name": "通道",
+      "coord": [
+        109.78,
+        26.16
+      ],
+      "importance": "minor",
+      "initialController": "neutral"
+    },
+    {
+      "id": "loc-8",
+      "name": "黎平",
+      "coord": [
+        109.13,
+        26.23
+      ],
+      "importance": "minor",
+      "initialController": "neutral"
+    },
+    {
+      "id": "loc-9",
+      "name": "猴场",
+      "coord": [
+        107.47,
+        27.1
+      ],
+      "importance": "minor",
+      "initialController": "neutral"
+    },
+    {
+      "id": "loc-10",
+      "name": "乌江渡",
+      "coord": [
+        106.77,
+        27.32
+      ],
+      "importance": "minor",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-11",
+      "name": "遵义",
+      "coord": [
+        106.922,
+        27.687
+      ],
+      "importance": "major",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-12",
+      "name": "土城",
+      "coord": [
+        106.005,
+        28.28
+      ],
+      "importance": "major",
+      "initialController": "neutral"
+    },
+    {
+      "id": "loc-13",
+      "name": "扎西",
+      "coord": [
+        105.046,
+        27.845
+      ],
+      "importance": "minor",
+      "initialController": "neutral",
+      "modernNote": "今云南威信"
+    },
+    {
+      "id": "loc-14",
+      "name": "太平渡",
+      "coord": [
+        106.029,
+        28.155
+      ],
+      "importance": "minor",
+      "initialController": "neutral"
+    },
+    {
+      "id": "loc-15",
+      "name": "娄山关",
+      "coord": [
+        106.85,
+        28.044
+      ],
+      "importance": "minor",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-16",
+      "name": "茅台",
+      "coord": [
+        106.37,
+        27.816
+      ],
+      "importance": "major",
+      "initialController": "neutral"
+    },
+    {
+      "id": "loc-17",
+      "name": "二郎滩",
+      "coord": [
+        106.174,
+        28.136
+      ],
+      "importance": "minor",
+      "initialController": "neutral"
+    },
+    {
+      "id": "loc-18",
+      "name": "贵阳",
+      "coord": [
+        106.71,
+        26.58
+      ],
+      "importance": "minor",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-19",
+      "name": "昆明",
+      "coord": [
+        102.71,
+        25.045
+      ],
+      "importance": "minor",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-20",
+      "name": "皎平渡",
+      "coord": [
+        102.373,
+        26.31
+      ],
+      "importance": "major",
+      "initialController": "neutral"
+    },
+    {
+      "id": "loc-21",
+      "name": "会理",
+      "coord": [
+        102.245,
+        26.658
+      ],
+      "importance": "minor",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-22",
+      "name": "西昌",
+      "coord": [
+        102.26,
+        27.89
+      ],
+      "importance": "minor",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-23",
+      "name": "安顺场",
+      "coord": [
+        102.27,
+        29.23
+      ],
+      "importance": "major",
+      "initialController": "neutral"
+    },
+    {
+      "id": "loc-24",
+      "name": "泸定桥",
+      "coord": [
+        102.23,
+        29.916
+      ],
+      "importance": "major",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-25",
+      "name": "夹金山",
+      "coord": [
+        102.71,
+        30.87
+      ],
+      "importance": "minor",
+      "initialController": "neutral"
+    },
+    {
+      "id": "loc-26",
+      "name": "懋功",
+      "coord": [
+        102.363,
+        30.998
+      ],
+      "importance": "minor",
+      "initialController": "neutral",
+      "modernNote": "今四川小金"
+    },
+    {
+      "id": "loc-27",
+      "name": "毛儿盖",
+      "coord": [
+        103.12,
+        32.64
+      ],
+      "importance": "minor",
+      "initialController": "neutral"
+    },
+    {
+      "id": "loc-28",
+      "name": "巴西",
+      "coord": [
+        103.23,
+        33.56
+      ],
+      "importance": "minor",
+      "initialController": "neutral",
+      "modernNote": "今四川若尔盖县巴西镇"
+    },
+    {
+      "id": "loc-29",
+      "name": "腊子口",
+      "coord": [
+        103.88,
+        34.143
+      ],
+      "importance": "minor",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-30",
+      "name": "榜罗镇",
+      "coord": [
+        105.02,
+        35.02
+      ],
+      "importance": "minor",
+      "initialController": "neutral"
+    },
+    {
+      "id": "loc-31",
+      "name": "吴起镇",
+      "coord": [
+        108.18,
+        36.927
+      ],
+      "importance": "major",
+      "initialController": "neutral",
+      "modernNote": "今陕西吴起"
+    },
+    {
+      "id": "loc-32",
+      "name": "会宁",
+      "coord": [
+        105.05,
+        35.696
+      ],
+      "importance": "major",
+      "initialController": "neutral"
+    },
+    {
+      "id": "loc-33",
+      "name": "将台堡",
+      "coord": [
+        105.855,
+        35.81
+      ],
+      "importance": "major",
+      "initialController": "neutral"
+    }
+  ],
+  "phases": [
+    {
+      "id": "phase-1",
+      "index": 1,
+      "title": "于都集结，突破三道封锁线",
+      "dateLabel": "1934.10 – 11 下旬",
+      "narrative": "中央红军主力在于都一带集结，夜渡于都河。先头部队打开赣南出口，掩护中央纵队携带辎重西进，先后通过粤北、湘南的三道封锁线。此后经蓝山等地向道县推进。",
+      "highlights": [
+        "分纵队渡过于都河",
+        "绕过赣州，向湘南推进"
+      ],
+      "durationMs": 16800,
+      "movements": [
+        {
+          "id": "m-1-1",
+          "factionId": "r",
+          "unitLabel": "中央红军",
+          "type": "advance",
+          "path": [
+            [
+              116.025,
+              25.89
+            ],
+            [
+              115.414,
+              25.95
+            ],
+            [
+              115.24,
+              25.43
+            ],
+            [
+              114.84,
+              25.36
+            ],
+            [
+              114.36,
+              25.44
+            ],
+            [
+              113.68,
+              25.16
+            ],
+            [
+              113.14,
+              25.13
+            ],
+            [
+              112.58,
+              25.42
+            ],
+            [
+              112.2,
+              25.37
+            ],
+            [
+              111.95,
+              25.57
+            ],
+            [
+              111.6,
+              25.53
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.0,
+          "endRatio": 0.7,
+          "width": 2
+        },
+        {
+          "id": "m-1-2",
+          "factionId": "b",
+          "unitLabel": "追击部队",
+          "type": "advance",
+          "path": [
+            [
+              115.96,
+              26.43
+            ],
+            [
+              115.52,
+              26.17
+            ],
+            [
+              115.15,
+              25.69
+            ],
+            [
+              114.58,
+              25.57
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.1,
+          "endRatio": 0.76,
+          "width": 1
+        }
+      ],
+      "frontlines": [
+        {
+          "id": "f-1-1",
+          "factionId": "b",
+          "label": "第一道",
+          "line": [
+            [
+              115.02,
+              25.02
+            ],
+            [
+              115.08,
+              25.45
+            ],
+            [
+              115.13,
+              25.71
+            ]
+          ],
+          "style": "blockade"
+        },
+        {
+          "id": "f-1-2",
+          "factionId": "b",
+          "label": "第二道",
+          "line": [
+            [
+              113.7,
+              25.56
+            ],
+            [
+              113.73,
+              25.19
+            ],
+            [
+              113.8,
+              24.89
+            ]
+          ],
+          "style": "blockade"
+        },
+        {
+          "id": "f-1-3",
+          "factionId": "b",
+          "label": "第三道",
+          "line": [
+            [
+              113.06,
+              25.49
+            ],
+            [
+              113.07,
+              25.14
+            ],
+            [
+              113.18,
+              24.89
+            ]
+          ],
+          "style": "blockade"
+        }
+      ],
+      "encirclements": [],
+      "controlChanges": [],
+      "annotations": [
+        {
+          "coord": [
+            115.38,
+            25.83
+          ],
+          "text": "夜渡于都河",
+          "type": "note"
+        }
+      ],
+      "camera": {
+        "center": [
+          113.815,
+          25.66
+        ],
+        "zoom": 6.88,
+        "bounds": [
+          [
+            110.96,
+            24.5974
+          ],
+          [
+            116.67,
+            26.7226
+          ]
+        ]
+      },
+      "commentary": [
+        {
+          "at": 0,
+          "text": "中央红军从赣南、闽西向于都集结，分成几路趁夜渡河。",
+          "locations": [
+            "loc-2"
+          ]
+        },
+        {
+          "at": 0.32,
+          "text": "先头部队绕过赣州，打开赣南出口，掩护中央纵队携带物资西进。",
+          "locations": []
+        },
+        {
+          "at": 0.65,
+          "text": "红军经粤北向湘南推进，先后穿过三道封锁线，追兵仍在身后。",
+          "locations": []
+        }
+      ]
+    },
+    {
+      "id": "phase-2",
+      "index": 2,
+      "title": "湘江血战",
+      "dateLabel": "1934.11.25 – 12.01",
+      "narrative": "湘军从全州南下，桂军从兴安方向逼近。红军在脚山铺、新圩和光华铺等处阻击，掩护中央纵队经界首一带渡江。红军人数从出发时的八万余人降至三万余人。",
+      "highlights": [
+        "第四道封锁线压在狭窄渡口上",
+        "两翼阻击掩护中路西渡"
+      ],
+      "durationMs": 16800,
+      "movements": [
+        {
+          "id": "m-2-1",
+          "factionId": "r",
+          "unitLabel": "军委纵队",
+          "type": "advance",
+          "path": [
+            [
+              111.6,
+              25.53
+            ],
+            [
+              111.27,
+              25.7
+            ],
+            [
+              111.04,
+              25.75
+            ],
+            [
+              110.81,
+              25.79
+            ],
+            [
+              110.56,
+              25.84
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.13,
+          "endRatio": 0.87,
+          "width": 3
+        },
+        {
+          "id": "m-2-2",
+          "factionId": "b",
+          "unitLabel": "湘军",
+          "type": "advance",
+          "path": [
+            [
+              111.07,
+              25.93
+            ],
+            [
+              110.986,
+              25.9
+            ],
+            [
+              110.923,
+              25.866
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.1,
+          "endRatio": 0.76,
+          "width": 2
+        },
+        {
+          "id": "m-2-3",
+          "factionId": "b",
+          "unitLabel": "桂军",
+          "type": "advance",
+          "path": [
+            [
+              110.67,
+              25.61
+            ],
+            [
+              110.74,
+              25.678
+            ],
+            [
+              110.79,
+              25.747
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.2,
+          "endRatio": 0.82,
+          "width": 2
+        }
+      ],
+      "frontlines": [
+        {
+          "id": "f-2-1",
+          "factionId": "b",
+          "label": "湘江封锁线",
+          "line": [
+            [
+              110.67,
+              25.61
+            ],
+            [
+              110.81,
+              25.79
+            ],
+            [
+              111.07,
+              25.93
+            ]
+          ],
+          "style": "blockade"
+        },
+        {
+          "id": "f-2-2",
+          "factionId": "r",
+          "label": "脚山铺阻击",
+          "line": [
+            [
+              110.798,
+              25.89
+            ],
+            [
+              110.9,
+              25.847
+            ],
+            [
+              110.98,
+              25.821
+            ]
+          ],
+          "style": "defense"
+        },
+        {
+          "id": "f-2-3",
+          "factionId": "r",
+          "label": "光华铺阻击",
+          "line": [
+            [
+              110.718,
+              25.79
+            ],
+            [
+              110.788,
+              25.76
+            ],
+            [
+              110.92,
+              25.747
+            ]
+          ],
+          "style": "defense"
+        }
+      ],
+      "encirclements": [],
+      "controlChanges": [],
+      "annotations": [
+        {
+          "coord": [
+            110.91,
+            25.59
+          ],
+          "text": "新圩阻击",
+          "type": "battle"
+        }
+      ],
+      "camera": {
+        "center": [
+          111.08,
+          25.73
+        ],
+        "zoom": 8.89,
+        "bounds": [
+          [
+            110.4144,
+            25.454
+          ],
+          [
+            111.7456,
+            26.006
+          ]
+        ]
+      },
+      "commentary": [
+        {
+          "at": 0,
+          "text": "湘军从全州南下，桂军从兴安逼近，红军渡江的通道受到两面挤压。",
+          "locations": [
+            "loc-4",
+            "loc-5",
+            "loc-7"
+          ]
+        },
+        {
+          "at": 0.32,
+          "text": "红军在脚山铺、新圩和光华铺阻击，掩护中央纵队从界首渡江。",
+          "locations": [
+            "loc-6"
+          ]
+        },
+        {
+          "at": 0.65,
+          "text": "红军冲过第四道封锁线，人数从出发时的八万余人减到三万余人。",
+          "locations": []
+        }
+      ]
+    },
+    {
+      "id": "phase-3",
+      "index": 3,
+      "title": "转兵贵州，进占遵义",
+      "dateLabel": "1934.12 – 1935.01.17",
+      "narrative": "原定通向湘西的道路已有重兵设防。红军在通道改变行军方向，经黎平、猴场向黔北推进。强渡乌江后进入遵义，1 月 15 至 17 日召开遵义会议。",
+      "highlights": [
+        "通道转兵避开湘西堵截",
+        "突破乌江，向黔北转移"
+      ],
+      "durationMs": 16800,
+      "movements": [
+        {
+          "id": "m-3-1",
+          "factionId": "r",
+          "unitLabel": "中央红军",
+          "type": "flank",
+          "path": [
+            [
+              110.56,
+              25.84
+            ],
+            [
+              110.41,
+              25.87
+            ],
+            [
+              109.78,
+              26.16
+            ],
+            [
+              109.13,
+              26.23
+            ],
+            [
+              108.48,
+              26.72
+            ],
+            [
+              107.47,
+              27.1
+            ],
+            [
+              106.77,
+              27.32
+            ],
+            [
+              106.922,
+              27.687
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.0,
+          "endRatio": 0.7,
+          "width": 3
+        },
+        {
+          "id": "m-3-2",
+          "factionId": "b",
+          "unitLabel": "湘西堵截部队",
+          "type": "advance",
+          "path": [
+            [
+              110.67,
+              27.63
+            ],
+            [
+              110.15,
+              27.18
+            ],
+            [
+              109.68,
+              26.8
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.1,
+          "endRatio": 0.76,
+          "width": 1
+        }
+      ],
+      "frontlines": [
+        {
+          "id": "f-3-1",
+          "factionId": "b",
+          "label": "乌江防线",
+          "line": [
+            [
+              106.51,
+              27.21
+            ],
+            [
+              106.77,
+              27.32
+            ],
+            [
+              107.11,
+              27.33
+            ],
+            [
+              107.4,
+              27.23
+            ]
+          ],
+          "style": "defense"
+        }
+      ],
+      "encirclements": [],
+      "controlChanges": [
+        {
+          "locationId": "loc-10",
+          "newController": "r",
+          "triggerAtRatio": 0.64,
+          "eventNote": "强渡乌江"
+        },
+        {
+          "locationId": "loc-11",
+          "newController": "r",
+          "triggerAtRatio": 0.76,
+          "eventNote": "1月7日进占遵义"
+        }
+      ],
+      "annotations": [
+        {
+          "coord": [
+            106.885,
+            27.911
+          ],
+          "text": "遵义会议",
+          "type": "note"
+        }
+      ],
+      "camera": {
+        "center": [
+          108.66,
+          26.8505
+        ],
+        "zoom": 6.85,
+        "bounds": [
+          [
+            105.908,
+            25.38701
+          ],
+          [
+            111.412,
+            28.31399
+          ]
+        ]
+      },
+      "commentary": [
+        {
+          "at": 0,
+          "text": "原定前往湘西的路上已有重兵，红军在通道改变了行军方向。",
+          "locations": [
+            "loc-7"
+          ]
+        },
+        {
+          "at": 0.32,
+          "text": "部队转入贵州，经黎平、猴场向北推进，强渡乌江。",
+          "locations": [
+            "loc-8",
+            "loc-9"
+          ]
+        },
+        {
+          "at": 0.65,
+          "text": "红军进入遵义，随后在城里召开了为期三天的遵义会议。",
+          "locations": [
+            "loc-11"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phase-4",
+      "index": 4,
+      "title": "四渡赤水，重返黔北",
+      "dateLabel": "1935.01.29 – 03.22",
+      "narrative": "土城作战后，红军一渡赤水到扎西。见追兵西移，又从太平渡等地东返，再占遵义。随后在茅台西渡，调动追兵后，迅速从二郎滩、太平渡等处第四次渡河。",
+      "highlights": [
+        "一渡西进，二渡回师遵义",
+        "三渡向西佯动，四渡折回黔北"
+      ],
+      "durationMs": 16800,
+      "movements": [
+        {
+          "id": "m-4-1",
+          "factionId": "r",
+          "unitLabel": "一渡",
+          "type": "flank",
+          "path": [
+            [
+              106.922,
+              27.687
+            ],
+            [
+              106.49,
+              28.03
+            ],
+            [
+              106.005,
+              28.28
+            ],
+            [
+              105.84,
+              28.33
+            ],
+            [
+              105.58,
+              28.15
+            ],
+            [
+              105.046,
+              27.845
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.0,
+          "endRatio": 0.28,
+          "width": 2
+        },
+        {
+          "id": "m-4-2",
+          "factionId": "r",
+          "unitLabel": "二渡",
+          "type": "advance",
+          "path": [
+            [
+              105.046,
+              27.845
+            ],
+            [
+              105.46,
+              27.98
+            ],
+            [
+              105.82,
+              28.06
+            ],
+            [
+              106.029,
+              28.155
+            ],
+            [
+              106.48,
+              28.18
+            ],
+            [
+              106.83,
+              28.13
+            ],
+            [
+              106.85,
+              28.044
+            ],
+            [
+              106.922,
+              27.687
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.26,
+          "endRatio": 0.56,
+          "width": 2
+        },
+        {
+          "id": "m-4-3",
+          "factionId": "r",
+          "unitLabel": "三渡",
+          "type": "flank",
+          "path": [
+            [
+              106.922,
+              27.687
+            ],
+            [
+              106.68,
+              27.66
+            ],
+            [
+              106.37,
+              27.816
+            ],
+            [
+              106.18,
+              27.91
+            ],
+            [
+              106.02,
+              28.02
+            ],
+            [
+              105.92,
+              28.12
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.55,
+          "endRatio": 0.79,
+          "width": 2
+        },
+        {
+          "id": "m-4-4",
+          "factionId": "r",
+          "unitLabel": "四渡",
+          "type": "flank",
+          "path": [
+            [
+              105.92,
+              28.12
+            ],
+            [
+              106.03,
+              28.195
+            ],
+            [
+              106.174,
+              28.136
+            ],
+            [
+              106.39,
+              28.08
+            ],
+            [
+              106.52,
+              27.94
+            ],
+            [
+              106.57,
+              27.52
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.78,
+          "endRatio": 1.0,
+          "width": 2
+        }
+      ],
+      "frontlines": [],
+      "encirclements": [],
+      "controlChanges": [
+        {
+          "locationId": "loc-15",
+          "newController": "r",
+          "triggerAtRatio": 0.51,
+          "eventNote": "2月下旬夺取娄山关"
+        }
+      ],
+      "annotations": [
+        {
+          "coord": [
+            105.51,
+            27.837
+          ],
+          "text": "扎西整编",
+          "type": "note"
+        }
+      ],
+      "camera": {
+        "center": [
+          105.984,
+          27.925
+        ],
+        "zoom": 8.04,
+        "bounds": [
+          [
+            104.78336,
+            27.3661
+          ],
+          [
+            107.18464,
+            28.4839
+          ]
+        ]
+      },
+      "commentary": [
+        {
+          "at": 0,
+          "text": "土城战斗后，红军第一次渡过赤水，向西走到扎西。",
+          "locations": [
+            "loc-12",
+            "loc-13"
+          ]
+        },
+        {
+          "at": 0.32,
+          "text": "追兵西移，红军二渡赤水，夺取娄山关后再进遵义，随后从茅台三渡。",
+          "locations": [
+            "loc-15",
+            "loc-11",
+            "loc-16"
+          ]
+        },
+        {
+          "at": 0.65,
+          "text": "第三次西渡引开追兵，红军抓住机会，从二郎滩、太平渡等处四渡赤水。",
+          "locations": [
+            "loc-17",
+            "loc-14"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phase-5",
+      "index": 5,
+      "title": "南绕贵阳，巧渡金沙江",
+      "dateLabel": "1935.03 下旬 – 05 上旬",
+      "narrative": "红军南渡乌江，佯攻贵阳，迫使滇军东调。部队随后转向云南，逼近昆明后折向西北，主力在皎平渡等处北渡金沙江，逐渐摆脱追兵。",
+      "highlights": [
+        "调动滇军离开云南",
+        "利用渡船连续转运主力"
+      ],
+      "durationMs": 16800,
+      "movements": [
+        {
+          "id": "m-5-1",
+          "factionId": "r",
+          "unitLabel": "中央红军",
+          "type": "flank",
+          "path": [
+            [
+              106.57,
+              27.52
+            ],
+            [
+              106.47,
+              27.18
+            ],
+            [
+              106.98,
+              26.79
+            ],
+            [
+              106.99,
+              26.45
+            ],
+            [
+              106.18,
+              26.29
+            ],
+            [
+              105.18,
+              25.96
+            ],
+            [
+              104.37,
+              25.79
+            ],
+            [
+              103.77,
+              25.43
+            ],
+            [
+              102.93,
+              25.32
+            ],
+            [
+              102.57,
+              25.55
+            ],
+            [
+              102.13,
+              25.89
+            ],
+            [
+              102.373,
+              26.31
+            ],
+            [
+              102.33,
+              26.49
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.0,
+          "endRatio": 0.97,
+          "width": 3
+        },
+        {
+          "id": "m-5-2",
+          "factionId": "b",
+          "unitLabel": "滇军东调",
+          "type": "advance",
+          "path": [
+            [
+              103.72,
+              25.84
+            ],
+            [
+              104.72,
+              26.44
+            ],
+            [
+              105.89,
+              26.61
+            ],
+            [
+              106.71,
+              26.58
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.09,
+          "endRatio": 0.48,
+          "width": 2
+        }
+      ],
+      "frontlines": [],
+      "encirclements": [],
+      "controlChanges": [],
+      "annotations": [
+        {
+          "coord": [
+            102.27,
+            26.65
+          ],
+          "text": "金沙江渡口",
+          "type": "victory"
+        }
+      ],
+      "camera": {
+        "center": [
+          104.56,
+          26.42
+        ],
+        "zoom": 6.67,
+        "bounds": [
+          [
+            101.4496,
+            24.902
+          ],
+          [
+            107.6704,
+            27.938
+          ]
+        ]
+      },
+      "commentary": [
+        {
+          "at": 0,
+          "text": "红军南渡乌江，做出进攻贵阳的姿态，吸引滇军向东调动。",
+          "locations": [
+            "loc-18"
+          ]
+        },
+        {
+          "at": 0.32,
+          "text": "趁滇军向东调动，红军转入云南，逼近昆明后又折向西北。",
+          "locations": [
+            "loc-19"
+          ]
+        },
+        {
+          "at": 0.65,
+          "text": "主力利用渡船从皎平渡等处北渡金沙江，逐渐摆脱追兵。",
+          "locations": [
+            "loc-20"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phase-6",
+      "index": 6,
+      "title": "大渡河两岸急行",
+      "dateLabel": "1935.05 中下旬",
+      "narrative": "红军从会理附近北上，经过彝区抵达安顺场。渡船不足，主力难以迅速过河。部队分沿大渡河两岸向上游行进，5 月 29 日夺取泸定桥。",
+      "highlights": [
+        "安顺场先遣队渡河",
+        "沿两岸并进夺桥"
+      ],
+      "durationMs": 16800,
+      "movements": [
+        {
+          "id": "m-6-1",
+          "factionId": "r",
+          "unitLabel": "先遣部队",
+          "type": "advance",
+          "path": [
+            [
+              102.33,
+              26.49
+            ],
+            [
+              102.34,
+              26.62
+            ],
+            [
+              102.32,
+              27.12
+            ],
+            [
+              102.41,
+              27.97
+            ],
+            [
+              102.26,
+              28.56
+            ],
+            [
+              102.27,
+              29.23
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.0,
+          "endRatio": 0.53,
+          "width": 2
+        },
+        {
+          "id": "m-6-2",
+          "factionId": "r",
+          "unitLabel": "红四团",
+          "type": "flank",
+          "path": [
+            [
+              102.27,
+              29.23
+            ],
+            [
+              102.12,
+              29.46
+            ],
+            [
+              102.12,
+              29.71
+            ],
+            [
+              102.23,
+              29.916
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.49,
+          "endRatio": 0.91,
+          "width": 2
+        },
+        {
+          "id": "m-6-3",
+          "factionId": "r",
+          "unitLabel": "东岸部队",
+          "type": "advance",
+          "path": [
+            [
+              102.27,
+              29.23
+            ],
+            [
+              102.36,
+              29.48
+            ],
+            [
+              102.31,
+              29.79
+            ],
+            [
+              102.25,
+              29.92
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.5,
+          "endRatio": 1.0,
+          "width": 1
+        }
+      ],
+      "frontlines": [],
+      "encirclements": [],
+      "controlChanges": [
+        {
+          "locationId": "loc-24",
+          "newController": "r",
+          "triggerAtRatio": 0.91,
+          "eventNote": "5月29日夺取泸定桥"
+        }
+      ],
+      "annotations": [
+        {
+          "coord": [
+            102.61,
+            28.54
+          ],
+          "text": "彝海结盟",
+          "type": "note"
+        }
+      ],
+      "camera": {
+        "center": [
+          102.365,
+          28.27
+        ],
+        "zoom": 6.4,
+        "bounds": [
+          [
+            100.3027,
+            25.993
+          ],
+          [
+            104.4273,
+            30.547
+          ]
+        ]
+      },
+      "commentary": [
+        {
+          "at": 0,
+          "text": "红军从会理附近北上，穿过彝区，先遣部队在安顺场渡过大渡河。",
+          "locations": [
+            "loc-21",
+            "loc-23"
+          ]
+        },
+        {
+          "at": 0.32,
+          "text": "渡船太少，主力难以迅速过河，部队改沿两岸向上游急行。",
+          "locations": []
+        },
+        {
+          "at": 0.65,
+          "text": "红四团与东岸部队同时向前，红军夺取了上游的泸定桥。",
+          "locations": [
+            "loc-24"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phase-7",
+      "index": 7,
+      "title": "翻越雪山，穿过草地",
+      "dateLabel": "1935.06 – 08",
+      "narrative": "中央红军翻过夹金山，在达维、懋功一带与红四方面军会师。8 月，右路军从毛儿盖出发，穿过高原草甸和沼泽，抵达巴西地区。",
+      "highlights": [
+        "翻越夹金山会师",
+        "穿越川西北草地"
+      ],
+      "durationMs": 16800,
+      "movements": [
+        {
+          "id": "m-7-1",
+          "factionId": "r",
+          "unitLabel": "北上部队",
+          "type": "flank",
+          "path": [
+            [
+              102.23,
+              29.916
+            ],
+            [
+              102.79,
+              30.07
+            ],
+            [
+              102.8,
+              30.42
+            ],
+            [
+              102.71,
+              30.87
+            ],
+            [
+              102.363,
+              30.998
+            ],
+            [
+              102.99,
+              31.49
+            ],
+            [
+              102.64,
+              32.06
+            ],
+            [
+              103.12,
+              32.64
+            ],
+            [
+              102.86,
+              33.11
+            ],
+            [
+              103.23,
+              33.56
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.0,
+          "endRatio": 0.7,
+          "width": 2
+        },
+        {
+          "id": "m-7-2",
+          "factionId": "r",
+          "unitLabel": "红四方面军",
+          "type": "advance",
+          "path": [
+            [
+              103.61,
+              31.43
+            ],
+            [
+              103.18,
+              31.02
+            ],
+            [
+              102.65,
+              30.985
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.1,
+          "endRatio": 0.76,
+          "width": 1,
+          "commander": "徐向前"
+        }
+      ],
+      "frontlines": [],
+      "encirclements": [],
+      "controlChanges": [],
+      "annotations": [
+        {
+          "coord": [
+            102.58,
+            33.04
+          ],
+          "text": "高原草地",
+          "type": "note"
+        }
+      ],
+      "camera": {
+        "center": [
+          102.92,
+          31.738
+        ],
+        "zoom": 6.2,
+        "bounds": [
+          [
+            100.56169,
+            29.22364
+          ],
+          [
+            105.27831,
+            34.25236
+          ]
+        ]
+      },
+      "commentary": [
+        {
+          "at": 0,
+          "text": "中央红军翻过夹金山，向达维、懋功一带的红四方面军靠近。",
+          "locations": [
+            "loc-25",
+            "loc-26"
+          ]
+        },
+        {
+          "at": 0.32,
+          "text": "两军会师后，右路军从毛儿盖出发，前面是高原草甸和沼泽。",
+          "locations": [
+            "loc-27"
+          ]
+        },
+        {
+          "at": 0.65,
+          "text": "部队穿过川西北草地，抵达巴西地区，继续寻找北上的通道。",
+          "locations": [
+            "loc-28",
+            "loc-7"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phase-8",
+      "index": 8,
+      "title": "突破腊子口，抵达吴起镇",
+      "dateLabel": "1935.09 – 10.19",
+      "narrative": "北上红军经过俄界后突破腊子口，翻越岷山。在榜罗镇确定向陕北挺进，经过六盘山，于 10 月 19 日抵达吴起镇。",
+      "highlights": [
+        "峡谷隘口打开甘南道路",
+        "翻越六盘山进入陕北"
+      ],
+      "durationMs": 16800,
+      "movements": [
+        {
+          "id": "m-8-1",
+          "factionId": "r",
+          "unitLabel": "陕甘支队",
+          "type": "advance",
+          "path": [
+            [
+              103.23,
+              33.56
+            ],
+            [
+              103.68,
+              33.92
+            ],
+            [
+              103.88,
+              34.143
+            ],
+            [
+              104.04,
+              34.44
+            ],
+            [
+              104.45,
+              34.75
+            ],
+            [
+              105.02,
+              35.02
+            ],
+            [
+              105.25,
+              35.2
+            ],
+            [
+              105.75,
+              35.47
+            ],
+            [
+              106.195,
+              35.735
+            ],
+            [
+              107.32,
+              36.54
+            ],
+            [
+              108.18,
+              36.927
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.0,
+          "endRatio": 0.7,
+          "width": 2
+        }
+      ],
+      "frontlines": [
+        {
+          "id": "f-8-1",
+          "factionId": "b",
+          "label": "腊子口隘道",
+          "line": [
+            [
+              103.7,
+              34.19
+            ],
+            [
+              103.88,
+              34.143
+            ],
+            [
+              104.12,
+              34.09
+            ]
+          ],
+          "style": "blockade"
+        }
+      ],
+      "encirclements": [],
+      "controlChanges": [
+        {
+          "locationId": "loc-29",
+          "newController": "r",
+          "triggerAtRatio": 0.19,
+          "eventNote": "突破腊子口"
+        },
+        {
+          "locationId": "loc-31",
+          "newController": "r",
+          "triggerAtRatio": 0.75,
+          "eventNote": "抵达陕北"
+        }
+      ],
+      "annotations": [],
+      "camera": {
+        "center": [
+          105.705,
+          35.2435
+        ],
+        "zoom": 6.26,
+        "bounds": [
+          [
+            102.537,
+            32.92027
+          ],
+          [
+            108.873,
+            37.56673
+          ]
+        ]
+      },
+      "commentary": [
+        {
+          "at": 0,
+          "text": "北上红军经过俄界，前方的腊子口是进入甘南要过的一道狭峡。",
+          "locations": [
+            "loc-29"
+          ]
+        },
+        {
+          "at": 0.32,
+          "text": "部队突破隘口，翻越岷山，在榜罗镇确定下一步向陕北进军。",
+          "locations": [
+            "loc-30"
+          ]
+        },
+        {
+          "at": 0.65,
+          "text": "红军翻过六盘山，抵达吴起镇，中央红军的长征走到了终点。",
+          "locations": [
+            "loc-31"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phase-9",
+      "index": 9,
+      "title": "会宁与将台堡会师",
+      "dateLabel": "1936.10",
+      "narrative": "1936 年秋，红四、红二方面军先后从西南地区北上。10 月，红四方面军与红一方面军在会宁会师，红二方面军与红一方面军在将台堡会师。",
+      "highlights": [
+        "会宁会师在先",
+        "将台堡会师在后"
+      ],
+      "durationMs": 16800,
+      "movements": [
+        {
+          "id": "m-9-1",
+          "factionId": "r",
+          "unitLabel": "红四方面军",
+          "type": "advance",
+          "path": [
+            [
+              104.05,
+              34.43
+            ],
+            [
+              104.58,
+              35.04
+            ],
+            [
+              105.05,
+              35.696
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.0,
+          "endRatio": 0.7,
+          "width": 2,
+          "commander": "徐向前"
+        },
+        {
+          "id": "m-9-2",
+          "factionId": "r",
+          "unitLabel": "红二方面军",
+          "type": "flank",
+          "path": [
+            [
+              104.93,
+              34.36
+            ],
+            [
+              105.49,
+              35.03
+            ],
+            [
+              105.64,
+              35.51
+            ],
+            [
+              105.855,
+              35.81
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.1,
+          "endRatio": 0.76,
+          "width": 2
+        },
+        {
+          "id": "m-9-3",
+          "factionId": "r",
+          "unitLabel": "红一方面军接应",
+          "type": "advance",
+          "path": [
+            [
+              106.26,
+              36.6
+            ],
+            [
+              105.68,
+              36.22
+            ],
+            [
+              105.05,
+              35.696
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.2,
+          "endRatio": 0.82,
+          "width": 1
+        },
+        {
+          "id": "m-9-4",
+          "factionId": "r",
+          "unitLabel": "红一方面军一部",
+          "type": "advance",
+          "path": [
+            [
+              106.25,
+              36.16
+            ],
+            [
+              105.855,
+              35.81
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.3,
+          "endRatio": 0.88,
+          "width": 1
+        }
+      ],
+      "frontlines": [],
+      "encirclements": [],
+      "controlChanges": [
+        {
+          "locationId": "loc-32",
+          "newController": "r",
+          "triggerAtRatio": 0.74,
+          "eventNote": "10月上旬会宁会师"
+        },
+        {
+          "locationId": "loc-33",
+          "newController": "r",
+          "triggerAtRatio": 0.92,
+          "eventNote": "10月下旬将台堡会师"
+        }
+      ],
+      "annotations": [],
+      "camera": {
+        "center": [
+          105.155,
+          35.48
+        ],
+        "zoom": 6.84,
+        "bounds": [
+          [
+            103.64098,
+            33.9344
+          ],
+          [
+            106.66902,
+            37.0256
+          ]
+        ]
+      },
+      "commentary": [
+        {
+          "at": 0,
+          "text": "再看西南方向，红四方面军和红二方面军先后向北出发。",
+          "locations": []
+        },
+        {
+          "at": 0.32,
+          "text": "红一方面军分路接应，先在甘肃会宁与红四方面军会合。",
+          "locations": [
+            "loc-32"
+          ]
+        },
+        {
+          "at": 0.65,
+          "text": "随后红二方面军在将台堡与红一方面军会师，红军主力长征结束。",
+          "locations": [
+            "loc-33"
+          ]
+        }
+      ]
+    }
+  ],
+  "dynastyId": "republic-prewar",
+  "defaultOverlay": {
+    "showRailways": false,
+    "showModernBorders": false
+  },
+  "overviewCamera": {
+    "center": [
+      109.0725,
+      30.9085
+    ],
+    "zoom": 4.49,
+    "bounds": [
+      [
+        100.1733,
+        22.60297
+      ],
+      [
+        117.9717,
+        39.21403
+      ]
+    ]
+  },
+  "persistTrail": true
+}

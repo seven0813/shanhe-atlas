@@ -1,0 +1,104 @@
+.battle-locator {
+  position: absolute;
+  top: calc(var(--top) + var(--g));
+  right: calc(var(--dw) + 2 * var(--g));
+  overflow: hidden;
+  font-size: 12px;
+  color: var(--strong);
+}
+.battle-locator.expanded {
+  width: clamp(126px, 11.5vw, 173px);
+}
+.battle-locator button {
+  width: 100%;
+  padding: 7px 10px;
+  gap: 6px;
+  font-weight: 550;
+}
+.battle-locator button svg:last-child {
+  margin-left: auto;
+}
+.battle-locator > span {
+  display: block;
+  padding: 8px;
+  color: var(--muted);
+  text-align: center;
+}
+.locator-chart {
+  display: block;
+  width: 100%;
+  background: #c0d9df;
+  border-top: 1px solid var(--line);
+}
+.locator-land {
+  fill: #ddd7bf;
+}
+.locator-country {
+  fill: #fdf6da;
+  stroke: #92734a;
+  stroke-width: 0.5;
+}
+.locator-provinces {
+  fill: none;
+  stroke: #83664680;
+  stroke-width: 0.25;
+}
+.locator-dashes {
+  fill: none;
+  stroke: #74593f;
+  stroke-width: 0.45;
+}
+.locator-frame {
+  fill: color-mix(in srgb, var(--accent) 19%, transparent);
+  stroke: var(--accent);
+  stroke-width: 1.6;
+  vector-effect: non-scaling-stroke;
+}
+.locator-center {
+  fill: var(--accent);
+  stroke: var(--bg);
+  stroke-width: 0.8;
+  vector-effect: non-scaling-stroke;
+}
+[data-theme='night'] .locator-chart {
+  background: #1b3038;
+}
+[data-theme='night'] .locator-land {
+  fill: #3d4138;
+}
+[data-theme='night'] .locator-country {
+  fill: #68634d;
+  stroke: #ddd5bd;
+}
+[data-theme='night'] .locator-provinces {
+  stroke: #e8d8bc80;
+}
+[data-theme='night'] .locator-dashes {
+  stroke: #e8d8bc;
+}
+@media (min-width: 761px) {
+  .battling:not(:has(.brief)) .battle-locator {
+    top: calc(var(--top) + var(--g) + 54px);
+    right: var(--g);
+  }
+}
+@media (max-width: 760px) {
+  .battle-locator {
+    right: var(--g);
+  }
+  .battle-locator.expanded {
+    width: min(115px, 32vw);
+  }
+  .battle-locator button {
+    padding: 7px;
+    gap: 4px;
+  }
+}
+@media (max-width: 760px) and (max-height: 480px) {
+  .battle-locator.expanded .locator-chart {
+    height: clamp(45px, calc(62dvh - 204px), 94px);
+  }
+  .battling:has(.brief) .battle-locator.expanded {
+    top: var(--top);
+  }
+}

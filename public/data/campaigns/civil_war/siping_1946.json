@@ -1,0 +1,761 @@
+{
+  "category": "civil_war",
+  "id": "siping_1946",
+  "title": "四平保卫战",
+  "subtitle": "四战四平中的第二次，铁路枢纽攻防",
+  "dateRange": "1946.04 – 05.19",
+  "locationCoord": [
+    124.37,
+    43.17
+  ],
+  "summary": "四平是沈阳与长春之间的铁路枢纽，向西通往郑家屯，向东通往辽源。本场选取 1946 年春的四平保卫战，重点展示 4 月 18 日起的城区防御。",
+  "outcome": "塔子山阵地失守后，东北民主联军于 5 月 18 日夜撤出四平。国民党军随后占领四平，继续向长春方向推进。",
+  "factions": {
+    "r": {
+      "name": "东北民主联军",
+      "shortName": "民主联军",
+      "commanders": [
+        "林彪"
+      ],
+      "initialStrength": "守城部队及增援部队",
+      "color": "#E11D48"
+    },
+    "b": {
+      "name": "国民党军",
+      "shortName": "国民党军",
+      "commanders": [
+        "杜聿明",
+        "孙立人",
+        "廖耀湘"
+      ],
+      "initialStrength": "新一军、新六军、第七十一军等",
+      "color": "#2563EB"
+    }
+  },
+  "keyLocations": [
+    {
+      "id": "loc-1",
+      "name": "四平",
+      "coord": [
+        124.37,
+        43.17
+      ],
+      "importance": "major",
+      "initialController": "r"
+    },
+    {
+      "id": "loc-2",
+      "name": "开原",
+      "coord": [
+        124.04,
+        42.55
+      ],
+      "importance": "major",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-3",
+      "name": "昌图",
+      "coord": [
+        124.11,
+        42.78
+      ],
+      "importance": "major",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-4",
+      "name": "泉头",
+      "coord": [
+        124.23,
+        42.91
+      ],
+      "importance": "minor",
+      "initialController": "b",
+      "modernNote": "今辽宁昌图泉头镇一带"
+    },
+    {
+      "id": "loc-5",
+      "name": "海丰屯",
+      "coord": [
+        124.363,
+        43.127
+      ],
+      "importance": "minor",
+      "initialController": "r",
+      "modernNote": "四平南郊旧村附近"
+    },
+    {
+      "id": "loc-6",
+      "name": "八面城",
+      "coord": [
+        124.046,
+        43.195
+      ],
+      "importance": "major",
+      "initialController": "r",
+      "modernNote": "今辽宁昌图八面城镇"
+    },
+    {
+      "id": "loc-7",
+      "name": "梨树",
+      "coord": [
+        124.337,
+        43.307
+      ],
+      "importance": "major",
+      "initialController": "r"
+    },
+    {
+      "id": "loc-8",
+      "name": "叶赫",
+      "coord": [
+        124.495,
+        42.996
+      ],
+      "importance": "major",
+      "initialController": "r",
+      "modernNote": "原叶赫车站一带，位置约"
+    },
+    {
+      "id": "loc-9",
+      "name": "哈福",
+      "coord": [
+        124.522,
+        43.138
+      ],
+      "importance": "minor",
+      "initialController": "r",
+      "modernNote": "四平东侧哈福站一带"
+    },
+    {
+      "id": "loc-10",
+      "name": "塔子山",
+      "coord": [
+        124.46,
+        43.108
+      ],
+      "importance": "major",
+      "initialController": "r",
+      "modernNote": "四平东南高地，位置约"
+    },
+    {
+      "id": "loc-11",
+      "name": "公主岭",
+      "coord": [
+        124.815,
+        43.503
+      ],
+      "importance": "major",
+      "initialController": "r"
+    }
+  ],
+  "phases": [
+    {
+      "id": "phase-1",
+      "index": 1,
+      "title": "南郊阻击",
+      "dateLabel": "4 月中下旬",
+      "narrative": "南来的国民党军沿中长铁路逼近四平。新一军第三十师攻击海丰屯等南郊阵地，守军凭借村落、山地组织防御。双方在城外进入相持。",
+      "highlights": [
+        "铁路枢纽关系长春方向的交通",
+        "城区保卫战从南郊打响"
+      ],
+      "durationMs": 16800,
+      "movements": [
+        {
+          "id": "m-1-1",
+          "factionId": "b",
+          "unitLabel": "新一军",
+          "type": "advance",
+          "path": [
+            [
+              124.11,
+              42.78
+            ],
+            [
+              124.23,
+              42.91
+            ],
+            [
+              124.318,
+              43.045
+            ],
+            [
+              124.363,
+              43.127
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.0,
+          "endRatio": 0.61,
+          "width": 3
+        },
+        {
+          "id": "m-1-2",
+          "factionId": "r",
+          "unitLabel": "南郊守军",
+          "type": "advance",
+          "path": [
+            [
+              124.37,
+              43.17
+            ],
+            [
+              124.37,
+              43.146
+            ],
+            [
+              124.363,
+              43.127
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.39,
+          "endRatio": 0.85,
+          "width": 2
+        },
+        {
+          "id": "m-1-3",
+          "factionId": "r",
+          "unitLabel": "东侧支援",
+          "type": "flank",
+          "path": [
+            [
+              124.452,
+              43.182
+            ],
+            [
+              124.404,
+              43.146
+            ],
+            [
+              124.382,
+              43.126
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.56,
+          "endRatio": 0.94,
+          "width": 1
+        }
+      ],
+      "frontlines": [
+        {
+          "id": "f-1-1",
+          "factionId": "r",
+          "label": "南郊阵地",
+          "line": [
+            [
+              124.294,
+              43.128
+            ],
+            [
+              124.363,
+              43.127
+            ],
+            [
+              124.405,
+              43.124
+            ]
+          ],
+          "style": "defense"
+        }
+      ],
+      "encirclements": [],
+      "controlChanges": [],
+      "annotations": [
+        {
+          "coord": [
+            124.363,
+            43.127
+          ],
+          "text": "南郊阻击",
+          "type": "battle"
+        }
+      ],
+      "camera": {
+        "center": [
+          124.281,
+          42.981
+        ],
+        "zoom": 9.17,
+        "bounds": [
+          [
+            123.97856,
+            42.70362
+          ],
+          [
+            124.58344,
+            43.25838
+          ]
+        ]
+      },
+      "commentary": [
+        {
+          "at": 0,
+          "text": "国民党军从昌图一线沿铁路北上，逼近四平。",
+          "locations": [
+            "loc-3",
+            "loc-1"
+          ]
+        },
+        {
+          "at": 0.32,
+          "text": "四月十八日，新一军向海丰屯等城南据点发起攻击。",
+          "locations": [
+            "loc-5"
+          ]
+        },
+        {
+          "at": 0.65,
+          "text": "民主联军从四平向南郊增援，守住城外阵地。",
+          "locations": [
+            "loc-1"
+          ]
+        }
+      ],
+      "situation": [
+        {
+          "at": 0,
+          "date": "4 月中下旬",
+          "caption": "国民党军沿中长铁路北进。"
+        },
+        {
+          "at": 0.64,
+          "date": "4 月中下旬",
+          "caption": "南郊守军得到增援，双方相持。"
+        }
+      ]
+    },
+    {
+      "id": "phase-2",
+      "index": 2,
+      "title": "三路进攻，东翼告急",
+      "dateLabel": "5 月中旬至 17 日",
+      "narrative": "国民党军在正面增兵。第七十一军试图从西面迂回，新一军继续正面施压。东侧的新六军沿开原至叶赫方向突破，使四平守军的退路面临威胁。",
+      "highlights": [
+        "西路牵制与正面压迫",
+        "新六军从东侧突破"
+      ],
+      "durationMs": 16800,
+      "movements": [
+        {
+          "id": "m-2-1",
+          "factionId": "b",
+          "unitLabel": "第七十一军",
+          "type": "flank",
+          "path": [
+            [
+              123.965,
+              42.947
+            ],
+            [
+              124.046,
+              43.195
+            ],
+            [
+              124.195,
+              43.271
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.0,
+          "endRatio": 0.58,
+          "width": 2
+        },
+        {
+          "id": "m-2-2",
+          "factionId": "b",
+          "unitLabel": "新一军",
+          "type": "advance",
+          "path": [
+            [
+              124.248,
+              42.953
+            ],
+            [
+              124.328,
+              43.074
+            ],
+            [
+              124.363,
+              43.127
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.12,
+          "endRatio": 0.7,
+          "width": 2
+        },
+        {
+          "id": "m-2-3",
+          "factionId": "b",
+          "unitLabel": "新六军",
+          "type": "flank",
+          "path": [
+            [
+              124.04,
+              42.55
+            ],
+            [
+              124.307,
+              42.788
+            ],
+            [
+              124.495,
+              42.996
+            ],
+            [
+              124.504,
+              43.082
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.25,
+          "endRatio": 0.91,
+          "width": 3,
+          "commander": "廖耀湘"
+        },
+        {
+          "id": "m-2-4",
+          "factionId": "r",
+          "unitLabel": "东线守军",
+          "type": "advance",
+          "path": [
+            [
+              124.37,
+              43.17
+            ],
+            [
+              124.42,
+              43.155
+            ],
+            [
+              124.46,
+              43.108
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.64,
+          "endRatio": 0.92,
+          "width": 2
+        }
+      ],
+      "frontlines": [],
+      "encirclements": [],
+      "controlChanges": [
+        {
+          "locationId": "loc-8",
+          "newController": "b",
+          "triggerAtRatio": 0.68,
+          "eventNote": "新六军攻占叶赫车站"
+        }
+      ],
+      "annotations": [],
+      "camera": {
+        "center": [
+          124.2345,
+          42.9285
+        ],
+        "zoom": 8.26,
+        "bounds": [
+          [
+            123.66546,
+            42.40617
+          ],
+          [
+            124.80354,
+            43.45083
+          ]
+        ]
+      },
+      "commentary": [
+        {
+          "at": 0,
+          "text": "西面的国民党军向八面城、梨树方向迂回。",
+          "locations": [
+            "loc-6",
+            "loc-7"
+          ]
+        },
+        {
+          "at": 0.32,
+          "text": "中路在四平南面受阻，新六军沿开原至叶赫方向北上。",
+          "locations": [
+            "loc-1",
+            "loc-2",
+            "loc-8"
+          ]
+        },
+        {
+          "at": 0.65,
+          "text": "叶赫失守后，塔子山成为掩护四平东翼的关键。",
+          "locations": [
+            "loc-8",
+            "loc-10",
+            "loc-1"
+          ]
+        }
+      ],
+      "situation": [
+        {
+          "at": 0,
+          "date": "5 月中旬至 17 日",
+          "caption": "国民党军在正面和两翼同时施压。"
+        },
+        {
+          "at": 0.68,
+          "date": "5 月中旬至 17 日",
+          "caption": "叶赫失守，守军东翼受到威胁。"
+        }
+      ]
+    },
+    {
+      "id": "phase-3",
+      "index": 3,
+      "title": "塔子山失守，守军北撤",
+      "dateLabel": "5 月 18 日至 19 日",
+      "narrative": "哈福一带失守，国民党军猛攻东南制高点塔子山。守军退出高地后，国民党军有可能从东侧截断北撤路线。林彪下令当夜撤出四平。",
+      "highlights": [
+        "东南高地可俯瞰防区",
+        "守军在合围前撤出"
+      ],
+      "durationMs": 16800,
+      "movements": [
+        {
+          "id": "m-3-1",
+          "factionId": "b",
+          "unitLabel": "第一九五师",
+          "type": "advance",
+          "path": [
+            [
+              124.649,
+              43.097
+            ],
+            [
+              124.574,
+              43.12
+            ],
+            [
+              124.522,
+              43.138
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.0,
+          "endRatio": 0.31,
+          "width": 2
+        },
+        {
+          "id": "m-3-2",
+          "factionId": "b",
+          "unitLabel": "新六军",
+          "type": "advance",
+          "path": [
+            [
+              124.495,
+              42.996
+            ],
+            [
+              124.494,
+              43.06
+            ],
+            [
+              124.46,
+              43.108
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.08,
+          "endRatio": 0.49,
+          "width": 3
+        },
+        {
+          "id": "m-3-3",
+          "factionId": "b",
+          "unitLabel": "东翼迂回部队",
+          "type": "flank",
+          "path": [
+            [
+              124.46,
+              43.108
+            ],
+            [
+              124.552,
+              43.192
+            ],
+            [
+              124.594,
+              43.25
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.47,
+          "endRatio": 0.83,
+          "width": 2
+        },
+        {
+          "id": "m-3-4",
+          "factionId": "r",
+          "unitLabel": "西路撤离部队",
+          "type": "retreat",
+          "path": [
+            [
+              124.37,
+              43.17
+            ],
+            [
+              124.35,
+              43.232
+            ],
+            [
+              124.337,
+              43.307
+            ]
+          ],
+          "smooth": false,
+          "startRatio": 0.61,
+          "endRatio": 0.9,
+          "width": 2
+        },
+        {
+          "id": "m-3-5",
+          "factionId": "r",
+          "unitLabel": "东北方向撤军",
+          "type": "retreat",
+          "path": [
+            [
+              124.37,
+              43.17
+            ],
+            [
+              124.49,
+              43.255
+            ],
+            [
+              124.626,
+              43.368
+            ],
+            [
+              124.815,
+              43.503
+            ]
+          ],
+          "smooth": false,
+          "startRatio": 0.64,
+          "endRatio": 0.97,
+          "width": 3
+        }
+      ],
+      "frontlines": [],
+      "encirclements": [],
+      "controlChanges": [
+        {
+          "locationId": "loc-9",
+          "newController": "b",
+          "triggerAtRatio": 0.31,
+          "eventNote": "哈福方向被突破"
+        },
+        {
+          "locationId": "loc-10",
+          "newController": "b",
+          "triggerAtRatio": 0.5,
+          "eventNote": "东南制高点失守"
+        },
+        {
+          "locationId": "loc-5",
+          "newController": "b",
+          "triggerAtRatio": 0.8,
+          "eventNote": "南郊守军撤离"
+        },
+        {
+          "locationId": "loc-1",
+          "newController": "b",
+          "triggerAtRatio": 0.96,
+          "eventNote": "五月十八日夜守军撤出，国民党军随后入城"
+        }
+      ],
+      "annotations": [],
+      "camera": {
+        "center": [
+          124.576,
+          43.2495
+        ],
+        "zoom": 8.83,
+        "bounds": [
+          [
+            124.19288,
+            42.89967
+          ],
+          [
+            124.95912,
+            43.59933
+          ]
+        ]
+      },
+      "commentary": [
+        {
+          "at": 0,
+          "text": "哈福失守后，国民党军加紧进攻塔子山。",
+          "locations": [
+            "loc-9",
+            "loc-10"
+          ]
+        },
+        {
+          "at": 0.32,
+          "text": "塔子山守军撤离，国民党军开始向四平东北迂回。",
+          "locations": [
+            "loc-10",
+            "loc-1"
+          ]
+        },
+        {
+          "at": 0.65,
+          "text": "民主联军分路撤出四平，主力向梨树、公主岭方向转移。",
+          "locations": [
+            "loc-1",
+            "loc-7",
+            "loc-11"
+          ]
+        }
+      ],
+      "situation": [
+        {
+          "at": 0,
+          "date": "5 月 18 日至 19 日",
+          "caption": "塔子山掩护着四平东南面。"
+        },
+        {
+          "at": 0.5,
+          "date": "5 月 18 日至 19 日",
+          "caption": "塔子山失守，守军趁夜北撤。"
+        }
+      ]
+    }
+  ],
+  "dynastyId": "prc-modern",
+  "defaultOverlay": {
+    "showRailways": true,
+    "showModernBorders": false
+  },
+  "persistTrail": true,
+  "overviewCamera": {
+    "center": [
+      124.39,
+      43.0265
+    ],
+    "zoom": 7.92,
+    "bounds": [
+      [
+        123.67248,
+        42.36893
+      ],
+      [
+        125.10752,
+        43.68407
+      ]
+    ]
+  }
+}

@@ -1,0 +1,1224 @@
+{
+  "category": "civil_war",
+  "id": "northwest_1949",
+  "title": "解放大西北",
+  "subtitle": "从关中、兰州到河西走廊",
+  "dateRange": "1949.05 – 10",
+  "locationCoord": [
+    103.835,
+    36.058
+  ],
+  "summary": "第一野战军在关中面对胡宗南部和青海、宁夏的马步芳、马鸿逵部。战场从渭河两岸转到黄河上游，再向西北延伸至河西走廊。本场选取西安、扶眉、兰州和进军新疆等节点。",
+  "outcome": "兰州战役后，解放军陆续进至西宁、银川及河西走廊。新疆军政当局在九月通电起义，解放军先遣部队于十月进入迪化。图中止于这一节点。",
+  "factions": {
+    "r": {
+      "name": "中国人民解放军",
+      "shortName": "解放军",
+      "commanders": [
+        "彭德怀",
+        "王震",
+        "许光达",
+        "杨得志"
+      ],
+      "initialStrength": "第一野战军各兵团",
+      "color": "#E11D48"
+    },
+    "b": {
+      "name": "国民党军",
+      "shortName": "国民党军",
+      "commanders": [
+        "胡宗南",
+        "马步芳",
+        "马鸿逵",
+        "陶峙岳"
+      ],
+      "initialStrength": "胡宗南部、青宁部队及新疆驻军",
+      "color": "#2563EB"
+    }
+  },
+  "keyLocations": [
+    {
+      "id": "loc-1",
+      "name": "西安",
+      "coord": [
+        108.95,
+        34.27
+      ],
+      "importance": "major",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-2",
+      "name": "咸阳",
+      "coord": [
+        108.706,
+        34.33
+      ],
+      "importance": "major",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-3",
+      "name": "扶风",
+      "coord": [
+        107.886,
+        34.366
+      ],
+      "importance": "major",
+      "initialController": "b",
+      "modernNote": "扶风旧县城附近"
+    },
+    {
+      "id": "loc-4",
+      "name": "眉县",
+      "coord": [
+        107.75,
+        34.276
+      ],
+      "importance": "major",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-5",
+      "name": "宝鸡",
+      "coord": [
+        107.15,
+        34.36
+      ],
+      "importance": "major",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-6",
+      "name": "秦岭北麓",
+      "coord": [
+        107.73,
+        34.146
+      ],
+      "importance": "minor",
+      "initialController": "neutral",
+      "modernNote": "秦岭北面山口示意"
+    },
+    {
+      "id": "loc-7",
+      "name": "兰州",
+      "coord": [
+        103.835,
+        36.058
+      ],
+      "importance": "major",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-8",
+      "name": "沈家岭",
+      "coord": [
+        103.766,
+        36.016
+      ],
+      "importance": "minor",
+      "initialController": "b",
+      "modernNote": "今兰州七里河区，阵地示意"
+    },
+    {
+      "id": "loc-9",
+      "name": "皋兰山",
+      "coord": [
+        103.834,
+        36.025
+      ],
+      "importance": "minor",
+      "initialController": "b",
+      "modernNote": "城南高地"
+    },
+    {
+      "id": "loc-10",
+      "name": "黄河铁桥",
+      "coord": [
+        103.81,
+        36.067
+      ],
+      "importance": "major",
+      "initialController": "b",
+      "modernNote": "今中山桥"
+    },
+    {
+      "id": "loc-11",
+      "name": "临夏",
+      "coord": [
+        103.21,
+        35.6
+      ],
+      "importance": "minor",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-12",
+      "name": "循化",
+      "coord": [
+        102.49,
+        35.85
+      ],
+      "importance": "minor",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-13",
+      "name": "西宁",
+      "coord": [
+        101.78,
+        36.62
+      ],
+      "importance": "major",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-14",
+      "name": "固原",
+      "coord": [
+        106.28,
+        36.01
+      ],
+      "importance": "minor",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-15",
+      "name": "中卫",
+      "coord": [
+        105.19,
+        37.51
+      ],
+      "importance": "major",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-16",
+      "name": "银川",
+      "coord": [
+        106.28,
+        38.47
+      ],
+      "importance": "major",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-17",
+      "name": "武威",
+      "coord": [
+        102.63,
+        37.93
+      ],
+      "importance": "major",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-18",
+      "name": "张掖",
+      "coord": [
+        100.45,
+        38.93
+      ],
+      "importance": "major",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-19",
+      "name": "酒泉",
+      "coord": [
+        98.49,
+        39.73
+      ],
+      "importance": "major",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-20",
+      "name": "哈密",
+      "coord": [
+        93.51,
+        42.83
+      ],
+      "importance": "minor",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-21",
+      "name": "迪化",
+      "coord": [
+        87.62,
+        43.8
+      ],
+      "importance": "major",
+      "initialController": "b",
+      "modernNote": "今新疆乌鲁木齐"
+    }
+  ],
+  "phases": [
+    {
+      "id": "phase-1",
+      "index": 1,
+      "title": "西安解放与扶眉战役",
+      "dateLabel": "5 月至 7 月中旬",
+      "narrative": "第一野战军进入西安后，在咸阳等地抵御青宁两军和胡宗南部的反扑。七月，解放军用一部牵制马部，集中主力在渭河两岸打击胡宗南部。",
+      "highlights": [
+        "关中战场先防御后进攻",
+        "从渭河南北两岸攻击胡宗南部"
+      ],
+      "durationMs": 16800,
+      "movements": [
+        {
+          "id": "m-1-1",
+          "factionId": "r",
+          "unitLabel": "西安方向",
+          "type": "advance",
+          "path": [
+            [
+              109.15,
+              34.673
+            ],
+            [
+              109.067,
+              34.458
+            ],
+            [
+              108.95,
+              34.27
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.0,
+          "endRatio": 0.23,
+          "width": 3
+        },
+        {
+          "id": "m-1-2",
+          "factionId": "b",
+          "unitLabel": "马部",
+          "type": "advance",
+          "path": [
+            [
+              108.403,
+              34.634
+            ],
+            [
+              108.535,
+              34.465
+            ],
+            [
+              108.706,
+              34.33
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.18,
+          "endRatio": 0.35,
+          "width": 2
+        },
+        {
+          "id": "m-1-3",
+          "factionId": "r",
+          "unitLabel": "渭北迂回部队",
+          "type": "flank",
+          "path": [
+            [
+              108.706,
+              34.33
+            ],
+            [
+              108.23,
+              34.525
+            ],
+            [
+              107.941,
+              34.497
+            ],
+            [
+              107.886,
+              34.366
+            ],
+            [
+              107.667,
+              34.347
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.31,
+          "endRatio": 0.67,
+          "width": 3
+        },
+        {
+          "id": "m-1-4",
+          "factionId": "r",
+          "unitLabel": "渭南进攻部队",
+          "type": "advance",
+          "path": [
+            [
+              108.95,
+              34.27
+            ],
+            [
+              108.462,
+              34.122
+            ],
+            [
+              108.125,
+              34.154
+            ],
+            [
+              107.75,
+              34.276
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.37,
+          "endRatio": 0.76,
+          "width": 2
+        },
+        {
+          "id": "m-1-5",
+          "factionId": "b",
+          "unitLabel": "胡宗南部",
+          "type": "retreat",
+          "path": [
+            [
+              107.895,
+              34.307
+            ],
+            [
+              107.821,
+              34.188
+            ],
+            [
+              107.73,
+              34.146
+            ]
+          ],
+          "smooth": false,
+          "startRatio": 0.67,
+          "endRatio": 0.91,
+          "width": 2
+        },
+        {
+          "id": "m-1-6",
+          "factionId": "r",
+          "unitLabel": "西进部队",
+          "type": "advance",
+          "path": [
+            [
+              107.886,
+              34.366
+            ],
+            [
+              107.531,
+              34.34
+            ],
+            [
+              107.15,
+              34.36
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.7,
+          "endRatio": 0.97,
+          "width": 2
+        }
+      ],
+      "frontlines": [],
+      "encirclements": [],
+      "controlChanges": [
+        {
+          "locationId": "loc-1",
+          "newController": "r",
+          "triggerAtRatio": 0.22,
+          "eventNote": "五月二十日西安解放"
+        },
+        {
+          "locationId": "loc-2",
+          "newController": "r",
+          "triggerAtRatio": 0.25,
+          "eventNote": "解放军控制咸阳"
+        },
+        {
+          "locationId": "loc-3",
+          "newController": "r",
+          "triggerAtRatio": 0.6,
+          "eventNote": "扶风一带防线被突破"
+        },
+        {
+          "locationId": "loc-4",
+          "newController": "r",
+          "triggerAtRatio": 0.77,
+          "eventNote": "眉县守军败退"
+        },
+        {
+          "locationId": "loc-5",
+          "newController": "r",
+          "triggerAtRatio": 0.96,
+          "eventNote": "解放军进至宝鸡"
+        }
+      ],
+      "annotations": [],
+      "camera": {
+        "center": [
+          108.15,
+          34.3975
+        ],
+        "zoom": 7.95,
+        "bounds": [
+          [
+            106.87,
+            33.91925
+          ],
+          [
+            109.43,
+            34.87575
+          ]
+        ]
+      },
+      "commentary": [
+        {
+          "at": 0,
+          "text": "五月，第一野战军进入西安，又在咸阳一带组织防御。",
+          "locations": [
+            "loc-1",
+            "loc-2"
+          ]
+        },
+        {
+          "at": 0.32,
+          "text": "到了七月，主力向扶风、眉县展开，分割胡宗南部。",
+          "locations": [
+            "loc-3",
+            "loc-4"
+          ]
+        },
+        {
+          "at": 0.65,
+          "text": "国民党军向秦岭北麓退却，解放军继续西进宝鸡。",
+          "locations": [
+            "loc-6",
+            "loc-5"
+          ]
+        }
+      ],
+      "situation": [
+        {
+          "at": 0,
+          "date": "5 月至 7 月中旬",
+          "caption": "第一野战军向西安、咸阳推进。"
+        },
+        {
+          "at": 0.6,
+          "date": "5 月至 7 月中旬",
+          "caption": "扶眉防线动摇，胡宗南部向秦岭退却。"
+        }
+      ]
+    },
+    {
+      "id": "phase-2",
+      "index": 2,
+      "title": "兰州城南攻坚",
+      "dateLabel": "8 月 20 日至 26 日",
+      "narrative": "马步芳部依托兰州城南山地防守，北面隔着黄河。解放军初攻受阻后调整部署，二十五日再攻。沈家岭、皋兰山等要点失守，黄河铁桥成为守军争相通过的出口。",
+      "highlights": [
+        "城南山地屏障被突破",
+        "黄河铁桥关系城内退路"
+      ],
+      "durationMs": 16800,
+      "movements": [
+        {
+          "id": "m-2-1",
+          "factionId": "r",
+          "unitLabel": "初攻部队",
+          "type": "advance",
+          "path": [
+            [
+              103.781,
+              35.974
+            ],
+            [
+              103.777,
+              35.991
+            ],
+            [
+              103.766,
+              36.005
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.05,
+          "endRatio": 0.26,
+          "width": 2
+        },
+        {
+          "id": "m-2-2",
+          "factionId": "r",
+          "unitLabel": "西侧突击部队",
+          "type": "advance",
+          "path": [
+            [
+              103.725,
+              35.982
+            ],
+            [
+              103.747,
+              36.003
+            ],
+            [
+              103.766,
+              36.016
+            ],
+            [
+              103.779,
+              36.042
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.3,
+          "endRatio": 0.7,
+          "width": 3
+        },
+        {
+          "id": "m-2-3",
+          "factionId": "r",
+          "unitLabel": "城南突击部队",
+          "type": "advance",
+          "path": [
+            [
+              103.862,
+              35.978
+            ],
+            [
+              103.848,
+              36.003
+            ],
+            [
+              103.834,
+              36.025
+            ],
+            [
+              103.835,
+              36.058
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.34,
+          "endRatio": 0.91,
+          "width": 2
+        },
+        {
+          "id": "m-2-4",
+          "factionId": "b",
+          "unitLabel": "城内守军",
+          "type": "retreat",
+          "path": [
+            [
+              103.835,
+              36.058
+            ],
+            [
+              103.81,
+              36.067
+            ],
+            [
+              103.803,
+              36.081
+            ]
+          ],
+          "smooth": false,
+          "startRatio": 0.62,
+          "endRatio": 0.83,
+          "width": 2
+        },
+        {
+          "id": "m-2-5",
+          "factionId": "r",
+          "unitLabel": "夺桥部队",
+          "type": "advance",
+          "path": [
+            [
+              103.776,
+              36.041
+            ],
+            [
+              103.795,
+              36.056
+            ],
+            [
+              103.81,
+              36.067
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.69,
+          "endRatio": 0.95,
+          "width": 2
+        }
+      ],
+      "frontlines": [
+        {
+          "id": "f-2-1",
+          "factionId": "b",
+          "label": "南山防线",
+          "line": [
+            [
+              103.73,
+              36.011
+            ],
+            [
+              103.766,
+              36.016
+            ],
+            [
+              103.798,
+              36.011
+            ],
+            [
+              103.834,
+              36.025
+            ],
+            [
+              103.873,
+              36.028
+            ]
+          ],
+          "style": "defense"
+        }
+      ],
+      "encirclements": [],
+      "controlChanges": [
+        {
+          "locationId": "loc-8",
+          "newController": "r",
+          "triggerAtRatio": 0.58,
+          "eventNote": "沈家岭阵地被攻克"
+        },
+        {
+          "locationId": "loc-9",
+          "newController": "r",
+          "triggerAtRatio": 0.72,
+          "eventNote": "皋兰山方向突破"
+        },
+        {
+          "locationId": "loc-10",
+          "newController": "r",
+          "triggerAtRatio": 0.94,
+          "eventNote": "解放军控制黄河铁桥"
+        },
+        {
+          "locationId": "loc-7",
+          "newController": "r",
+          "triggerAtRatio": 0.96,
+          "eventNote": "八月二十六日兰州解放"
+        }
+      ],
+      "annotations": [],
+      "camera": {
+        "center": [
+          103.799,
+          36.0275
+        ],
+        "zoom": 11,
+        "bounds": [
+          [
+            103.70428,
+            35.95367
+          ],
+          [
+            103.89372,
+            36.10133
+          ]
+        ]
+      },
+      "commentary": [
+        {
+          "at": 0,
+          "text": "兰州南面群山环绕，守军在沈家岭、皋兰山修筑阵地。",
+          "locations": [
+            "loc-7",
+            "loc-8",
+            "loc-9"
+          ]
+        },
+        {
+          "at": 0.32,
+          "text": "八月二十五日，解放军再次进攻，先后突破沈家岭和皋兰山。",
+          "locations": [
+            "loc-8",
+            "loc-9"
+          ]
+        },
+        {
+          "at": 0.65,
+          "text": "守军向黄河铁桥退却。二十六日，解放军控制兰州。",
+          "locations": [
+            "loc-10",
+            "loc-7"
+          ]
+        }
+      ],
+      "situation": [
+        {
+          "at": 0,
+          "date": "8 月 20 日至 26 日",
+          "caption": "黄河以南的山地掩护兰州城区。"
+        },
+        {
+          "at": 0.72,
+          "date": "8 月 20 日至 26 日",
+          "caption": "城南防线被突破，守军争过黄河铁桥。"
+        }
+      ]
+    },
+    {
+      "id": "phase-3",
+      "index": 3,
+      "title": "分兵青海与宁夏",
+      "dateLabel": "8 月下旬至 9 月下旬",
+      "narrative": "兰州攻坚期间，第一兵团已向临夏、循化迂回，随后向西宁推进。东北方向，第十九兵团分路向银川进军。中卫守军起义，宁夏防线瓦解。",
+      "highlights": [
+        "从黄河上游迂回青海",
+        "第十九兵团分路进入宁夏"
+      ],
+      "durationMs": 16800,
+      "movements": [
+        {
+          "id": "m-3-1",
+          "factionId": "r",
+          "unitLabel": "第一兵团",
+          "type": "flank",
+          "path": [
+            [
+              103.835,
+              35.349
+            ],
+            [
+              103.21,
+              35.6
+            ],
+            [
+              102.49,
+              35.85
+            ],
+            [
+              102.23,
+              36.172
+            ],
+            [
+              101.78,
+              36.62
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.0,
+          "endRatio": 0.47,
+          "width": 3,
+          "commander": "王震"
+        },
+        {
+          "id": "m-3-2",
+          "factionId": "r",
+          "unitLabel": "第十九兵团东路",
+          "type": "advance",
+          "path": [
+            [
+              106.28,
+              36.01
+            ],
+            [
+              106.06,
+              36.976
+            ],
+            [
+              106.165,
+              37.98
+            ],
+            [
+              106.28,
+              38.47
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.29,
+          "endRatio": 0.92,
+          "width": 2
+        },
+        {
+          "id": "m-3-3",
+          "factionId": "r",
+          "unitLabel": "第十九兵团西路",
+          "type": "advance",
+          "path": [
+            [
+              103.835,
+              36.058
+            ],
+            [
+              104.661,
+              36.565
+            ],
+            [
+              105.19,
+              37.51
+            ],
+            [
+              105.714,
+              37.562
+            ],
+            [
+              106.28,
+              38.47
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.4,
+          "endRatio": 0.96,
+          "width": 2
+        }
+      ],
+      "frontlines": [],
+      "encirclements": [],
+      "controlChanges": [
+        {
+          "locationId": "loc-14",
+          "newController": "r",
+          "triggerAtRatio": 0.05,
+          "eventNote": "解放军控制固原方向"
+        },
+        {
+          "locationId": "loc-11",
+          "newController": "r",
+          "triggerAtRatio": 0.18,
+          "eventNote": "第一兵团进入临夏"
+        },
+        {
+          "locationId": "loc-12",
+          "newController": "r",
+          "triggerAtRatio": 0.32,
+          "eventNote": "部队经循化向西宁推进"
+        },
+        {
+          "locationId": "loc-13",
+          "newController": "r",
+          "triggerAtRatio": 0.48,
+          "eventNote": "九月五日西宁解放"
+        },
+        {
+          "locationId": "loc-15",
+          "newController": "r",
+          "triggerAtRatio": 0.73,
+          "eventNote": "九月十九日驻军起义"
+        },
+        {
+          "locationId": "loc-16",
+          "newController": "r",
+          "triggerAtRatio": 0.95,
+          "eventNote": "九月下旬解放军进驻银川"
+        }
+      ],
+      "annotations": [],
+      "camera": {
+        "center": [
+          104.03,
+          36.9095
+        ],
+        "zoom": 6.34,
+        "bounds": [
+          [
+            101.15,
+            34.75601
+          ],
+          [
+            106.91,
+            39.06299
+          ]
+        ]
+      },
+      "commentary": [
+        {
+          "at": 0,
+          "text": "回看兰州以南。第一兵团经临夏、循化，向青海推进。",
+          "locations": [
+            "loc-7",
+            "loc-11",
+            "loc-12"
+          ]
+        },
+        {
+          "at": 0.32,
+          "text": "九月五日，西宁解放。另一路解放军从固原等地向宁夏进军。",
+          "locations": [
+            "loc-13",
+            "loc-14"
+          ]
+        },
+        {
+          "at": 0.65,
+          "text": "中卫守军起义。九月下旬，解放军分批进入银川。",
+          "locations": [
+            "loc-15",
+            "loc-16"
+          ]
+        }
+      ],
+      "situation": [
+        {
+          "at": 0,
+          "date": "8 月下旬至 9 月下旬",
+          "caption": "临夏、循化是迂回青海的要道。"
+        },
+        {
+          "at": 0.48,
+          "date": "8 月下旬至 9 月下旬",
+          "caption": "西宁解放，宁夏方向各路向银川推进。"
+        }
+      ]
+    },
+    {
+      "id": "phase-4",
+      "index": 4,
+      "title": "沿河西走廊进军新疆",
+      "dateLabel": "9 月至 10 月",
+      "narrative": "第一、第二兵团从青海和甘肃进入河西走廊。九月下旬，陶峙岳、鲍尔汉先后通电起义。十月，解放军分批西进。",
+      "highlights": [
+        "青海、甘肃两路会合",
+        "区分九月通电与十月进驻"
+      ],
+      "durationMs": 16800,
+      "movements": [
+        {
+          "id": "m-4-1",
+          "factionId": "r",
+          "unitLabel": "第二兵团",
+          "type": "advance",
+          "path": [
+            [
+              103.835,
+              36.058
+            ],
+            [
+              102.876,
+              37.169
+            ],
+            [
+              102.63,
+              37.93
+            ],
+            [
+              101.98,
+              38.27
+            ],
+            [
+              100.45,
+              38.93
+            ],
+            [
+              98.49,
+              39.73
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.0,
+          "endRatio": 0.54,
+          "width": 3,
+          "commander": "许光达"
+        },
+        {
+          "id": "m-4-2",
+          "factionId": "r",
+          "unitLabel": "第一兵团一部",
+          "type": "flank",
+          "path": [
+            [
+              101.78,
+              36.62
+            ],
+            [
+              101.62,
+              37.374
+            ],
+            [
+              100.8,
+              38.182
+            ],
+            [
+              100.45,
+              38.93
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.08,
+          "endRatio": 0.39,
+          "width": 2
+        },
+        {
+          "id": "m-4-3",
+          "factionId": "r",
+          "unitLabel": "进疆先遣部队",
+          "type": "advance",
+          "path": [
+            [
+              98.49,
+              39.73
+            ],
+            [
+              97.21,
+              40.28
+            ],
+            [
+              95.781,
+              40.52
+            ],
+            [
+              94.866,
+              41.335
+            ],
+            [
+              93.51,
+              42.83
+            ],
+            [
+              90.22,
+              42.878
+            ],
+            [
+              88.732,
+              42.943
+            ],
+            [
+              87.62,
+              43.8
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.61,
+          "endRatio": 0.97,
+          "width": 2
+        }
+      ],
+      "frontlines": [],
+      "encirclements": [],
+      "controlChanges": [
+        {
+          "locationId": "loc-17",
+          "newController": "r",
+          "triggerAtRatio": 0.19,
+          "eventNote": "解放军进入武威"
+        },
+        {
+          "locationId": "loc-18",
+          "newController": "r",
+          "triggerAtRatio": 0.4,
+          "eventNote": "河西两路会合"
+        },
+        {
+          "locationId": "loc-19",
+          "newController": "r",
+          "triggerAtRatio": 0.55,
+          "eventNote": "解放军进至酒泉"
+        },
+        {
+          "locationId": "loc-21",
+          "newController": "r",
+          "triggerAtRatio": 0.65,
+          "eventNote": "新疆军政当局先后通电起义"
+        },
+        {
+          "locationId": "loc-20",
+          "newController": "r",
+          "triggerAtRatio": 0.79,
+          "eventNote": "解放军进抵哈密"
+        }
+      ],
+      "annotations": [
+        {
+          "coord": [
+            87.78,
+            43.57
+          ],
+          "text": "十月进驻迪化",
+          "type": "victory"
+        }
+      ],
+      "camera": {
+        "center": [
+          95.7275,
+          39.929
+        ],
+        "zoom": 4.93,
+        "bounds": [
+          [
+            85.3499,
+            34.58702
+          ],
+          [
+            106.1051,
+            45.27098
+          ]
+        ]
+      },
+      "commentary": [
+        {
+          "at": 0,
+          "text": "兰州方向的部队经武威西进，青海方向的部队翻越祁连山。",
+          "locations": [
+            "loc-7",
+            "loc-17"
+          ]
+        },
+        {
+          "at": 0.32,
+          "text": "两路在张掖一带会合，先头部队到达酒泉。新疆军政当局随后通电起义。",
+          "locations": [
+            "loc-18",
+            "loc-19"
+          ]
+        },
+        {
+          "at": 0.65,
+          "text": "十月，解放军沿哈密方向西进，先遣部队进入迪化。",
+          "locations": [
+            "loc-20",
+            "loc-21"
+          ]
+        }
+      ],
+      "situation": [
+        {
+          "at": 0,
+          "date": "9 月至 10 月",
+          "caption": "两路部队从青海、甘肃向张掖靠拢。"
+        },
+        {
+          "at": 0.65,
+          "date": "9 月至 10 月",
+          "caption": "新疆军政当局通电起义，部队随后进驻。"
+        }
+      ]
+    }
+  ],
+  "dynastyId": "prc-modern",
+  "defaultOverlay": {
+    "showRailways": true,
+    "showModernBorders": false
+  },
+  "persistTrail": true,
+  "overviewCamera": {
+    "center": [
+      98.385,
+      38.961
+    ],
+    "zoom": 4.52,
+    "bounds": [
+      [
+        84.6058,
+        32.28318
+      ],
+      [
+        112.1642,
+        45.63882
+      ]
+    ]
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "id": "demo_ferry",
+  "title": "渡口演练（虚构）",
+  "subtitle": "两阶段教学剧本，演示路线与据点易手",
+  "category": "ancient",
+  "dynastyId": "three-kingdoms",
+  "dateRange": "教学示例 · 无历史年代",
+  "locationCoord": [117.09, 30.51],
+  "defaultOverlay": { "showRailways": false, "showModernBorders": false },
+  "overviewCamera": {
+    "center": [117.09, 30.51],
+    "zoom": 8,
+    "bounds": [[116.55, 30.15], [117.65, 30.91]]
+  },
+  "summary": "甲队从西营向渡口前进。乙队撤向东岗后，双方隔岗相持。阵营、地名和经过均为虚构，借用三国入口测试地图联动。",
+  "outcome": "甲队控制渡口，乙队仍守东岗。坐标仅供测试地图与当代区划的对应关系。",
+  "persistTrail": true,
+  "factions": {
+    "a": {
+      "name": "甲队",
+      "shortName": "甲队",
+      "color": "#B73729",
+      "commanders": [],
+      "initialStrength": "未设定"
+    },
+    "b": {
+      "name": "乙队",
+      "shortName": "乙队",
+      "color": "#285AA6",
+      "commanders": [],
+      "initialStrength": "未设定"
+    }
+  },
+  "keyLocations": [
+    {
+      "id": "camp",
+      "name": "西营",
+      "coord": [116.79, 30.47],
+      "importance": "minor",
+      "initialController": "a",
+      "modernNote": "虚构据点，坐标仅用于演示"
+    },
+    {
+      "id": "ferry",
+      "name": "渡口",
+      "coord": [117.09, 30.51],
+      "importance": "major",
+      "initialController": "b",
+      "modernNote": "虚构据点，坐标仅用于演示"
+    },
+    {
+      "id": "ridge",
+      "name": "东岗",
+      "coord": [117.37, 30.61],
+      "importance": "major",
+      "initialController": "b",
+      "modernNote": "虚构据点，坐标仅用于演示"
+    }
+  ],
+  "phases": [
+    {
+      "id": "approach",
+      "index": 1,
+      "title": "渡口易手",
+      "dateLabel": "第一日",
+      "durationMs": 16800,
+      "camera": {
+        "center": [117.08, 30.53],
+        "zoom": 9,
+        "bounds": [[116.65, 30.27], [117.51, 30.79]]
+      },
+      "commentary": [
+        { "at": 0, "text": "甲队从西营出发，沿河向渡口靠近。", "locations": ["camp", "ferry"] },
+        { "at": 0.32, "text": "乙队撤出渡口，沿小路退向东岗。", "locations": ["ferry", "ridge"] },
+        { "at": 0.65, "text": "甲队抵达渡口，接管了过河的通道。", "locations": ["ferry"] }
+      ],
+      "narrative": "甲队接近渡口时，乙队决定后撤。甲队随即接管渡口。",
+      "highlights": ["甲队掌握渡口", "乙队退向东岗"],
+      "movements": [
+        {
+          "id": "a-advance",
+          "factionId": "a",
+          "unitLabel": "甲队前锋",
+          "type": "advance",
+          "path": [[116.79, 30.47], [116.94, 30.55], [117.09, 30.51]],
+          "startRatio": 0,
+          "endRatio": 0.65
+        },
+        {
+          "id": "b-retreat",
+          "factionId": "b",
+          "unitLabel": "乙队守军",
+          "type": "retreat",
+          "path": [[117.09, 30.51], [117.24, 30.59], [117.37, 30.61]],
+          "startRatio": 0.32,
+          "endRatio": 0.95
+        }
+      ],
+      "controlChanges": [
+        { "locationId": "ferry", "newController": "a", "triggerAtRatio": 0.65, "eventNote": "甲队接管渡口" }
+      ]
+    },
+    {
+      "id": "hold",
+      "index": 2,
+      "title": "两地相持",
+      "dateLabel": "第二日",
+      "durationMs": 16800,
+      "camera": {
+        "center": [117.22, 30.56],
+        "zoom": 9,
+        "bounds": [[116.95, 30.35], [117.52, 30.79]]
+      },
+      "commentary": [
+        { "at": 0, "text": "乙队在东岗西侧布防，挡住了甲队的去路。", "locations": ["ridge"] },
+        { "at": 0.32, "text": "甲队从渡口向北绕行，试探防线北端。", "locations": ["ferry"] },
+        { "at": 0.65, "text": "甲队停在防线外。渡口与东岗仍分属两方。", "locations": ["ferry", "ridge"] }
+      ],
+      "narrative": "乙队以东岗为依托守住防线。甲队试探后停止前进，两处据点的归属没有再变。",
+      "highlights": ["渡口沿用第一日的控制方", "乙队保有东岗"],
+      "movements": [
+        {
+          "id": "a-flank",
+          "factionId": "a",
+          "unitLabel": "甲队前锋",
+          "type": "flank",
+          "path": [[117.09, 30.51], [117.13, 30.67], [117.23, 30.7]],
+          "startRatio": 0.32,
+          "endRatio": 0.65
+        }
+      ],
+      "frontlines": [
+        { "id": "west-line", "factionId": "b", "label": "东岗防线", "line": [[117.29, 30.71], [117.26, 30.6], [117.31, 30.48]], "style": "defense" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1259 @@
+{
+  "category": "civil_war",
+  "id": "southwest_1949",
+  "title": "解放大西南",
+  "subtitle": "进军川黔与成都平原合围",
+  "dateRange": "1949.11 – 12",
+  "locationCoord": [
+    106.55,
+    29.56
+  ],
+  "summary": "国民党军在四川、贵州、云南等地仍有重兵。第二野战军由湘鄂西进，先在南面迂回，配合从陕西南下的部队，压缩其向滇、康撤退的空间。",
+  "outcome": "重庆、成都相继解放，国民党军在西南的主要集团瓦解。昆明起义后滇南仍有战斗，本场止于 1949 年底的成都战役。",
+  "factions": {
+    "r": {
+      "name": "中国人民解放军",
+      "shortName": "解放军",
+      "commanders": [
+        "刘伯承",
+        "邓小平",
+        "贺龙"
+      ],
+      "initialStrength": "第二野战军、第一野战军第十八兵团及第四野战军一部",
+      "color": "#E11D48"
+    },
+    "b": {
+      "name": "国民党军",
+      "shortName": "国民党军",
+      "commanders": [
+        "胡宗南",
+        "宋希濂",
+        "罗广文"
+      ],
+      "initialStrength": "西南各部及由西北撤入川内的部队",
+      "color": "#2563EB"
+    }
+  },
+  "keyLocations": [
+    {
+      "id": "loc-1",
+      "name": "芷江",
+      "coord": [
+        109.68,
+        27.44
+      ],
+      "importance": "major",
+      "initialController": "r"
+    },
+    {
+      "id": "loc-2",
+      "name": "玉屏",
+      "coord": [
+        108.918,
+        27.239
+      ],
+      "importance": "minor",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-3",
+      "name": "铜仁",
+      "coord": [
+        109.19,
+        27.72
+      ],
+      "importance": "major",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-4",
+      "name": "贵阳",
+      "coord": [
+        106.71,
+        26.58
+      ],
+      "importance": "major",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-5",
+      "name": "遵义",
+      "coord": [
+        106.922,
+        27.687
+      ],
+      "importance": "major",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-6",
+      "name": "毕节",
+      "coord": [
+        105.286,
+        27.301
+      ],
+      "importance": "minor",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-7",
+      "name": "黔江",
+      "coord": [
+        108.774,
+        29.53
+      ],
+      "importance": "minor",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-8",
+      "name": "彭水",
+      "coord": [
+        108.165,
+        29.29
+      ],
+      "importance": "minor",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-9",
+      "name": "武隆",
+      "coord": [
+        107.76,
+        29.325
+      ],
+      "importance": "major",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-10",
+      "name": "白马山",
+      "coord": [
+        107.544,
+        29.302
+      ],
+      "importance": "major",
+      "initialController": "b",
+      "modernNote": "今重庆武隆区白马山一带"
+    },
+    {
+      "id": "loc-11",
+      "name": "重庆",
+      "coord": [
+        106.55,
+        29.56
+      ],
+      "importance": "major",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-12",
+      "name": "江津",
+      "coord": [
+        106.253,
+        29.29
+      ],
+      "importance": "minor",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-13",
+      "name": "泸州",
+      "coord": [
+        105.44,
+        28.89
+      ],
+      "importance": "major",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-14",
+      "name": "宜宾",
+      "coord": [
+        104.637,
+        28.762
+      ],
+      "importance": "major",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-15",
+      "name": "昆明",
+      "coord": [
+        102.71,
+        25.045
+      ],
+      "importance": "major",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-16",
+      "name": "成都",
+      "coord": [
+        104.065,
+        30.66
+      ],
+      "importance": "major",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-17",
+      "name": "汉中",
+      "coord": [
+        107.025,
+        33.068
+      ],
+      "importance": "minor",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-18",
+      "name": "广元",
+      "coord": [
+        105.844,
+        32.438
+      ],
+      "importance": "minor",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-19",
+      "name": "绵阳",
+      "coord": [
+        104.74,
+        31.47
+      ],
+      "importance": "minor",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-20",
+      "name": "邛崃",
+      "coord": [
+        103.46,
+        30.42
+      ],
+      "importance": "minor",
+      "initialController": "b"
+    }
+  ],
+  "phases": [
+    {
+      "id": "phase-1",
+      "index": 1,
+      "title": "由湘西进入贵州",
+      "dateLabel": "11 月 1 日至 15 日",
+      "narrative": "第二野战军的部队分别从湘西向黔东各要地推进。第三兵团一部攻占铜仁，第五兵团等部沿湘黔交通线突进，迅速逼近贵州省会。",
+      "highlights": [
+        "两路通过黔东山地",
+        "控制贵阳交通枢纽"
+      ],
+      "durationMs": 16800,
+      "movements": [
+        {
+          "id": "m-1-1",
+          "factionId": "r",
+          "unitLabel": "第五兵团",
+          "type": "advance",
+          "path": [
+            [
+              109.68,
+              27.44
+            ],
+            [
+              108.918,
+              27.239
+            ],
+            [
+              108.429,
+              27.053
+            ],
+            [
+              107.736,
+              26.62
+            ],
+            [
+              107.235,
+              26.573
+            ],
+            [
+              106.71,
+              26.58
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.0,
+          "endRatio": 0.82,
+          "width": 3
+        },
+        {
+          "id": "m-1-2",
+          "factionId": "r",
+          "unitLabel": "第三兵团第十军",
+          "type": "flank",
+          "path": [
+            [
+              109.706,
+              27.957
+            ],
+            [
+              109.395,
+              27.835
+            ],
+            [
+              109.19,
+              27.72
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.14,
+          "endRatio": 0.47,
+          "width": 2
+        },
+        {
+          "id": "m-1-3",
+          "factionId": "b",
+          "unitLabel": "西撤部队",
+          "type": "retreat",
+          "path": [
+            [
+              106.71,
+              26.58
+            ],
+            [
+              106.291,
+              26.49
+            ],
+            [
+              105.946,
+              26.25
+            ]
+          ],
+          "smooth": false,
+          "startRatio": 0.65,
+          "endRatio": 0.95,
+          "width": 1
+        }
+      ],
+      "frontlines": [],
+      "encirclements": [],
+      "controlChanges": [
+        {
+          "locationId": "loc-2",
+          "newController": "r",
+          "triggerAtRatio": 0.33,
+          "eventNote": "解放军经玉屏进入贵州"
+        },
+        {
+          "locationId": "loc-3",
+          "newController": "r",
+          "triggerAtRatio": 0.47,
+          "eventNote": "十一月十一日攻占铜仁"
+        },
+        {
+          "locationId": "loc-4",
+          "newController": "r",
+          "triggerAtRatio": 0.82,
+          "eventNote": "十一月十五日贵阳解放"
+        }
+      ],
+      "annotations": [],
+      "camera": {
+        "center": [
+          107.826,
+          27.1035
+        ],
+        "zoom": 7.04,
+        "bounds": [
+          [
+            105.4196,
+            25.92567
+          ],
+          [
+            110.2324,
+            28.28133
+          ]
+        ]
+      },
+      "commentary": [
+        {
+          "at": 0,
+          "text": "解放军从芷江等地出发，越过湘黔交界。",
+          "locations": [
+            "loc-1"
+          ]
+        },
+        {
+          "at": 0.32,
+          "text": "解放军向玉屏、铜仁等地推进，打开西进的通道。",
+          "locations": [
+            "loc-2",
+            "loc-3"
+          ]
+        },
+        {
+          "at": 0.65,
+          "text": "十五日上午，解放军进入贵阳，国民党军向西撤退。",
+          "locations": [
+            "loc-4"
+          ]
+        }
+      ],
+      "situation": [
+        {
+          "at": 0,
+          "date": "11 月 1 日至 15 日",
+          "caption": "解放军从湘西进入贵州东部。"
+        },
+        {
+          "at": 0.47,
+          "date": "11 月 1 日至 15 日",
+          "caption": "玉屏、铜仁易手，部队继续向贵阳推进。"
+        }
+      ]
+    },
+    {
+      "id": "phase-2",
+      "index": 2,
+      "title": "白马山突破与重庆解放",
+      "dateLabel": "11 月中下旬",
+      "narrative": "川湘公路穿过武隆山区。解放军在白马山从侧后突破多道阵地，同时由贵州向北推进。重庆受到东南和南面两路压力，国民党军西撤。",
+      "highlights": [
+        "顺川湘公路突破山地防线",
+        "从川黔方向会攻重庆"
+      ],
+      "durationMs": 16800,
+      "movements": [
+        {
+          "id": "m-2-1",
+          "factionId": "r",
+          "unitLabel": "川东南方向",
+          "type": "advance",
+          "path": [
+            [
+              108.774,
+              29.53
+            ],
+            [
+              108.165,
+              29.29
+            ],
+            [
+              107.76,
+              29.325
+            ],
+            [
+              107.544,
+              29.302
+            ],
+            [
+              107.252,
+              29.163
+            ],
+            [
+              106.681,
+              29.411
+            ],
+            [
+              106.55,
+              29.56
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.0,
+          "endRatio": 0.88,
+          "width": 3
+        },
+        {
+          "id": "m-2-2",
+          "factionId": "r",
+          "unitLabel": "川黔方向",
+          "type": "flank",
+          "path": [
+            [
+              106.71,
+              26.58
+            ],
+            [
+              106.922,
+              27.687
+            ],
+            [
+              106.825,
+              28.126
+            ],
+            [
+              106.815,
+              28.978
+            ],
+            [
+              106.592,
+              29.48
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.23,
+          "endRatio": 0.8,
+          "width": 2
+        },
+        {
+          "id": "m-2-3",
+          "factionId": "b",
+          "unitLabel": "西撤部队",
+          "type": "retreat",
+          "path": [
+            [
+              106.55,
+              29.56
+            ],
+            [
+              106.21,
+              29.594
+            ],
+            [
+              105.717,
+              29.698
+            ]
+          ],
+          "smooth": false,
+          "startRatio": 0.67,
+          "endRatio": 0.94,
+          "width": 2
+        }
+      ],
+      "frontlines": [
+        {
+          "id": "f-2-1",
+          "factionId": "b",
+          "label": "白马山防线",
+          "line": [
+            [
+              107.486,
+              29.383
+            ],
+            [
+              107.544,
+              29.302
+            ],
+            [
+              107.617,
+              29.222
+            ]
+          ],
+          "style": "defense"
+        }
+      ],
+      "encirclements": [],
+      "controlChanges": [
+        {
+          "locationId": "loc-7",
+          "newController": "r",
+          "triggerAtRatio": 0.04,
+          "eventNote": "解放军经黔江推进"
+        },
+        {
+          "locationId": "loc-8",
+          "newController": "r",
+          "triggerAtRatio": 0.17,
+          "eventNote": "部队通过彭水一带"
+        },
+        {
+          "locationId": "loc-9",
+          "newController": "r",
+          "triggerAtRatio": 0.29,
+          "eventNote": "武隆方向防线后退"
+        },
+        {
+          "locationId": "loc-5",
+          "newController": "r",
+          "triggerAtRatio": 0.37,
+          "eventNote": "解放军进入遵义"
+        },
+        {
+          "locationId": "loc-10",
+          "newController": "r",
+          "triggerAtRatio": 0.51,
+          "eventNote": "十一月二十三日白马山防线瓦解"
+        },
+        {
+          "locationId": "loc-12",
+          "newController": "r",
+          "triggerAtRatio": 0.74,
+          "eventNote": "十一月二十八日江津解放"
+        },
+        {
+          "locationId": "loc-11",
+          "newController": "r",
+          "triggerAtRatio": 0.91,
+          "eventNote": "十一月三十日重庆解放"
+        }
+      ],
+      "annotations": [],
+      "camera": {
+        "center": [
+          107.2455,
+          28.139
+        ],
+        "zoom": 6.48,
+        "bounds": [
+          [
+            105.28902,
+            25.98758
+          ],
+          [
+            109.20198,
+            30.29042
+          ]
+        ]
+      },
+      "commentary": [
+        {
+          "at": 0,
+          "text": "解放军从黔江、彭水方向向武隆推进，遇到白马山防线。",
+          "locations": [
+            "loc-7",
+            "loc-8",
+            "loc-9",
+            "loc-10"
+          ]
+        },
+        {
+          "at": 0.32,
+          "text": "白马山阵地被突破。另一支部队从遵义向北，逼近重庆。",
+          "locations": [
+            "loc-10",
+            "loc-5",
+            "loc-11"
+          ]
+        },
+        {
+          "at": 0.65,
+          "text": "国民党军向西撤退，十一月三十日，解放军进入重庆。",
+          "locations": [
+            "loc-11"
+          ]
+        }
+      ],
+      "situation": [
+        {
+          "at": 0,
+          "date": "11 月中下旬",
+          "caption": "川湘公路上，白马山扼守山间通道。"
+        },
+        {
+          "at": 0.74,
+          "date": "11 月中下旬",
+          "caption": "江津解放，重庆西南方向的防线瓦解。"
+        }
+      ]
+    },
+    {
+      "id": "phase-3",
+      "index": 3,
+      "title": "南翼迂回，昆明起义",
+      "dateLabel": "11 月下旬至 12 月中旬",
+      "narrative": "回看贵州西北方向。第二野战军从毕节、遵义等地向川南推进，威胁川军南撤通道。十二月，卢汉在昆明宣布起义，郭汝瑰也率部在宜宾起义。",
+      "highlights": [
+        "川南渡口关系撤退路线",
+        "昆明起义后滇南仍有战斗"
+      ],
+      "durationMs": 16800,
+      "movements": [
+        {
+          "id": "m-3-1",
+          "factionId": "r",
+          "unitLabel": "第五兵团一部",
+          "type": "flank",
+          "path": [
+            [
+              106.71,
+              26.58
+            ],
+            [
+              106.031,
+              26.898
+            ],
+            [
+              105.286,
+              27.301
+            ],
+            [
+              105.052,
+              27.866
+            ],
+            [
+              104.974,
+              28.43
+            ],
+            [
+              104.718,
+              28.797
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.0,
+          "endRatio": 0.81,
+          "width": 3
+        },
+        {
+          "id": "m-3-2",
+          "factionId": "r",
+          "unitLabel": "北上部队",
+          "type": "advance",
+          "path": [
+            [
+              106.922,
+              27.687
+            ],
+            [
+              106.399,
+              27.838
+            ],
+            [
+              105.98,
+              28.574
+            ],
+            [
+              105.44,
+              28.89
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.11,
+          "endRatio": 0.52,
+          "width": 2
+        },
+        {
+          "id": "m-3-3",
+          "factionId": "b",
+          "unitLabel": "第七十二军",
+          "type": "retreat",
+          "path": [
+            [
+              105.44,
+              28.89
+            ],
+            [
+              105.02,
+              28.84
+            ],
+            [
+              104.637,
+              28.762
+            ]
+          ],
+          "smooth": false,
+          "startRatio": 0.37,
+          "endRatio": 0.77,
+          "width": 1
+        }
+      ],
+      "frontlines": [],
+      "encirclements": [],
+      "controlChanges": [
+        {
+          "locationId": "loc-6",
+          "newController": "r",
+          "triggerAtRatio": 0.29,
+          "eventNote": "解放军向川南迂回"
+        },
+        {
+          "locationId": "loc-13",
+          "newController": "r",
+          "triggerAtRatio": 0.53,
+          "eventNote": "解放军控制泸州"
+        },
+        {
+          "locationId": "loc-15",
+          "newController": "r",
+          "triggerAtRatio": 0.64,
+          "eventNote": "十二月九日昆明起义"
+        },
+        {
+          "locationId": "loc-14",
+          "newController": "r",
+          "triggerAtRatio": 0.9,
+          "eventNote": "十二月十一日宜宾起义"
+        }
+      ],
+      "annotations": [],
+      "camera": {
+        "center": [
+          104.816,
+          26.9675
+        ],
+        "zoom": 6.19,
+        "bounds": [
+          [
+            102.12032,
+            24.31445
+          ],
+          [
+            107.51168,
+            29.62055
+          ]
+        ]
+      },
+      "commentary": [
+        {
+          "at": 0,
+          "text": "从贵阳北上的部队分向毕节、遵义，目标是长江上游渡口。",
+          "locations": [
+            "loc-4",
+            "loc-6",
+            "loc-5"
+          ]
+        },
+        {
+          "at": 0.32,
+          "text": "泸州方向的守军后退。十二月九日，卢汉在昆明宣布起义。",
+          "locations": [
+            "loc-13",
+            "loc-15"
+          ]
+        },
+        {
+          "at": 0.65,
+          "text": "解放军进抵宜宾外围，郭汝瑰率部起义，川南通道易手。",
+          "locations": [
+            "loc-14"
+          ]
+        }
+      ],
+      "situation": [
+        {
+          "at": 0,
+          "date": "11 月下旬至 12 月中旬",
+          "caption": "解放军从贵州西北向川南迂回。"
+        },
+        {
+          "at": 0.64,
+          "date": "11 月下旬至 12 月中旬",
+          "caption": "卢汉在昆明起义，宜宾守军随后响应。"
+        }
+      ]
+    },
+    {
+      "id": "phase-4",
+      "index": 4,
+      "title": "南北两路会聚成都",
+      "dateLabel": "12 月上中旬至 27 日",
+      "narrative": "贺龙率第十八兵团等部由陕西向四川推进。第二野战军从东南和南面向成都平原展开。国民党军向西突围受阻，余部相继起义、投诚或被歼。",
+      "highlights": [
+        "秦岭以南的进军",
+        "成都平原形成合围"
+      ],
+      "durationMs": 16800,
+      "movements": [
+        {
+          "id": "m-4-1",
+          "factionId": "r",
+          "unitLabel": "北路部队",
+          "type": "advance",
+          "path": [
+            [
+              107.025,
+              33.068
+            ],
+            [
+              106.253,
+              32.861
+            ],
+            [
+              105.844,
+              32.438
+            ],
+            [
+              104.74,
+              31.47
+            ],
+            [
+              104.271,
+              30.882
+            ],
+            [
+              104.065,
+              30.66
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.0,
+          "endRatio": 0.91,
+          "width": 3
+        },
+        {
+          "id": "m-4-2",
+          "factionId": "r",
+          "unitLabel": "西侧迂回部队",
+          "type": "flank",
+          "path": [
+            [
+              104.637,
+              28.762
+            ],
+            [
+              103.752,
+              29.579
+            ],
+            [
+              103.573,
+              30.011
+            ],
+            [
+              103.46,
+              30.42
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.18,
+          "endRatio": 0.72,
+          "width": 2
+        },
+        {
+          "id": "m-4-3",
+          "factionId": "r",
+          "unitLabel": "东南方向",
+          "type": "advance",
+          "path": [
+            [
+              105.44,
+              28.89
+            ],
+            [
+              105.057,
+              29.582
+            ],
+            [
+              104.642,
+              30.123
+            ],
+            [
+              104.065,
+              30.66
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.29,
+          "endRatio": 0.9,
+          "width": 2
+        },
+        {
+          "id": "m-4-4",
+          "factionId": "b",
+          "unitLabel": "胡宗南部一部",
+          "type": "retreat",
+          "path": [
+            [
+              104.065,
+              30.66
+            ],
+            [
+              103.87,
+              30.557
+            ],
+            [
+              103.608,
+              30.432
+            ]
+          ],
+          "smooth": false,
+          "startRatio": 0.53,
+          "endRatio": 0.8,
+          "width": 1
+        }
+      ],
+      "frontlines": [],
+      "encirclements": [
+        {
+          "id": "e-4-1",
+          "attackerFactionId": "r",
+          "trappedFactionId": "b",
+          "label": "成都外围",
+          "center": [
+            104.065,
+            30.66
+          ],
+          "polygon": [
+            [
+              104.50919,
+              30.66
+            ],
+            [
+              104.51119,
+              30.71088
+            ],
+            [
+              104.49381,
+              30.76032
+            ],
+            [
+              104.4619,
+              30.80561
+            ],
+            [
+              104.42125,
+              30.84636
+            ],
+            [
+              104.37486,
+              30.8831
+            ],
+            [
+              104.32243,
+              30.91512
+            ],
+            [
+              104.26294,
+              30.9397
+            ],
+            [
+              104.19758,
+              30.95378
+            ],
+            [
+              104.13024,
+              30.95658
+            ],
+            [
+              104.065,
+              30.95102
+            ],
+            [
+              104.0029,
+              30.94231
+            ],
+            [
+              103.94119,
+              30.93435
+            ],
+            [
+              103.87617,
+              30.92683
+            ],
+            [
+              103.80757,
+              30.91512
+            ],
+            [
+              103.74095,
+              30.89332
+            ],
+            [
+              103.68579,
+              30.85837
+            ],
+            [
+              103.65022,
+              30.81216
+            ],
+            [
+              103.63619,
+              30.76032
+            ],
+            [
+              103.63864,
+              30.70862
+            ],
+            [
+              103.64919,
+              30.66
+            ],
+            [
+              103.66177,
+              30.61402
+            ],
+            [
+              103.6759,
+              30.56897
+            ],
+            [
+              103.69563,
+              30.52449
+            ],
+            [
+              103.72549,
+              30.4824
+            ],
+            [
+              103.76675,
+              30.44526
+            ],
+            [
+              103.81694,
+              30.41417
+            ],
+            [
+              103.87251,
+              30.38799
+            ],
+            [
+              103.93182,
+              30.36489
+            ],
+            [
+              103.99571,
+              30.345
+            ],
+            [
+              104.065,
+              30.33182
+            ],
+            [
+              104.13743,
+              30.33073
+            ],
+            [
+              104.20695,
+              30.34545
+            ],
+            [
+              104.2666,
+              30.37512
+            ],
+            [
+              104.31306,
+              30.41417
+            ],
+            [
+              104.34906,
+              30.45548
+            ],
+            [
+              104.38155,
+              30.49441
+            ],
+            [
+              104.41649,
+              30.53105
+            ],
+            [
+              104.4541,
+              30.56897
+            ],
+            [
+              104.48805,
+              30.61176
+            ],
+            [
+              104.50919,
+              30.66
+            ]
+          ],
+          "appearAtRatio": 0.53
+        }
+      ],
+      "controlChanges": [
+        {
+          "locationId": "loc-17",
+          "newController": "r",
+          "triggerAtRatio": 0.08,
+          "eventNote": "十二月六日汉中解放"
+        },
+        {
+          "locationId": "loc-18",
+          "newController": "r",
+          "triggerAtRatio": 0.34,
+          "eventNote": "北路通过广元"
+        },
+        {
+          "locationId": "loc-19",
+          "newController": "r",
+          "triggerAtRatio": 0.61,
+          "eventNote": "北路推进至绵阳"
+        },
+        {
+          "locationId": "loc-20",
+          "newController": "r",
+          "triggerAtRatio": 0.76,
+          "eventNote": "成都西南退路被截断"
+        },
+        {
+          "locationId": "loc-16",
+          "newController": "r",
+          "triggerAtRatio": 0.95,
+          "eventNote": "十二月二十七日成都解放"
+        }
+      ],
+      "annotations": [],
+      "camera": {
+        "center": [
+          105.2425,
+          30.915
+        ],
+        "zoom": 5.98,
+        "bounds": [
+          [
+            102.48001,
+            27.94386
+          ],
+          [
+            108.00499,
+            33.88614
+          ]
+        ]
+      },
+      "commentary": [
+        {
+          "at": 0,
+          "text": "北面，第十八兵团等部经汉中、广元进入四川。",
+          "locations": [
+            "loc-17",
+            "loc-18"
+          ]
+        },
+        {
+          "at": 0.32,
+          "text": "南面的部队从宜宾、泸州一带北上，向成都外围迂回。",
+          "locations": [
+            "loc-14",
+            "loc-13",
+            "loc-16"
+          ]
+        },
+        {
+          "at": 0.65,
+          "text": "邛崃方向的退路被截断，十二月二十七日成都解放。",
+          "locations": [
+            "loc-20",
+            "loc-16"
+          ]
+        }
+      ],
+      "situation": [
+        {
+          "at": 0,
+          "date": "12 月上中旬至 27 日",
+          "caption": "北路由陕入川，南路沿成都平原展开。"
+        },
+        {
+          "at": 0.76,
+          "date": "12 月上中旬至 27 日",
+          "caption": "邛崃方向被截，成都守军突围受阻。"
+        }
+      ]
+    }
+  ],
+  "dynastyId": "prc-modern",
+  "defaultOverlay": {
+    "showRailways": true,
+    "showModernBorders": false
+  },
+  "persistTrail": true,
+  "overviewCamera": {
+    "center": [
+      106.208,
+      29.0565
+    ],
+    "zoom": 5.11,
+    "bounds": [
+      [
+        101.15635,
+        23.52063
+      ],
+      [
+        111.25965,
+        34.59237
+      ]
+    ]
+  }
+}

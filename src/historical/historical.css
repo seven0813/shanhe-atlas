@@ -1,0 +1,90 @@
+.history-heading {
+  color: var(--gold);
+  font: 700 13px var(--song);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 13px 0 1px;
+}
+.history-heading small,
+.history-option small,
+.history-compare small {
+  font:
+    400 12px/1.45 'PingFang SC',
+    sans-serif;
+  color: var(--muted);
+}
+.layers .switches > button {
+  padding-block: 7px;
+}
+.layers .switches .history-option {
+  text-align: left;
+}
+.history-option small {
+  display: block;
+  margin-top: 1px;
+}
+.history-option .route-info {
+  margin-block: 4px 1px;
+  color: var(--fg);
+}
+.layers .switches:has(.history-option) {
+  padding-bottom: 5px;
+}
+.history-option i {
+  display: inline-block;
+  width: 18px;
+  margin: 0 7px 4px 0;
+  border-top: 3px solid #006e99;
+}
+.history-option.wall i {
+  border-color: #98411a;
+  border-top-style: dotted;
+}
+.history-option.canal i {
+  border-color: #006e61;
+  border-top-style: dashed;
+}
+[data-theme='night'] .history-option.yellow i {
+  border-color: #76dcff;
+}
+[data-theme='night'] .history-option.canal i {
+  border-color: #66e6bf;
+}
+[data-theme='night'] .history-option.wall i {
+  border-color: #ffb875;
+}
+.history-option span {
+  flex: none;
+}
+.compare .history-compare {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 7px 15px;
+  background: var(--weak);
+  margin-bottom: 14px;
+  padding: 9px 12px;
+  border-radius: 5px;
+}
+.compare .history-compare > button {
+  width: auto;
+  padding: 0;
+  border: 0;
+}
+.compare .history-back {
+  margin-left: auto;
+  color: var(--accent);
+}
+.brief .polity.picked {
+  background: var(--weak);
+  box-shadow:
+    7px 0 var(--weak),
+    -7px 0 var(--weak),
+    -9px 0 var(--accent);
+}
+.history-all {
+  margin: 12px 0;
+  font-size: 13px;
+  color: var(--accent);
+}

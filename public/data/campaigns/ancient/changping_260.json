@@ -1,0 +1,1075 @@
+{
+  "category": "ancient",
+  "id": "changping_260",
+  "title": "长平之战",
+  "subtitle": "从上党归赵到丹河谷地合围",
+  "dateRange": "前 262 – 前 260 年",
+  "locationCoord": [
+    112.921,
+    35.859
+  ],
+  "summary": "秦军攻取野王，截断韩国本土与上党的交通。上党郡守冯亭转而向赵国献地，秦赵两国在太行山西侧的长平一带交战。首幕回溯战前两年的上党之争。",
+  "outcome": "赵括战死，赵军主力覆没。按《史记》记载，白起下令杀害大批降卒。具体人数难以核实。赵国遭受重创，秦军也付出沉重代价。",
+  "factions": {
+    "g": {
+      "name": "赵国",
+      "shortName": "赵军",
+      "commanders": [
+        "廉颇",
+        "赵括"
+      ],
+      "initialStrength": "前后由廉颇、赵括统率",
+      "color": "#21B7A3"
+    },
+    "o": {
+      "name": "秦国",
+      "shortName": "秦军",
+      "commanders": [
+        "王龁",
+        "白起"
+      ],
+      "initialStrength": "前线主力及河内征发部众",
+      "color": "#EAAC42"
+    },
+    "p": {
+      "name": "韩国",
+      "shortName": "韩方",
+      "commanders": [
+        "冯亭"
+      ],
+      "initialStrength": "上党郡守及所部",
+      "color": "#B38AE7"
+    }
+  },
+  "keyLocations": [
+    {
+      "id": "loc-1",
+      "name": "邯郸",
+      "coord": [
+        114.454,
+        36.593
+      ],
+      "importance": "major",
+      "initialController": "g",
+      "modernNote": "今河北邯郸"
+    },
+    {
+      "id": "loc-2",
+      "name": "野王",
+      "coord": [
+        112.938,
+        35.086
+      ],
+      "importance": "major",
+      "initialController": "p",
+      "modernNote": "今河南沁阳一带"
+    },
+    {
+      "id": "loc-3",
+      "name": "上党",
+      "coord": [
+        113.092,
+        36.195
+      ],
+      "importance": "major",
+      "initialController": "p",
+      "modernNote": "以今山西长治一带指代上党郡"
+    },
+    {
+      "id": "loc-4",
+      "name": "长平",
+      "coord": [
+        112.921,
+        35.859
+      ],
+      "importance": "major",
+      "initialController": "neutral",
+      "modernNote": "今山西高平北部，战区示意"
+    },
+    {
+      "id": "loc-5",
+      "name": "秦壁",
+      "coord": [
+        112.849,
+        35.824
+      ],
+      "importance": "minor",
+      "initialController": "o",
+      "modernNote": "秦军壁垒方位推测"
+    },
+    {
+      "id": "loc-6",
+      "name": "赵壁",
+      "coord": [
+        112.977,
+        35.89
+      ],
+      "importance": "minor",
+      "initialController": "g",
+      "modernNote": "赵军壁垒方位推测"
+    },
+    {
+      "id": "loc-7",
+      "name": "丹河谷地",
+      "coord": [
+        112.917,
+        35.837
+      ],
+      "importance": "minor",
+      "initialController": "neutral",
+      "modernNote": "今高平丹河谷地示意"
+    },
+    {
+      "id": "loc-8",
+      "name": "赵军后路",
+      "coord": [
+        113.058,
+        35.933
+      ],
+      "importance": "minor",
+      "initialController": "g",
+      "modernNote": "通往上党东部的方向示意"
+    }
+  ],
+  "phases": [
+    {
+      "id": "phase-1",
+      "index": 1,
+      "title": "野王失守，上党归赵",
+      "dateLabel": "前 262 年至前 260 年初",
+      "narrative": "秦军攻取太行山南麓的野王。上党通往韩国都城的道路被切断，冯亭决定献地于赵。赵王接受上党，派兵接应，秦赵冲突随之升级。",
+      "highlights": [
+        "上党归属牵动太行山两侧",
+        "首幕包含战前交通变化"
+      ],
+      "durationMs": 16800,
+      "movements": [
+        {
+          "id": "m-1-1",
+          "factionId": "o",
+          "unitLabel": "秦军",
+          "type": "advance",
+          "path": [
+            [
+              112.51,
+              35.087
+            ],
+            [
+              112.726,
+              35.106
+            ],
+            [
+              112.938,
+              35.086
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.0,
+          "endRatio": 0.3,
+          "width": 2
+        },
+        {
+          "id": "m-1-2",
+          "factionId": "p",
+          "unitLabel": "献地使者",
+          "type": "flank",
+          "path": [
+            [
+              113.092,
+              36.195
+            ],
+            [
+              113.459,
+              36.365
+            ],
+            [
+              113.867,
+              36.513
+            ],
+            [
+              114.454,
+              36.593
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.28,
+          "endRatio": 0.6,
+          "width": 1
+        },
+        {
+          "id": "m-1-3",
+          "factionId": "g",
+          "unitLabel": "赵国援军",
+          "type": "advance",
+          "path": [
+            [
+              114.454,
+              36.593
+            ],
+            [
+              113.867,
+              36.417
+            ],
+            [
+              113.475,
+              36.272
+            ],
+            [
+              113.182,
+              36.107
+            ],
+            [
+              112.921,
+              35.859
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.56,
+          "endRatio": 0.95,
+          "width": 3
+        }
+      ],
+      "frontlines": [],
+      "encirclements": [],
+      "controlChanges": [
+        {
+          "locationId": "loc-2",
+          "newController": "o",
+          "triggerAtRatio": 0.3,
+          "eventNote": "野王降秦，上党南路被断"
+        },
+        {
+          "locationId": "loc-3",
+          "newController": "g",
+          "triggerAtRatio": 0.63,
+          "eventNote": "赵国接受上党献地"
+        },
+        {
+          "locationId": "loc-4",
+          "newController": "g",
+          "triggerAtRatio": 0.95,
+          "eventNote": "赵军进驻长平"
+        }
+      ],
+      "annotations": [],
+      "camera": {
+        "center": [
+          113.482,
+          35.8395
+        ],
+        "zoom": 7.41,
+        "bounds": [
+          [
+            112.23784,
+            34.79967
+          ],
+          [
+            114.72616,
+            36.87933
+          ]
+        ]
+      },
+      "commentary": [
+        {
+          "at": 0,
+          "text": "秦军取下野王，截断韩国与上党之间的交通。",
+          "locations": [
+            "loc-2",
+            "loc-3"
+          ]
+        },
+        {
+          "at": 0.32,
+          "text": "上党郡守冯亭向赵国献地，消息传到邯郸。",
+          "locations": [
+            "loc-3",
+            "loc-1"
+          ]
+        },
+        {
+          "at": 0.65,
+          "text": "赵国接受献地，赵军随后向长平方向集结。",
+          "locations": [
+            "loc-4"
+          ]
+        }
+      ],
+      "situation": [
+        {
+          "at": 0,
+          "date": "前 262 年至前 260 年初",
+          "caption": "野王扼守上党南面的通道。"
+        },
+        {
+          "at": 0.63,
+          "date": "前 262 年至前 260 年初",
+          "caption": "赵国接受上党，秦赵冲突升级。"
+        }
+      ]
+    },
+    {
+      "id": "phase-2",
+      "index": 2,
+      "title": "廉颇筑垒相持",
+      "dateLabel": "前 260 年四月至七月",
+      "narrative": "王龁所部进攻上党，赵军在长平接应南下民众。前沿交锋不利后，廉颇收缩兵力，依托壁垒坚守。秦军反复挑战，未能迅速迫使赵军决战。",
+      "highlights": [
+        "前沿失利后转入坚守",
+        "壁垒位置按河谷地形概括"
+      ],
+      "durationMs": 16800,
+      "movements": [
+        {
+          "id": "m-2-1",
+          "factionId": "o",
+          "unitLabel": "王龁部",
+          "type": "advance",
+          "path": [
+            [
+              112.831,
+              36.059
+            ],
+            [
+              112.939,
+              36.141
+            ],
+            [
+              113.092,
+              36.195
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.0,
+          "endRatio": 0.36,
+          "width": 2,
+          "commander": "王龁"
+        },
+        {
+          "id": "m-2-2",
+          "factionId": "o",
+          "unitLabel": "秦军前锋",
+          "type": "advance",
+          "path": [
+            [
+              112.849,
+              35.824
+            ],
+            [
+              112.887,
+              35.834
+            ],
+            [
+              112.917,
+              35.837
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.21,
+          "endRatio": 0.55,
+          "width": 2
+        },
+        {
+          "id": "m-2-3",
+          "factionId": "g",
+          "unitLabel": "赵军前部",
+          "type": "retreat",
+          "path": [
+            [
+              112.917,
+              35.837
+            ],
+            [
+              112.921,
+              35.859
+            ],
+            [
+              112.977,
+              35.89
+            ]
+          ],
+          "smooth": false,
+          "startRatio": 0.35,
+          "endRatio": 0.68,
+          "width": 2
+        },
+        {
+          "id": "m-2-4",
+          "factionId": "g",
+          "unitLabel": "筑垒部队",
+          "type": "block",
+          "path": [
+            [
+              112.946,
+              35.921
+            ],
+            [
+              112.977,
+              35.89
+            ],
+            [
+              112.998,
+              35.841
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.66,
+          "endRatio": 0.94,
+          "width": 1,
+          "commander": "廉颇"
+        }
+      ],
+      "frontlines": [
+        {
+          "id": "f-2-1",
+          "factionId": "o",
+          "label": "秦军营垒",
+          "line": [
+            [
+              112.828,
+              35.871
+            ],
+            [
+              112.849,
+              35.824
+            ],
+            [
+              112.893,
+              35.794
+            ]
+          ],
+          "style": "defense"
+        }
+      ],
+      "encirclements": [],
+      "controlChanges": [
+        {
+          "locationId": "loc-3",
+          "newController": "o",
+          "triggerAtRatio": 0.34,
+          "eventNote": "秦军攻取上党，图中仅标代表点"
+        }
+      ],
+      "annotations": [],
+      "camera": {
+        "center": [
+          112.96,
+          35.9945
+        ],
+        "zoom": 9.32,
+        "bounds": [
+          [
+            112.68721,
+            35.71781
+          ],
+          [
+            113.23279,
+            36.27119
+          ]
+        ]
+      },
+      "commentary": [
+        {
+          "at": 0,
+          "text": "秦军攻取上党，赵军在长平与秦军接战。",
+          "locations": [
+            "loc-3",
+            "loc-4"
+          ]
+        },
+        {
+          "at": 0.32,
+          "text": "丹河谷地一带的前沿接连失利，廉颇把主力收回赵壁。",
+          "locations": [
+            "loc-7",
+            "loc-6"
+          ]
+        },
+        {
+          "at": 0.65,
+          "text": "隔着长平一带的壁垒，双方陷入相持。",
+          "locations": [
+            "loc-4"
+          ]
+        }
+      ],
+      "situation": [
+        {
+          "at": 0,
+          "date": "前 260 年四月至七月",
+          "caption": "秦军攻入上党，赵军前沿接战。"
+        },
+        {
+          "at": 0.63,
+          "date": "前 260 年四月至七月",
+          "caption": "廉颇收兵入垒，秦军难以速决。"
+        }
+      ]
+    },
+    {
+      "id": "phase-3",
+      "index": 3,
+      "title": "换将出击，粮道被断",
+      "dateLabel": "前 260 年七月以后",
+      "narrative": "赵王令赵括替代廉颇，秦国则秘密改任白起为上将。赵军追击佯退的秦军，受阻于秦壁。秦军两支奇兵分别切向赵军后方和营垒之间，分隔主力与后营。",
+      "highlights": [
+        "白起秘密接掌秦军",
+        "两支奇兵分割前后营"
+      ],
+      "durationMs": 16800,
+      "movements": [
+        {
+          "id": "m-3-1",
+          "factionId": "o",
+          "unitLabel": "佯退秦军",
+          "type": "retreat",
+          "path": [
+            [
+              112.921,
+              35.859
+            ],
+            [
+              112.887,
+              35.838
+            ],
+            [
+              112.849,
+              35.824
+            ]
+          ],
+          "smooth": false,
+          "startRatio": 0.0,
+          "endRatio": 0.27,
+          "width": 2
+        },
+        {
+          "id": "m-3-2",
+          "factionId": "g",
+          "unitLabel": "赵军主力",
+          "type": "advance",
+          "path": [
+            [
+              112.977,
+              35.89
+            ],
+            [
+              112.921,
+              35.859
+            ],
+            [
+              112.866,
+              35.833
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.08,
+          "endRatio": 0.39,
+          "width": 3,
+          "commander": "赵括"
+        },
+        {
+          "id": "m-3-3",
+          "factionId": "o",
+          "unitLabel": "迂回奇兵",
+          "type": "flank",
+          "path": [
+            [
+              112.87,
+              35.773
+            ],
+            [
+              112.987,
+              35.783
+            ],
+            [
+              113.062,
+              35.859
+            ],
+            [
+              113.058,
+              35.933
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.27,
+          "endRatio": 0.71,
+          "width": 2
+        },
+        {
+          "id": "m-3-4",
+          "factionId": "o",
+          "unitLabel": "秦军骑兵",
+          "type": "flank",
+          "path": [
+            [
+              112.876,
+              35.905
+            ],
+            [
+              112.913,
+              35.931
+            ],
+            [
+              112.958,
+              35.897
+            ],
+            [
+              112.95,
+              35.83
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.39,
+          "endRatio": 0.83,
+          "width": 2
+        }
+      ],
+      "frontlines": [],
+      "encirclements": [
+        {
+          "id": "e-3-1",
+          "attackerFactionId": "o",
+          "trappedFactionId": "g",
+          "label": "赵军受困",
+          "center": [
+            112.921,
+            35.859
+          ],
+          "polygon": [
+            [
+              112.98505,
+              35.859
+            ],
+            [
+              112.98533,
+              35.86634
+            ],
+            [
+              112.98283,
+              35.87346
+            ],
+            [
+              112.97823,
+              35.87999
+            ],
+            [
+              112.97237,
+              35.88587
+            ],
+            [
+              112.96568,
+              35.89117
+            ],
+            [
+              112.95812,
+              35.89578
+            ],
+            [
+              112.94954,
+              35.89933
+            ],
+            [
+              112.94012,
+              35.90136
+            ],
+            [
+              112.93041,
+              35.90176
+            ],
+            [
+              112.921,
+              35.90096
+            ],
+            [
+              112.91205,
+              35.8997
+            ],
+            [
+              112.90315,
+              35.89856
+            ],
+            [
+              112.89377,
+              35.89747
+            ],
+            [
+              112.88388,
+              35.89578
+            ],
+            [
+              112.87428,
+              35.89264
+            ],
+            [
+              112.86632,
+              35.8876
+            ],
+            [
+              112.86119,
+              35.88094
+            ],
+            [
+              112.85917,
+              35.87346
+            ],
+            [
+              112.85952,
+              35.86601
+            ],
+            [
+              112.86105,
+              35.859
+            ],
+            [
+              112.86286,
+              35.85237
+            ],
+            [
+              112.8649,
+              35.84588
+            ],
+            [
+              112.86774,
+              35.83946
+            ],
+            [
+              112.87205,
+              35.83339
+            ],
+            [
+              112.878,
+              35.82804
+            ],
+            [
+              112.88523,
+              35.82356
+            ],
+            [
+              112.89325,
+              35.81978
+            ],
+            [
+              112.9018,
+              35.81645
+            ],
+            [
+              112.91101,
+              35.81358
+            ],
+            [
+              112.921,
+              35.81168
+            ],
+            [
+              112.93144,
+              35.81152
+            ],
+            [
+              112.94147,
+              35.81365
+            ],
+            [
+              112.95007,
+              35.81792
+            ],
+            [
+              112.95677,
+              35.82356
+            ],
+            [
+              112.96196,
+              35.82951
+            ],
+            [
+              112.96664,
+              35.83512
+            ],
+            [
+              112.97168,
+              35.84041
+            ],
+            [
+              112.9771,
+              35.84588
+            ],
+            [
+              112.982,
+              35.85204
+            ],
+            [
+              112.98505,
+              35.859
+            ]
+          ],
+          "appearAtRatio": 0.66
+        }
+      ],
+      "controlChanges": [
+        {
+          "locationId": "loc-8",
+          "newController": "o",
+          "triggerAtRatio": 0.72,
+          "eventNote": "秦军截断后方交通"
+        }
+      ],
+      "annotations": [],
+      "camera": {
+        "center": [
+          112.9555,
+          35.853
+        ],
+        "zoom": 10.64,
+        "bounds": [
+          [
+            112.81918,
+            35.7426
+          ],
+          [
+            113.09182,
+            35.9634
+          ]
+        ]
+      },
+      "commentary": [
+        {
+          "at": 0,
+          "text": "赵括率军从赵壁出击，秦军佯退，把追兵引到秦壁前。",
+          "locations": [
+            "loc-6",
+            "loc-5"
+          ]
+        },
+        {
+          "at": 0.32,
+          "text": "秦军奇兵绕向赵军后路，另有骑兵插入赵壁附近。",
+          "locations": [
+            "loc-8",
+            "loc-6"
+          ]
+        },
+        {
+          "at": 0.65,
+          "text": "长平一带的赵军被分开，粮食和援兵难以送达。",
+          "locations": [
+            "loc-4"
+          ]
+        }
+      ],
+      "situation": [
+        {
+          "at": 0,
+          "date": "前 260 年七月以后",
+          "caption": "赵括接替廉颇，率军离垒出击。"
+        },
+        {
+          "at": 0.72,
+          "date": "前 260 年七月以后",
+          "caption": "赵军后路被断，主力与营垒隔绝。"
+        }
+      ]
+    },
+    {
+      "id": "phase-4",
+      "index": 4,
+      "title": "突围失败",
+      "dateLabel": "前 260 年九月",
+      "narrative": "秦国征调河内人力，阻止赵国援军送粮。《史记》记载赵军断食四十六日。赵括率精锐突围时中箭身亡，余部投降。图中示意围困与突围方向。",
+      "highlights": [
+        "封锁延续至九月",
+        "史籍所记人数存在争议"
+      ],
+      "durationMs": 16800,
+      "movements": [
+        {
+          "id": "m-4-1",
+          "factionId": "o",
+          "unitLabel": "秦军增援",
+          "type": "flank",
+          "path": [
+            [
+              113.071,
+              35.813
+            ],
+            [
+              113.06,
+              35.873
+            ],
+            [
+              113.058,
+              35.933
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.01,
+          "endRatio": 0.45,
+          "width": 1
+        },
+        {
+          "id": "m-4-2",
+          "factionId": "g",
+          "unitLabel": "赵军突围部队",
+          "type": "advance",
+          "path": [
+            [
+              112.921,
+              35.859
+            ],
+            [
+              112.901,
+              35.87
+            ],
+            [
+              112.868,
+              35.862
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.28,
+          "endRatio": 0.62,
+          "width": 2
+        },
+        {
+          "id": "m-4-3",
+          "factionId": "g",
+          "unitLabel": "赵括所部",
+          "type": "advance",
+          "path": [
+            [
+              112.917,
+              35.837
+            ],
+            [
+              112.887,
+              35.815
+            ],
+            [
+              112.849,
+              35.824
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.49,
+          "endRatio": 0.78,
+          "width": 2,
+          "commander": "赵括"
+        }
+      ],
+      "frontlines": [
+        {
+          "id": "f-4-1",
+          "factionId": "o",
+          "label": "秦军封锁线",
+          "line": [
+            [
+              112.967,
+              35.944
+            ],
+            [
+              113.022,
+              35.901
+            ],
+            [
+              113.014,
+              35.83
+            ],
+            [
+              112.961,
+              35.786
+            ]
+          ],
+          "style": "blockade"
+        }
+      ],
+      "encirclements": [],
+      "controlChanges": [
+        {
+          "locationId": "loc-4",
+          "newController": "o",
+          "triggerAtRatio": 0.86,
+          "eventNote": "赵括战死，赵军投降"
+        },
+        {
+          "locationId": "loc-6",
+          "newController": "o",
+          "triggerAtRatio": 0.92,
+          "eventNote": "赵军阵地失守"
+        }
+      ],
+      "annotations": [],
+      "camera": {
+        "center": [
+          112.96,
+          35.865
+        ],
+        "zoom": 10.66,
+        "bounds": [
+          [
+            112.81792,
+            35.75598
+          ],
+          [
+            113.10208,
+            35.97402
+          ]
+        ]
+      },
+      "commentary": [
+        {
+          "at": 0,
+          "text": "长平外围的秦军继续封锁通道，赵军粮食耗尽。",
+          "locations": [
+            "loc-4"
+          ]
+        },
+        {
+          "at": 0.32,
+          "text": "赵军分队冲击秦壁，多次突围都未能成功。",
+          "locations": [
+            "loc-5"
+          ]
+        },
+        {
+          "at": 0.65,
+          "text": "赵括在长平战死，余部投降，大批降卒随后被杀。",
+          "locations": [
+            "loc-4"
+          ]
+        }
+      ],
+      "situation": [
+        {
+          "at": 0,
+          "date": "前 260 年九月",
+          "caption": "赵军粮尽，秦军封锁外围通道。"
+        },
+        {
+          "at": 0.86,
+          "date": "前 260 年九月",
+          "caption": "赵括战死，长平一带赵军主力覆没。"
+        }
+      ]
+    }
+  ],
+  "dynastyId": "warring-states",
+  "defaultOverlay": {
+    "showRailways": false,
+    "showModernBorders": false
+  },
+  "persistTrail": true,
+  "overviewCamera": {
+    "center": [
+      113.482,
+      35.8395
+    ],
+    "zoom": 7.41,
+    "bounds": [
+      [
+        112.23784,
+        34.79967
+      ],
+      [
+        114.72616,
+        36.87933
+      ]
+    ]
+  }
+}

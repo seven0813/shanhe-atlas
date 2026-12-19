@@ -1,0 +1,824 @@
+{
+  "category": "civil_war",
+  "id": "dabie_1947",
+  "title": "千里跃进大别山",
+  "subtitle": "从黄河南岸直插中原腹地",
+  "dateRange": "1947.06.30 – 08.27",
+  "locationCoord": [
+    114.92,
+    31.64
+  ],
+  "summary": "晋冀鲁豫野战军主力选择国民党军重点进攻山东、陕北时，从两片战区之间打开通道，向大别山进军。",
+  "outcome": "刘邓大军进入大别山区，威胁武汉、南京之间的交通，拉开解放军战略进攻的序幕。",
+  "factions": {
+    "r": {
+      "name": "晋冀鲁豫野战军",
+      "shortName": "刘邓大军",
+      "commanders": [
+        "刘伯承",
+        "邓小平"
+      ],
+      "initialStrength": "约 12 万人",
+      "strengthNumber": 120000,
+      "color": "#E11D48"
+    },
+    "b": {
+      "name": "国民党军",
+      "shortName": "国民党军",
+      "commanders": [
+        "顾祝同",
+        "白崇禧"
+      ],
+      "initialStrength": "多路追堵部队",
+      "color": "#2563EB"
+    }
+  },
+  "keyLocations": [
+    {
+      "id": "loc-1",
+      "name": "濮阳",
+      "coord": [
+        115.03,
+        35.76
+      ],
+      "importance": "minor",
+      "initialController": "r"
+    },
+    {
+      "id": "loc-2",
+      "name": "郓城",
+      "coord": [
+        115.94,
+        35.596
+      ],
+      "importance": "major",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-3",
+      "name": "巨野",
+      "coord": [
+        116.09,
+        35.39
+      ],
+      "importance": "minor",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-4",
+      "name": "羊山集",
+      "coord": [
+        116.29,
+        35.18
+      ],
+      "importance": "minor",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-5",
+      "name": "商丘",
+      "coord": [
+        115.66,
+        34.42
+      ],
+      "importance": "minor",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-6",
+      "name": "沈丘",
+      "coord": [
+        115.1,
+        33.41
+      ],
+      "importance": "minor",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-7",
+      "name": "汝南",
+      "coord": [
+        114.36,
+        33.0
+      ],
+      "importance": "major",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-8",
+      "name": "息县",
+      "coord": [
+        114.74,
+        32.34
+      ],
+      "importance": "minor",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-9",
+      "name": "光山",
+      "coord": [
+        114.91,
+        32.01
+      ],
+      "importance": "minor",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-10",
+      "name": "大别山",
+      "coord": [
+        115.08,
+        31.64
+      ],
+      "importance": "major",
+      "initialController": "neutral"
+    }
+  ],
+  "phases": [
+    {
+      "id": "phase-1",
+      "index": 1,
+      "title": "夜渡黄河",
+      "dateLabel": "1947.06.30 – 07 初",
+      "narrative": "部队在鲁西南黄河北岸隐蔽集结，从多个渡口同时突破。先头纵队迅速建立南岸阵地，掩护后续部队过河。",
+      "highlights": [
+        "多渡口同时发起",
+        "迅速扩大南岸阵地"
+      ],
+      "durationMs": 16800,
+      "movements": [
+        {
+          "id": "m-1-1",
+          "factionId": "r",
+          "unitLabel": "西翼纵队",
+          "type": "advance",
+          "path": [
+            [
+              115.27,
+              35.76
+            ],
+            [
+              115.4,
+              35.55
+            ],
+            [
+              115.59,
+              35.44
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.0,
+          "endRatio": 0.7,
+          "width": 2
+        },
+        {
+          "id": "m-1-2",
+          "factionId": "r",
+          "unitLabel": "主力",
+          "type": "advance",
+          "path": [
+            [
+              115.54,
+              35.96
+            ],
+            [
+              115.72,
+              35.72
+            ],
+            [
+              115.94,
+              35.596
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.1,
+          "endRatio": 0.76,
+          "width": 3
+        },
+        {
+          "id": "m-1-3",
+          "factionId": "r",
+          "unitLabel": "东翼纵队",
+          "type": "advance",
+          "path": [
+            [
+              116.02,
+              36.07
+            ],
+            [
+              116.08,
+              35.87
+            ],
+            [
+              116.1,
+              35.63
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.2,
+          "endRatio": 0.82,
+          "width": 2
+        }
+      ],
+      "frontlines": [
+        {
+          "id": "f-1-1",
+          "factionId": "b",
+          "label": "黄河防线",
+          "line": [
+            [
+              115.29,
+              35.49
+            ],
+            [
+              115.52,
+              35.59
+            ],
+            [
+              115.75,
+              35.77
+            ],
+            [
+              116.17,
+              35.9
+            ]
+          ],
+          "style": "blockade"
+        }
+      ],
+      "encirclements": [],
+      "controlChanges": [],
+      "annotations": [],
+      "camera": {
+        "center": [
+          115.72,
+          35.755
+        ],
+        "zoom": 8.67,
+        "bounds": [
+          [
+            115.144,
+            35.3203
+          ],
+          [
+            116.296,
+            36.1897
+          ]
+        ]
+      },
+      "commentary": [
+        {
+          "at": 0,
+          "text": "国民党军重点进攻陕北和山东，刘邓大军在两处战区之间寻找突破口。",
+          "locations": []
+        },
+        {
+          "at": 0.32,
+          "text": "部队在鲁西南黄河北岸隐蔽集结，入夜后从多个渡口同时出发。",
+          "locations": []
+        },
+        {
+          "at": 0.65,
+          "text": "先头部队在南岸站稳脚跟，扩大阵地，掩护后面的纵队过河。",
+          "locations": []
+        }
+      ]
+    },
+    {
+      "id": "phase-2",
+      "index": 2,
+      "title": "鲁西南打开缺口",
+      "dateLabel": "1947.07",
+      "narrative": "渡河后各纵队进攻郓城等地，分割来援的国民党军。羊山集战斗结束，南进道路打开。",
+      "highlights": [
+        "先取郓城",
+        "在羊山集包围孤立部队"
+      ],
+      "durationMs": 16800,
+      "movements": [
+        {
+          "id": "m-2-1",
+          "factionId": "r",
+          "unitLabel": "主力",
+          "type": "advance",
+          "path": [
+            [
+              115.72,
+              35.73
+            ],
+            [
+              115.94,
+              35.596
+            ],
+            [
+              116.09,
+              35.39
+            ],
+            [
+              116.29,
+              35.18
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.0,
+          "endRatio": 0.7,
+          "width": 2
+        },
+        {
+          "id": "m-2-2",
+          "factionId": "r",
+          "unitLabel": "侧翼纵队",
+          "type": "flank",
+          "path": [
+            [
+              115.67,
+              35.51
+            ],
+            [
+              115.9,
+              35.18
+            ],
+            [
+              116.23,
+              35.08
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.1,
+          "endRatio": 0.76,
+          "width": 1
+        },
+        {
+          "id": "m-2-3",
+          "factionId": "b",
+          "unitLabel": "增援部队",
+          "type": "advance",
+          "path": [
+            [
+              116.7,
+              34.83
+            ],
+            [
+              116.45,
+              35.04
+            ],
+            [
+              116.29,
+              35.18
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.2,
+          "endRatio": 0.82,
+          "width": 2
+        }
+      ],
+      "frontlines": [],
+      "encirclements": [
+        {
+          "id": "e-2-1",
+          "attackerFactionId": "r",
+          "trappedFactionId": "b",
+          "label": "羊山集合围",
+          "center": [
+            116.29,
+            35.18
+          ],
+          "polygon": [
+            [
+              116.41396,
+              35.18
+            ],
+            [
+              116.41452,
+              35.1942
+            ],
+            [
+              116.40967,
+              35.208
+            ],
+            [
+              116.40076,
+              35.22063
+            ],
+            [
+              116.38942,
+              35.23201
+            ],
+            [
+              116.37647,
+              35.24226
+            ],
+            [
+              116.36184,
+              35.2512
+            ],
+            [
+              116.34524,
+              35.25806
+            ],
+            [
+              116.327,
+              35.26198
+            ],
+            [
+              116.30821,
+              35.26277
+            ],
+            [
+              116.29,
+              35.26122
+            ],
+            [
+              116.27267,
+              35.25878
+            ],
+            [
+              116.25545,
+              35.25656
+            ],
+            [
+              116.2373,
+              35.25446
+            ],
+            [
+              116.21816,
+              35.2512
+            ],
+            [
+              116.19957,
+              35.24511
+            ],
+            [
+              116.18417,
+              35.23536
+            ],
+            [
+              116.17425,
+              35.22246
+            ],
+            [
+              116.17033,
+              35.208
+            ],
+            [
+              116.17101,
+              35.19357
+            ],
+            [
+              116.17396,
+              35.18
+            ],
+            [
+              116.17747,
+              35.16717
+            ],
+            [
+              116.18141,
+              35.1546
+            ],
+            [
+              116.18692,
+              35.14218
+            ],
+            [
+              116.19525,
+              35.13044
+            ],
+            [
+              116.20677,
+              35.12007
+            ],
+            [
+              116.22077,
+              35.1114
+            ],
+            [
+              116.23628,
+              35.10409
+            ],
+            [
+              116.25283,
+              35.09764
+            ],
+            [
+              116.27066,
+              35.09209
+            ],
+            [
+              116.29,
+              35.08842
+            ],
+            [
+              116.31021,
+              35.08811
+            ],
+            [
+              116.32961,
+              35.09222
+            ],
+            [
+              116.34626,
+              35.1005
+            ],
+            [
+              116.35923,
+              35.1114
+            ],
+            [
+              116.36927,
+              35.12292
+            ],
+            [
+              116.37834,
+              35.13379
+            ],
+            [
+              116.38809,
+              35.14402
+            ],
+            [
+              116.39859,
+              35.1546
+            ],
+            [
+              116.40806,
+              35.16654
+            ],
+            [
+              116.41396,
+              35.18
+            ]
+          ],
+          "appearAtRatio": 0.55
+        }
+      ],
+      "controlChanges": [
+        {
+          "locationId": "loc-2",
+          "newController": "r",
+          "triggerAtRatio": 0.27,
+          "eventNote": "攻占郓城"
+        },
+        {
+          "locationId": "loc-4",
+          "newController": "r",
+          "triggerAtRatio": 0.92,
+          "eventNote": "羊山集战斗结束"
+        }
+      ],
+      "annotations": [],
+      "camera": {
+        "center": [
+          116.185,
+          35.28
+        ],
+        "zoom": 8.16,
+        "bounds": [
+          [
+            115.5258,
+            34.659
+          ],
+          [
+            116.8442,
+            35.901
+          ]
+        ]
+      },
+      "commentary": [
+        {
+          "at": 0,
+          "text": "黄河南岸的郓城挡在前面，各纵队渡河后转向这里进攻。",
+          "locations": [
+            "loc-2"
+          ]
+        },
+        {
+          "at": 0.32,
+          "text": "郓城被攻下，国民党军赶来增援，侧翼纵队把援军分隔开来。",
+          "locations": [
+            "loc-2"
+          ]
+        },
+        {
+          "at": 0.65,
+          "text": "羊山集的孤立部队遭到包围，这一仗结束后，南下的路打开了。",
+          "locations": [
+            "loc-4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phase-3",
+      "index": 3,
+      "title": "疾进黄泛区，渡过汝河",
+      "dateLabel": "1947.08.07 – 08.27",
+      "narrative": "部队减轻辎重负担，越过陇海铁路，穿越黄泛区。先后渡过沙河、汝河和淮河，突破前堵后追，进入大别山。",
+      "highlights": [
+        "轻装穿越黄泛区",
+        "连续抢渡河流"
+      ],
+      "durationMs": 16800,
+      "movements": [
+        {
+          "id": "m-3-1",
+          "factionId": "r",
+          "unitLabel": "刘邓大军",
+          "type": "flank",
+          "path": [
+            [
+              115.93,
+              35.03
+            ],
+            [
+              115.38,
+              34.51
+            ],
+            [
+              115.35,
+              33.86
+            ],
+            [
+              115.1,
+              33.41
+            ],
+            [
+              114.68,
+              32.81
+            ],
+            [
+              114.74,
+              32.34
+            ],
+            [
+              114.91,
+              32.01
+            ],
+            [
+              115.08,
+              31.64
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.0,
+          "endRatio": 0.7,
+          "width": 3
+        },
+        {
+          "id": "m-3-2",
+          "factionId": "b",
+          "unitLabel": "追击部队",
+          "type": "advance",
+          "path": [
+            [
+              116.61,
+              34.7
+            ],
+            [
+              115.66,
+              34.42
+            ],
+            [
+              115.59,
+              33.79
+            ],
+            [
+              114.98,
+              33.13
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.1,
+          "endRatio": 0.76,
+          "width": 2
+        },
+        {
+          "id": "m-3-3",
+          "factionId": "b",
+          "unitLabel": "堵截部队",
+          "type": "advance",
+          "path": [
+            [
+              114.01,
+              32.12
+            ],
+            [
+              114.42,
+              32.49
+            ],
+            [
+              114.61,
+              32.65
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.2,
+          "endRatio": 0.82,
+          "width": 2
+        }
+      ],
+      "frontlines": [
+        {
+          "id": "f-3-1",
+          "factionId": "b",
+          "label": "汝河拦截",
+          "line": [
+            [
+              114.36,
+              33.0
+            ],
+            [
+              114.62,
+              32.85
+            ],
+            [
+              114.86,
+              32.77
+            ]
+          ],
+          "style": "blockade"
+        }
+      ],
+      "encirclements": [],
+      "controlChanges": [],
+      "annotations": [
+        {
+          "coord": [
+            114.7,
+            32.15
+          ],
+          "text": "抢渡淮河",
+          "type": "battle"
+        },
+        {
+          "coord": [
+            115.49,
+            31.57
+          ],
+          "text": "进入大别山",
+          "type": "victory"
+        }
+      ],
+      "camera": {
+        "center": [
+          115.31,
+          33.3
+        ],
+        "zoom": 6.25,
+        "bounds": [
+          [
+            113.0315,
+            30.9126
+          ],
+          [
+            117.5885,
+            35.6874
+          ]
+        ]
+      },
+      "commentary": [
+        {
+          "at": 0,
+          "text": "刘邓大军减轻行装，越过陇海铁路，加快脚步穿过黄泛区。",
+          "locations": []
+        },
+        {
+          "at": 0.32,
+          "text": "部队渡过沙河，身后的追兵还在逼近，前面的汝河又有部队堵截。",
+          "locations": []
+        },
+        {
+          "at": 0.65,
+          "text": "刘邓大军连渡汝河、淮河，进入大别山，威胁武汉与南京之间的交通。",
+          "locations": [
+            "loc-10"
+          ]
+        }
+      ]
+    }
+  ],
+  "dynastyId": "prc-modern",
+  "defaultOverlay": {
+    "showRailways": true,
+    "showModernBorders": false
+  },
+  "overviewCamera": {
+    "center": [
+      115.355,
+      33.82
+    ],
+    "zoom": 5.87,
+    "bounds": [
+      [
+        112.37374,
+        30.715
+      ],
+      [
+        118.33626,
+        36.925
+      ]
+    ]
+  }
+}

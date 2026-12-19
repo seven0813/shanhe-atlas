@@ -1,0 +1,828 @@
+{
+  "category": "ancient",
+  "id": "chibi_208",
+  "title": "赤壁之战",
+  "subtitle": "荆州水道上的孙刘联盟",
+  "dateRange": "建安十三年（208）",
+  "locationCoord": [
+    113.627,
+    29.881
+  ],
+  "summary": "曹操南下接收荆州水军，沿长江向东推进。刘备在夏口整顿兵力，派诸葛亮赴江东。孙权决定遣周瑜、程普领兵与刘备协同。",
+  "outcome": "曹操撤回北方。孙刘两方沿江争夺荆州各郡，长江中游成为此后三方长期争衡的中心。",
+  "factions": {
+    "g": {
+      "name": "孙权、刘备联军",
+      "shortName": "孙刘联军",
+      "commanders": [
+        "周瑜",
+        "程普",
+        "黄盖",
+        "刘备"
+      ],
+      "initialStrength": "约 5 万人（估）",
+      "strengthNumber": 50000,
+      "color": "#21B7A3"
+    },
+    "o": {
+      "name": "曹操南征军",
+      "shortName": "曹军",
+      "commanders": [
+        "曹操",
+        "曹仁"
+      ],
+      "initialStrength": "约 20 万人（估）",
+      "strengthNumber": 200000,
+      "color": "#EAAC42"
+    }
+  },
+  "keyLocations": [
+    {
+      "id": "loc-1",
+      "name": "襄阳",
+      "coord": [
+        112.14,
+        32.01
+      ],
+      "importance": "major",
+      "initialController": "neutral",
+      "modernNote": "今湖北襄阳"
+    },
+    {
+      "id": "loc-2",
+      "name": "当阳",
+      "coord": [
+        111.79,
+        30.82
+      ],
+      "importance": "minor",
+      "initialController": "neutral",
+      "modernNote": "长坂一带"
+    },
+    {
+      "id": "loc-3",
+      "name": "江陵",
+      "coord": [
+        112.19,
+        30.35
+      ],
+      "importance": "major",
+      "initialController": "neutral",
+      "modernNote": "今湖北荆州"
+    },
+    {
+      "id": "loc-4",
+      "name": "夏口",
+      "coord": [
+        114.29,
+        30.55
+      ],
+      "importance": "major",
+      "initialController": "g",
+      "modernNote": "今武汉一带"
+    },
+    {
+      "id": "loc-5",
+      "name": "樊口",
+      "coord": [
+        114.81,
+        30.4
+      ],
+      "importance": "minor",
+      "initialController": "g",
+      "modernNote": "今湖北鄂州"
+    },
+    {
+      "id": "loc-6",
+      "name": "赤壁",
+      "coord": [
+        113.627,
+        29.881
+      ],
+      "importance": "major",
+      "initialController": "neutral",
+      "modernNote": "今湖北赤壁市西北说"
+    },
+    {
+      "id": "loc-7",
+      "name": "乌林",
+      "coord": [
+        113.596,
+        29.917
+      ],
+      "importance": "major",
+      "initialController": "neutral",
+      "modernNote": "今湖北洪湖市长江北岸"
+    },
+    {
+      "id": "loc-8",
+      "name": "华容道",
+      "coord": [
+        112.9,
+        30.04
+      ],
+      "importance": "minor",
+      "initialController": "neutral",
+      "modernNote": "古道走向有争议"
+    },
+    {
+      "id": "loc-9",
+      "name": "巴丘",
+      "coord": [
+        113.11,
+        29.38
+      ],
+      "importance": "minor",
+      "initialController": "neutral",
+      "modernNote": "今岳阳附近"
+    }
+  ],
+  "phases": [
+    {
+      "id": "phase-1",
+      "index": 1,
+      "title": "襄阳归降，刘备东走",
+      "dateLabel": "建安十三年秋",
+      "narrative": "荆州牧刘表去世，刘琮向曹操投降。刘备南撤途中在当阳长坂遭到曹军骑兵追击，转向汉津，与关羽水军会合后退到夏口。",
+      "highlights": [
+        "曹军轻骑追至长坂",
+        "刘备放弃南下江陵的路线"
+      ],
+      "durationMs": 16800,
+      "movements": [
+        {
+          "id": "m-1-1",
+          "factionId": "o",
+          "unitLabel": "曹军主力",
+          "type": "advance",
+          "path": [
+            [
+              112.54,
+              33.0
+            ],
+            [
+              112.14,
+              32.01
+            ],
+            [
+              112.11,
+              31.33
+            ],
+            [
+              111.79,
+              30.82
+            ],
+            [
+              112.19,
+              30.35
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.0,
+          "endRatio": 0.7,
+          "width": 3
+        },
+        {
+          "id": "m-1-2",
+          "factionId": "g",
+          "unitLabel": "刘备部",
+          "type": "retreat",
+          "path": [
+            [
+              112.08,
+              32.09
+            ],
+            [
+              111.87,
+              31.58
+            ],
+            [
+              111.79,
+              30.82
+            ],
+            [
+              112.62,
+              30.72
+            ],
+            [
+              113.52,
+              30.49
+            ],
+            [
+              114.29,
+              30.55
+            ]
+          ],
+          "smooth": false,
+          "startRatio": 0.1,
+          "endRatio": 0.76,
+          "width": 1
+        },
+        {
+          "id": "m-1-3",
+          "factionId": "g",
+          "unitLabel": "关羽水军",
+          "type": "flank",
+          "path": [
+            [
+              112.29,
+              31.91
+            ],
+            [
+              112.51,
+              31.3
+            ],
+            [
+              112.65,
+              30.67
+            ],
+            [
+              113.24,
+              30.48
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.2,
+          "endRatio": 0.82,
+          "width": 1
+        }
+      ],
+      "frontlines": [],
+      "encirclements": [],
+      "controlChanges": [
+        {
+          "locationId": "loc-1",
+          "newController": "o",
+          "triggerAtRatio": 0.29,
+          "eventNote": "刘琮归降"
+        },
+        {
+          "locationId": "loc-3",
+          "newController": "o",
+          "triggerAtRatio": 0.87,
+          "eventNote": "曹军据江陵"
+        }
+      ],
+      "annotations": [
+        {
+          "coord": [
+            111.47,
+            30.99
+          ],
+          "text": "长坂追击",
+          "type": "battle"
+        }
+      ],
+      "camera": {
+        "center": [
+          112.88,
+          31.675
+        ],
+        "zoom": 6.66,
+        "bounds": [
+          [
+            111.0752,
+            29.8465
+          ],
+          [
+            114.6848,
+            33.5035
+          ]
+        ]
+      },
+      "commentary": [
+        {
+          "at": 0,
+          "text": "刘表去世，刘琮在襄阳归降，曹军得以继续南下。",
+          "locations": [
+            "loc-1"
+          ]
+        },
+        {
+          "at": 0.32,
+          "text": "刘备本打算去江陵，却在当阳长坂遭到曹军轻骑追击。",
+          "locations": [
+            "loc-3",
+            "loc-2"
+          ]
+        },
+        {
+          "at": 0.65,
+          "text": "刘备改道汉津，与关羽水军会合后退往夏口，曹军占据江陵。",
+          "locations": [
+            "loc-4",
+            "loc-3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phase-2",
+      "index": 2,
+      "title": "水军相遇，分据两岸",
+      "dateLabel": "建安十三年冬",
+      "narrative": "孙权命周瑜、程普率军溯江西进。曹军顺流而下，在赤壁一带初战失利，移驻北岸。南方水军熟悉江面风浪，曹军中却已有疫病流行。",
+      "highlights": [
+        "江东水军溯江而上",
+        "曹军移驻乌林一带"
+      ],
+      "durationMs": 16800,
+      "movements": [
+        {
+          "id": "m-2-1",
+          "factionId": "o",
+          "unitLabel": "曹军舟师",
+          "type": "advance",
+          "path": [
+            [
+              112.19,
+              30.35
+            ],
+            [
+              112.39,
+              30.1
+            ],
+            [
+              112.86,
+              29.55
+            ],
+            [
+              113.25,
+              29.54
+            ],
+            [
+              113.596,
+              29.917
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.0,
+          "endRatio": 0.7,
+          "width": 3
+        },
+        {
+          "id": "m-2-2",
+          "factionId": "g",
+          "unitLabel": "周瑜、程普部",
+          "type": "advance",
+          "path": [
+            [
+              114.81,
+              30.4
+            ],
+            [
+              114.29,
+              30.55
+            ],
+            [
+              114.046,
+              30.25
+            ],
+            [
+              113.83,
+              29.98
+            ],
+            [
+              113.627,
+              29.881
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.1,
+          "endRatio": 0.76,
+          "width": 3
+        },
+        {
+          "id": "m-2-3",
+          "factionId": "g",
+          "unitLabel": "刘备部",
+          "type": "flank",
+          "path": [
+            [
+              114.29,
+              30.55
+            ],
+            [
+              114.2,
+              30.1
+            ],
+            [
+              113.94,
+              29.89
+            ],
+            [
+              113.69,
+              29.86
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.2,
+          "endRatio": 0.82,
+          "width": 1
+        }
+      ],
+      "frontlines": [],
+      "encirclements": [],
+      "controlChanges": [
+        {
+          "locationId": "loc-7",
+          "newController": "o",
+          "triggerAtRatio": 0.82,
+          "eventNote": "曹军退驻北岸"
+        },
+        {
+          "locationId": "loc-6",
+          "newController": "g",
+          "triggerAtRatio": 0.86,
+          "eventNote": "联军部署南岸"
+        }
+      ],
+      "annotations": [
+        {
+          "coord": [
+            113.67,
+            30.01
+          ],
+          "text": "两军初战",
+          "type": "battle"
+        }
+      ],
+      "camera": {
+        "center": [
+          113.5,
+          30.045
+        ],
+        "zoom": 7.56,
+        "bounds": [
+          [
+            111.8232,
+            29.3481
+          ],
+          [
+            115.1768,
+            30.7419
+          ]
+        ]
+      },
+      "commentary": [
+        {
+          "at": 0,
+          "text": "曹军从江陵顺流东下，周瑜、程普率江东水军逆流西进。",
+          "locations": [
+            "loc-3"
+          ]
+        },
+        {
+          "at": 0.32,
+          "text": "双方在赤壁附近交手，曹军初战不利，转到北岸乌林一带。",
+          "locations": [
+            "loc-6",
+            "loc-7"
+          ]
+        },
+        {
+          "at": 0.65,
+          "text": "刘备从夏口赶来会合，联军在南岸布防，北岸的曹军却已有疫病流行。",
+          "locations": [
+            "loc-4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phase-3",
+      "index": 3,
+      "title": "黄盖火攻乌林",
+      "dateLabel": "建安十三年冬 · 交战",
+      "narrative": "曹军战船首尾相连，黄盖建议借风纵火。他以诈降为名，率装有薪草、油料的船只接近北岸。火势蔓延至岸上营寨，联军主力随后进击。",
+      "highlights": [
+        "火船先行，战船随后",
+        "北岸营地与水军同时受冲击"
+      ],
+      "durationMs": 16800,
+      "movements": [
+        {
+          "id": "m-3-1",
+          "factionId": "g",
+          "unitLabel": "黄盖火船",
+          "type": "flank",
+          "path": [
+            [
+              113.627,
+              29.881
+            ],
+            [
+              113.636,
+              29.896
+            ],
+            [
+              113.61,
+              29.902
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.0,
+          "endRatio": 0.55,
+          "width": 2
+        },
+        {
+          "id": "m-3-2",
+          "factionId": "g",
+          "unitLabel": "联军舟师",
+          "type": "advance",
+          "path": [
+            [
+              113.735,
+              29.911
+            ],
+            [
+              113.667,
+              29.916
+            ],
+            [
+              113.623,
+              29.909
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.39,
+          "endRatio": 0.85,
+          "width": 3
+        },
+        {
+          "id": "m-3-3",
+          "factionId": "o",
+          "unitLabel": "曹军",
+          "type": "retreat",
+          "path": [
+            [
+              113.605,
+              29.908
+            ],
+            [
+              113.54,
+              29.948
+            ],
+            [
+              113.47,
+              29.942
+            ]
+          ],
+          "smooth": false,
+          "startRatio": 0.6,
+          "endRatio": 0.99,
+          "width": 1
+        }
+      ],
+      "frontlines": [
+        {
+          "id": "f-3-1",
+          "factionId": "o",
+          "label": "北岸营寨",
+          "line": [
+            [
+              113.54,
+              29.91
+            ],
+            [
+              113.579,
+              29.918
+            ],
+            [
+              113.616,
+              29.922
+            ],
+            [
+              113.652,
+              29.926
+            ]
+          ],
+          "style": "defense"
+        }
+      ],
+      "encirclements": [],
+      "controlChanges": [],
+      "annotations": [
+        {
+          "coord": [
+            113.585,
+            29.942
+          ],
+          "text": "火势上岸",
+          "type": "battle"
+        }
+      ],
+      "camera": {
+        "center": [
+          113.6025,
+          29.9145
+        ],
+        "zoom": 10.74,
+        "bounds": [
+          [
+            113.4169,
+            29.811
+          ],
+          [
+            113.7881,
+            30.018
+          ]
+        ]
+      },
+      "commentary": [
+        {
+          "at": 0,
+          "text": "北岸的曹军战船首尾相连，黄盖看准了火攻的机会。",
+          "locations": []
+        },
+        {
+          "at": 0.32,
+          "text": "黄盖假意投降，带着装满薪草和油料的船只接近乌林。",
+          "locations": [
+            "loc-7"
+          ]
+        },
+        {
+          "at": 0.65,
+          "text": "火势借风从战船蔓延到北岸营寨，联军乘势进击，曹军开始后撤。",
+          "locations": []
+        }
+      ]
+    },
+    {
+      "id": "phase-4",
+      "index": 4,
+      "title": "经华容道撤回江陵",
+      "dateLabel": "建安十三年冬 · 战后",
+      "narrative": "曹军经华容道西撤，雨后道路泥泞，行军艰难。孙刘联军水陆追击至南郡。曹操留下曹仁等守江陵，自率部北还。古道与战场位置采用常见说法示意。",
+      "highlights": [
+        "联军沿长江追击",
+        "江陵仍由曹仁守备"
+      ],
+      "durationMs": 16800,
+      "movements": [
+        {
+          "id": "m-4-1",
+          "factionId": "o",
+          "unitLabel": "曹军",
+          "type": "retreat",
+          "path": [
+            [
+              113.596,
+              29.917
+            ],
+            [
+              113.25,
+              29.95
+            ],
+            [
+              112.9,
+              30.04
+            ],
+            [
+              112.46,
+              30.19
+            ],
+            [
+              112.19,
+              30.35
+            ]
+          ],
+          "smooth": false,
+          "startRatio": 0.0,
+          "endRatio": 0.7,
+          "width": 1
+        },
+        {
+          "id": "m-4-2",
+          "factionId": "g",
+          "unitLabel": "联军追兵",
+          "type": "advance",
+          "path": [
+            [
+              113.627,
+              29.881
+            ],
+            [
+              113.12,
+              29.77
+            ],
+            [
+              112.67,
+              29.88
+            ],
+            [
+              112.29,
+              30.22
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.1,
+          "endRatio": 0.76,
+          "width": 2
+        },
+        {
+          "id": "m-4-3",
+          "factionId": "g",
+          "unitLabel": "水军",
+          "type": "flank",
+          "path": [
+            [
+              113.65,
+              29.87
+            ],
+            [
+              113.18,
+              29.48
+            ],
+            [
+              112.76,
+              29.59
+            ],
+            [
+              112.41,
+              29.96
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.2,
+          "endRatio": 0.82,
+          "width": 1
+        }
+      ],
+      "frontlines": [],
+      "encirclements": [],
+      "controlChanges": [],
+      "annotations": [
+        {
+          "coord": [
+            112.9,
+            30.14
+          ],
+          "text": "泥泞古道",
+          "type": "note"
+        }
+      ],
+      "camera": {
+        "center": [
+          112.92,
+          29.915
+        ],
+        "zoom": 8.3,
+        "bounds": [
+          [
+            111.9856,
+            29.3147
+          ],
+          [
+            113.8544,
+            30.5153
+          ]
+        ]
+      },
+      "commentary": [
+        {
+          "at": 0,
+          "text": "曹军离开乌林，取道华容向西撤，雨后泥泞拖慢了行军。",
+          "locations": [
+            "loc-7"
+          ]
+        },
+        {
+          "at": 0.32,
+          "text": "孙刘联军沿江水陆并进，一路追赶曹军到南郡。",
+          "locations": []
+        },
+        {
+          "at": 0.65,
+          "text": "曹操留下曹仁守江陵，自己率部北还，荆州争夺仍在继续。",
+          "locations": [
+            "loc-3"
+          ]
+        }
+      ]
+    }
+  ],
+  "dynastyId": "three-kingdoms",
+  "defaultOverlay": {
+    "showRailways": false,
+    "showModernBorders": false
+  },
+  "overviewCamera": {
+    "center": [
+      113.14,
+      31.19
+    ],
+    "zoom": 6.22,
+    "bounds": [
+      [
+        110.81089,
+        28.6922
+      ],
+      [
+        115.46911,
+        33.6878
+      ]
+    ]
+  }
+}

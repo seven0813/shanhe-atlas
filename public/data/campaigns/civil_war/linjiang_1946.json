@@ -1,0 +1,1375 @@
+{
+  "category": "civil_war",
+  "id": "linjiang_1946",
+  "title": "三下江南、四保临江",
+  "subtitle": "松花江以南的攻势与南满防御",
+  "dateRange": "1946.12 – 1947.04.03",
+  "locationCoord": [
+    126.915,
+    41.811
+  ],
+  "summary": "国民党军企图先夺取临江周围的南满根据地，再集中兵力向北。东北民主联军在南满坚持作战，北满主力三次渡过松花江南下，迫使对方在两地间调兵。",
+  "outcome": "临江根据地保存下来。国民党军先南后北的计划受挫，东北民主联军获得在春夏之交组织更大规模攻势的条件。",
+  "factions": {
+    "r": {
+      "name": "东北民主联军",
+      "shortName": "民主联军",
+      "commanders": [
+        "林彪",
+        "陈云",
+        "萧劲光"
+      ],
+      "initialStrength": "北满各纵队、南满第三和第四纵队等",
+      "color": "#E11D48"
+    },
+    "b": {
+      "name": "国民党军",
+      "shortName": "国民党军",
+      "commanders": [
+        "杜聿明",
+        "郑洞国"
+      ],
+      "initialStrength": "新一军、新六军等部",
+      "color": "#2563EB"
+    }
+  },
+  "keyLocations": [
+    {
+      "id": "loc-1",
+      "name": "临江",
+      "coord": [
+        126.915,
+        41.811
+      ],
+      "importance": "major",
+      "initialController": "r"
+    },
+    {
+      "id": "loc-2",
+      "name": "通化",
+      "coord": [
+        125.94,
+        41.728
+      ],
+      "importance": "major",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-3",
+      "name": "桓仁",
+      "coord": [
+        125.36,
+        41.27
+      ],
+      "importance": "minor",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-4",
+      "name": "辑安",
+      "coord": [
+        126.19,
+        41.125
+      ],
+      "importance": "major",
+      "initialController": "b",
+      "modernNote": "今吉林集安"
+    },
+    {
+      "id": "loc-5",
+      "name": "宽甸",
+      "coord": [
+        124.782,
+        40.73
+      ],
+      "importance": "minor",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-6",
+      "name": "三源浦",
+      "coord": [
+        125.752,
+        42.05
+      ],
+      "importance": "major",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-7",
+      "name": "高丽城子",
+      "coord": [
+        125.984,
+        41.947
+      ],
+      "importance": "minor",
+      "initialController": "b",
+      "modernNote": "今吉林通化县光华镇一带"
+    },
+    {
+      "id": "loc-8",
+      "name": "柳河",
+      "coord": [
+        125.744,
+        42.282
+      ],
+      "importance": "major",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-9",
+      "name": "红石镇",
+      "coord": [
+        125.678,
+        41.983
+      ],
+      "importance": "major",
+      "initialController": "b",
+      "modernNote": "今吉林柳河县红石镇"
+    },
+    {
+      "id": "loc-10",
+      "name": "长春",
+      "coord": [
+        125.324,
+        43.887
+      ],
+      "importance": "major",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-11",
+      "name": "德惠",
+      "coord": [
+        125.705,
+        44.536
+      ],
+      "importance": "major",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-12",
+      "name": "九台",
+      "coord": [
+        125.834,
+        44.143
+      ],
+      "importance": "minor",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-13",
+      "name": "农安",
+      "coord": [
+        125.184,
+        44.434
+      ],
+      "importance": "minor",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-14",
+      "name": "城子街",
+      "coord": [
+        126.0,
+        44.363
+      ],
+      "importance": "major",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-15",
+      "name": "其塔木",
+      "coord": [
+        126.334,
+        44.367
+      ],
+      "importance": "minor",
+      "initialController": "b"
+    },
+    {
+      "id": "loc-16",
+      "name": "松花江镇",
+      "coord": [
+        125.947,
+        44.69
+      ],
+      "importance": "minor",
+      "initialController": "b",
+      "modernNote": "松花江南岸铁路附近"
+    }
+  ],
+  "phases": [
+    {
+      "id": "phase-1",
+      "index": 1,
+      "title": "南满坚持，一保临江",
+      "dateLabel": "1946 年 12 月至 1947 年 1 月",
+      "narrative": "国民党军企图挤压鸭绿江边的南满根据地。第三纵队留在内线反击，第四纵队向外线转移，破坏后方交通，迫使部分进攻部队回调。",
+      "highlights": [
+        "第三纵队固守内线",
+        "第四纵队深入铁路沿线敌后"
+      ],
+      "durationMs": 16800,
+      "movements": [
+        {
+          "id": "m-1-1",
+          "factionId": "b",
+          "unitLabel": "南满进攻部队",
+          "type": "advance",
+          "path": [
+            [
+              125.94,
+              41.728
+            ],
+            [
+              126.207,
+              41.811
+            ],
+            [
+              126.51,
+              41.881
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.0,
+          "endRatio": 0.45,
+          "width": 3
+        },
+        {
+          "id": "m-1-2",
+          "factionId": "r",
+          "unitLabel": "第三纵队",
+          "type": "advance",
+          "path": [
+            [
+              126.915,
+              41.811
+            ],
+            [
+              126.532,
+              41.629
+            ],
+            [
+              126.211,
+              41.451
+            ],
+            [
+              126.072,
+              41.434
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.22,
+          "endRatio": 0.71,
+          "width": 2
+        },
+        {
+          "id": "m-1-3",
+          "factionId": "r",
+          "unitLabel": "第四纵队",
+          "type": "flank",
+          "path": [
+            [
+              126.265,
+              41.591
+            ],
+            [
+              125.991,
+              41.45
+            ],
+            [
+              125.551,
+              41.417
+            ],
+            [
+              125.164,
+              41.13
+            ],
+            [
+              124.478,
+              40.929
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.38,
+          "endRatio": 0.94,
+          "width": 2
+        },
+        {
+          "id": "m-1-4",
+          "factionId": "b",
+          "unitLabel": "回援部队",
+          "type": "retreat",
+          "path": [
+            [
+              126.46,
+              41.875
+            ],
+            [
+              126.15,
+              41.803
+            ],
+            [
+              125.94,
+              41.728
+            ]
+          ],
+          "smooth": false,
+          "startRatio": 0.73,
+          "endRatio": 0.97,
+          "width": 1
+        }
+      ],
+      "frontlines": [
+        {
+          "id": "f-1-1",
+          "factionId": "r",
+          "label": "临江西侧防区",
+          "line": [
+            [
+              126.57,
+              41.733
+            ],
+            [
+              126.649,
+              41.875
+            ],
+            [
+              126.66,
+              41.989
+            ]
+          ],
+          "style": "defense"
+        }
+      ],
+      "encirclements": [],
+      "controlChanges": [],
+      "annotations": [],
+      "camera": {
+        "center": [
+          125.6965,
+          41.459
+        ],
+        "zoom": 7.66,
+        "bounds": [
+          [
+            124.13682,
+            40.7276
+          ],
+          [
+            127.25618,
+            42.1904
+          ]
+        ]
+      },
+      "commentary": [
+        {
+          "at": 0,
+          "text": "国民党军由通化等地进逼临江，试图压缩南满根据地。",
+          "locations": [
+            "loc-2",
+            "loc-1"
+          ]
+        },
+        {
+          "at": 0.32,
+          "text": "第三纵队在通化与辑安之间反击，牵制正面兵力。",
+          "locations": [
+            "loc-2",
+            "loc-4"
+          ]
+        },
+        {
+          "at": 0.65,
+          "text": "第四纵队向桓仁以西的敌后转移，临江压力减轻。",
+          "locations": [
+            "loc-3",
+            "loc-1"
+          ]
+        }
+      ],
+      "situation": [
+        {
+          "at": 0,
+          "date": "1946 年 12 月至 1947 年 1 月",
+          "caption": "国民党军向鸭绿江边的根据地进攻。"
+        },
+        {
+          "at": 0.73,
+          "date": "1946 年 12 月至 1947 年 1 月",
+          "caption": "第四纵队深入敌后，牵动对方回援。"
+        }
+      ]
+    },
+    {
+      "id": "phase-2",
+      "index": 2,
+      "title": "北满主力一渡松花江",
+      "dateLabel": "1947 年 1 月上中旬",
+      "narrative": "几乎同时，北满部队利用封冻的松花江向南出击，打击长春以北分散的据点。国民党军从南满调兵北援，顾此失彼。",
+      "highlights": [
+        "江南指松花江以南",
+        "跨江作战支援南满"
+      ],
+      "durationMs": 16800,
+      "movements": [
+        {
+          "id": "m-2-1",
+          "factionId": "r",
+          "unitLabel": "北满东路",
+          "type": "advance",
+          "path": [
+            [
+              126.45,
+              44.822
+            ],
+            [
+              126.364,
+              44.619
+            ],
+            [
+              126.334,
+              44.367
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.0,
+          "endRatio": 0.53,
+          "width": 3
+        },
+        {
+          "id": "m-2-2",
+          "factionId": "r",
+          "unitLabel": "交通破袭部队",
+          "type": "flank",
+          "path": [
+            [
+              125.819,
+              44.911
+            ],
+            [
+              125.615,
+              44.65
+            ],
+            [
+              125.49,
+              44.369
+            ],
+            [
+              125.534,
+              44.184
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.16,
+          "endRatio": 0.7,
+          "width": 2
+        },
+        {
+          "id": "m-2-3",
+          "factionId": "b",
+          "unitLabel": "北援部队",
+          "type": "advance",
+          "path": [
+            [
+              125.324,
+              43.887
+            ],
+            [
+              125.521,
+              44.12
+            ],
+            [
+              125.705,
+              44.536
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.6,
+          "endRatio": 0.95,
+          "width": 2
+        }
+      ],
+      "frontlines": [],
+      "encirclements": [],
+      "controlChanges": [
+        {
+          "locationId": "loc-15",
+          "newController": "r",
+          "triggerAtRatio": 0.59,
+          "eventNote": "民主联军攻克其塔木据点"
+        }
+      ],
+      "annotations": [],
+      "camera": {
+        "center": [
+          125.817,
+          44.399
+        ],
+        "zoom": 7.78,
+        "bounds": [
+          [
+            125.00676,
+            43.69244
+          ],
+          [
+            126.62724,
+            45.10556
+          ]
+        ]
+      },
+      "commentary": [
+        {
+          "at": 0,
+          "text": "镜头转到长春以北，北满主力踏过冰封的松花江。",
+          "locations": [
+            "loc-10"
+          ]
+        },
+        {
+          "at": 0.32,
+          "text": "部队进至德惠以东，在其塔木等地攻击分散据点。",
+          "locations": [
+            "loc-11",
+            "loc-15"
+          ]
+        },
+        {
+          "at": 0.65,
+          "text": "另一路威胁九台和农安之间的交通，迫使国民党军北援。",
+          "locations": [
+            "loc-12",
+            "loc-13"
+          ]
+        }
+      ],
+      "situation": [
+        {
+          "at": 0,
+          "date": "1947 年 1 月上中旬",
+          "caption": "北满主力利用江面封冻向南出击。"
+        },
+        {
+          "at": 0.59,
+          "date": "1947 年 1 月上中旬",
+          "caption": "其塔木被攻克，国民党军调兵北援。"
+        }
+      ]
+    },
+    {
+      "id": "phase-3",
+      "index": 3,
+      "title": "高丽城子与三源浦",
+      "dateLabel": "1947 年 1 月下旬至 2 月下旬",
+      "narrative": "国民党军再攻临江。南满部队在高丽城子集中兵力，接着攻克三源浦。第三次进攻开始后，民主联军转击侧翼，收复柳河、辑安等地。",
+      "highlights": [
+        "二保临江时集中打击孤军",
+        "三保临江时从侧翼反击"
+      ],
+      "durationMs": 16800,
+      "movements": [
+        {
+          "id": "m-3-1",
+          "factionId": "b",
+          "unitLabel": "深入部队",
+          "type": "advance",
+          "path": [
+            [
+              125.94,
+              41.728
+            ],
+            [
+              125.993,
+              41.835
+            ],
+            [
+              125.984,
+              41.947
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.0,
+          "endRatio": 0.29,
+          "width": 2
+        },
+        {
+          "id": "m-3-2",
+          "factionId": "r",
+          "unitLabel": "第三纵队",
+          "type": "flank",
+          "path": [
+            [
+              126.33,
+              42.076
+            ],
+            [
+              126.155,
+              41.958
+            ],
+            [
+              125.984,
+              41.947
+            ],
+            [
+              125.752,
+              42.05
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.18,
+          "endRatio": 0.61,
+          "width": 2
+        },
+        {
+          "id": "m-3-3",
+          "factionId": "r",
+          "unitLabel": "北侧反击部队",
+          "type": "advance",
+          "path": [
+            [
+              126.13,
+              42.241
+            ],
+            [
+              125.917,
+              42.305
+            ],
+            [
+              125.744,
+              42.282
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.64,
+          "endRatio": 0.94,
+          "width": 2
+        },
+        {
+          "id": "m-3-4",
+          "factionId": "r",
+          "unitLabel": "南侧反击部队",
+          "type": "flank",
+          "path": [
+            [
+              126.469,
+              41.501
+            ],
+            [
+              126.183,
+              41.322
+            ],
+            [
+              126.19,
+              41.125
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.66,
+          "endRatio": 0.96,
+          "width": 1
+        }
+      ],
+      "frontlines": [],
+      "encirclements": [],
+      "controlChanges": [
+        {
+          "locationId": "loc-7",
+          "newController": "r",
+          "triggerAtRatio": 0.44,
+          "eventNote": "高丽城子反击得手"
+        },
+        {
+          "locationId": "loc-6",
+          "newController": "r",
+          "triggerAtRatio": 0.61,
+          "eventNote": "民主联军攻克三源浦"
+        },
+        {
+          "locationId": "loc-8",
+          "newController": "r",
+          "triggerAtRatio": 0.94,
+          "eventNote": "收复柳河"
+        },
+        {
+          "locationId": "loc-4",
+          "newController": "r",
+          "triggerAtRatio": 0.96,
+          "eventNote": "收复辑安"
+        }
+      ],
+      "annotations": [],
+      "camera": {
+        "center": [
+          126.3295,
+          41.715
+        ],
+        "zoom": 7.64,
+        "bounds": [
+          [
+            125.45944,
+            40.9008
+          ],
+          [
+            127.19956,
+            42.5292
+          ]
+        ]
+      },
+      "commentary": [
+        {
+          "at": 0,
+          "text": "第二次进攻中，南满部队反击深入高丽城子的国民党军。",
+          "locations": [
+            "loc-7"
+          ]
+        },
+        {
+          "at": 0.32,
+          "text": "民主联军接着攻克三源浦，临江方向的进攻受挫。",
+          "locations": [
+            "loc-6",
+            "loc-1"
+          ]
+        },
+        {
+          "at": 0.65,
+          "text": "二月中旬，国民党军第三次来攻。民主联军反击，收复柳河、辑安等地。",
+          "locations": [
+            "loc-8",
+            "loc-4"
+          ]
+        }
+      ],
+      "situation": [
+        {
+          "at": 0,
+          "date": "1947 年 1 月下旬至 2 月下旬",
+          "caption": "南满部队在高丽城子等地反击。"
+        },
+        {
+          "at": 0.61,
+          "date": "1947 年 1 月下旬至 2 月下旬",
+          "caption": "三源浦被攻克，战斗转向两翼。"
+        }
+      ]
+    },
+    {
+      "id": "phase-4",
+      "index": 4,
+      "title": "再渡、三渡松花江",
+      "dateLabel": "1947 年 2 月下旬至 3 月中旬",
+      "narrative": "北满主力第二次南下，攻击城子街、围攻德惠。德惠未克，部队退至松花江附近休整。国民党军循铁路北进，民主联军随即第三次南下反击。",
+      "highlights": [
+        "围攻德惠未能克城",
+        "铁路沿线攻守转换"
+      ],
+      "durationMs": 16800,
+      "movements": [
+        {
+          "id": "m-4-1",
+          "factionId": "r",
+          "unitLabel": "二下江南",
+          "type": "advance",
+          "path": [
+            [
+              126.199,
+              44.79
+            ],
+            [
+              126.132,
+              44.545
+            ],
+            [
+              126.0,
+              44.363
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.0,
+          "endRatio": 0.25,
+          "width": 2
+        },
+        {
+          "id": "m-4-2",
+          "factionId": "r",
+          "unitLabel": "德惠攻城部队",
+          "type": "flank",
+          "path": [
+            [
+              125.497,
+              44.72
+            ],
+            [
+              125.594,
+              44.561
+            ],
+            [
+              125.705,
+              44.536
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.15,
+          "endRatio": 0.4,
+          "width": 2
+        },
+        {
+          "id": "m-4-3",
+          "factionId": "r",
+          "unitLabel": "北撤休整部队",
+          "type": "retreat",
+          "path": [
+            [
+              125.705,
+              44.536
+            ],
+            [
+              125.837,
+              44.642
+            ],
+            [
+              125.965,
+              44.79
+            ]
+          ],
+          "smooth": false,
+          "startRatio": 0.38,
+          "endRatio": 0.55,
+          "width": 1
+        },
+        {
+          "id": "m-4-4",
+          "factionId": "b",
+          "unitLabel": "北进部队",
+          "type": "advance",
+          "path": [
+            [
+              125.324,
+              43.887
+            ],
+            [
+              125.532,
+              44.291
+            ],
+            [
+              125.705,
+              44.536
+            ],
+            [
+              125.947,
+              44.69
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.42,
+          "endRatio": 0.69,
+          "width": 2
+        },
+        {
+          "id": "m-4-5",
+          "factionId": "r",
+          "unitLabel": "三下江南",
+          "type": "advance",
+          "path": [
+            [
+              125.98,
+              44.901
+            ],
+            [
+              125.947,
+              44.69
+            ],
+            [
+              125.829,
+              44.499
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.65,
+          "endRatio": 0.93,
+          "width": 3
+        },
+        {
+          "id": "m-4-6",
+          "factionId": "b",
+          "unitLabel": "南撤部队",
+          "type": "retreat",
+          "path": [
+            [
+              125.864,
+              44.606
+            ],
+            [
+              125.774,
+              44.479
+            ],
+            [
+              125.635,
+              44.291
+            ]
+          ],
+          "smooth": false,
+          "startRatio": 0.8,
+          "endRatio": 0.99,
+          "width": 1
+        }
+      ],
+      "frontlines": [],
+      "encirclements": [],
+      "controlChanges": [
+        {
+          "locationId": "loc-14",
+          "newController": "r",
+          "triggerAtRatio": 0.28,
+          "eventNote": "城子街据点被攻克"
+        }
+      ],
+      "annotations": [
+        {
+          "coord": [
+            125.705,
+            44.536
+          ],
+          "text": "攻城未克",
+          "type": "battle"
+        }
+      ],
+      "camera": {
+        "center": [
+          125.7615,
+          44.394
+        ],
+        "zoom": 7.8,
+        "bounds": [
+          [
+            124.98044,
+            43.69434
+          ],
+          [
+            126.54256,
+            45.09366
+          ]
+        ]
+      },
+      "commentary": [
+        {
+          "at": 0,
+          "text": "北满主力第二次渡江，在城子街攻击国民党军据点。",
+          "locations": [
+            "loc-14"
+          ]
+        },
+        {
+          "at": 0.32,
+          "text": "德惠久攻未克，部队北撤。国民党军从长春方向跟进。",
+          "locations": [
+            "loc-11",
+            "loc-10"
+          ]
+        },
+        {
+          "at": 0.65,
+          "text": "三月八日，民主联军第三次南下，在德惠周围追击退军。",
+          "locations": [
+            "loc-11"
+          ]
+        }
+      ],
+      "situation": [
+        {
+          "at": 0,
+          "date": "1947 年 2 月下旬至 3 月中旬",
+          "caption": "北满主力再渡松花江，向德惠推进。"
+        },
+        {
+          "at": 0.65,
+          "date": "1947 年 2 月下旬至 3 月中旬",
+          "caption": "德惠未克，民主联军转而反击追兵。"
+        }
+      ]
+    },
+    {
+      "id": "phase-5",
+      "index": 5,
+      "title": "红石镇合围，四保临江",
+      "dateLabel": "1947 年 3 月下旬至 4 月 3 日",
+      "narrative": "第四次进攻时，南满部队牵制两翼，把国民党军中路引向三源浦西南的红石镇。第三纵队主力与第四纵队一部合击，取得柳南大捷。",
+      "highlights": [
+        "集中兵力攻击中路",
+        "柳南作战结束第四次临江保卫战"
+      ],
+      "durationMs": 16800,
+      "movements": [
+        {
+          "id": "m-5-1",
+          "factionId": "b",
+          "unitLabel": "国民党军中路",
+          "type": "advance",
+          "path": [
+            [
+              125.543,
+              41.864
+            ],
+            [
+              125.595,
+              41.93
+            ],
+            [
+              125.678,
+              41.983
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.0,
+          "endRatio": 0.55,
+          "width": 3
+        },
+        {
+          "id": "m-5-2",
+          "factionId": "r",
+          "unitLabel": "诱敌部队",
+          "type": "retreat",
+          "path": [
+            [
+              125.601,
+              41.936
+            ],
+            [
+              125.678,
+              41.983
+            ],
+            [
+              125.734,
+              42.012
+            ]
+          ],
+          "smooth": false,
+          "startRatio": 0.19,
+          "endRatio": 0.48,
+          "width": 1
+        },
+        {
+          "id": "m-5-3",
+          "factionId": "r",
+          "unitLabel": "第三纵队主力",
+          "type": "flank",
+          "path": [
+            [
+              125.783,
+              42.063
+            ],
+            [
+              125.706,
+              42.041
+            ],
+            [
+              125.657,
+              42.019
+            ],
+            [
+              125.678,
+              41.983
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.48,
+          "endRatio": 0.89,
+          "width": 2
+        },
+        {
+          "id": "m-5-4",
+          "factionId": "r",
+          "unitLabel": "第四纵队一部",
+          "type": "flank",
+          "path": [
+            [
+              125.817,
+              41.949
+            ],
+            [
+              125.746,
+              41.933
+            ],
+            [
+              125.701,
+              41.946
+            ],
+            [
+              125.678,
+              41.983
+            ]
+          ],
+          "smooth": true,
+          "startRatio": 0.51,
+          "endRatio": 0.93,
+          "width": 2
+        }
+      ],
+      "frontlines": [],
+      "encirclements": [
+        {
+          "id": "e-5-1",
+          "attackerFactionId": "r",
+          "trappedFactionId": "b",
+          "label": "柳南合击",
+          "center": [
+            125.678,
+            41.983
+          ],
+          "polygon": [
+            [
+              125.72449,
+              41.983
+            ],
+            [
+              125.72469,
+              41.98832
+            ],
+            [
+              125.72287,
+              41.9935
+            ],
+            [
+              125.71954,
+              41.99824
+            ],
+            [
+              125.71528,
+              42.0025
+            ],
+            [
+              125.71043,
+              42.00635
+            ],
+            [
+              125.70494,
+              42.0097
+            ],
+            [
+              125.69871,
+              42.01227
+            ],
+            [
+              125.69187,
+              42.01374
+            ],
+            [
+              125.68483,
+              42.01404
+            ],
+            [
+              125.678,
+              42.01346
+            ],
+            [
+              125.6715,
+              42.01254
+            ],
+            [
+              125.66504,
+              42.01171
+            ],
+            [
+              125.65824,
+              42.01092
+            ],
+            [
+              125.65106,
+              42.0097
+            ],
+            [
+              125.64409,
+              42.00742
+            ],
+            [
+              125.63832,
+              42.00376
+            ],
+            [
+              125.63459,
+              41.99892
+            ],
+            [
+              125.63313,
+              41.9935
+            ],
+            [
+              125.63338,
+              41.98809
+            ],
+            [
+              125.63448,
+              41.983
+            ],
+            [
+              125.6358,
+              41.97819
+            ],
+            [
+              125.63728,
+              41.97347
+            ],
+            [
+              125.63935,
+              41.96882
+            ],
+            [
+              125.64247,
+              41.96441
+            ],
+            [
+              125.64679,
+              41.96053
+            ],
+            [
+              125.65204,
+              41.95727
+            ],
+            [
+              125.65786,
+              41.95453
+            ],
+            [
+              125.66406,
+              41.95212
+            ],
+            [
+              125.67075,
+              41.95003
+            ],
+            [
+              125.678,
+              41.94866
+            ],
+            [
+              125.68558,
+              41.94854
+            ],
+            [
+              125.69286,
+              41.95008
+            ],
+            [
+              125.6991,
+              41.95319
+            ],
+            [
+              125.70396,
+              41.95727
+            ],
+            [
+              125.70773,
+              41.9616
+            ],
+            [
+              125.71113,
+              41.96567
+            ],
+            [
+              125.71478,
+              41.96951
+            ],
+            [
+              125.71872,
+              41.97347
+            ],
+            [
+              125.72227,
+              41.97795
+            ],
+            [
+              125.72449,
+              41.983
+            ]
+          ],
+          "appearAtRatio": 0.63
+        }
+      ],
+      "controlChanges": [
+        {
+          "locationId": "loc-9",
+          "newController": "r",
+          "triggerAtRatio": 0.94,
+          "eventNote": "柳南作战结束，临江根据地得以保全"
+        }
+      ],
+      "annotations": [],
+      "camera": {
+        "center": [
+          125.68,
+          41.9635
+        ],
+        "zoom": 10.21,
+        "bounds": [
+          [
+            125.50464,
+            41.82619
+          ],
+          [
+            125.85536,
+            42.10081
+          ]
+        ]
+      },
+      "commentary": [
+        {
+          "at": 0,
+          "text": "南满战场上，国民党军再次向三源浦附近推进。",
+          "locations": [
+            "loc-6"
+          ]
+        },
+        {
+          "at": 0.32,
+          "text": "民主联军以小部队诱敌，主力在红石镇两侧隐蔽待机。",
+          "locations": [
+            "loc-9"
+          ]
+        },
+        {
+          "at": 0.65,
+          "text": "四月三日，两翼在红石镇合击，第四次进攻受挫。",
+          "locations": [
+            "loc-9"
+          ]
+        }
+      ],
+      "situation": [
+        {
+          "at": 0,
+          "date": "1947 年 3 月下旬至 4 月 3 日",
+          "caption": "国民党军第四次进攻临江根据地。"
+        },
+        {
+          "at": 0.63,
+          "date": "1947 年 3 月下旬至 4 月 3 日",
+          "caption": "南满两支部队在红石镇合击中路。"
+        }
+      ]
+    }
+  ],
+  "dynastyId": "prc-modern",
+  "defaultOverlay": {
+    "showRailways": true,
+    "showModernBorders": false
+  },
+  "persistTrail": true,
+  "overviewCamera": {
+    "center": [
+      125.6965,
+      42.8205
+    ],
+    "zoom": 5.79,
+    "bounds": [
+      [
+        122.55913,
+        39.93561
+      ],
+      [
+        128.83387,
+        45.70539
+      ]
+    ]
+  }
+}

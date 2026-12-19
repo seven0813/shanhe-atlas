@@ -1,0 +1,14 @@
+node_modules/
+dist/
+*.tsbuildinfo
+.DS_Store
+.env
+.env.*
+*.log
+.venv/
+__pycache__/
+*.pyc
+# Local reference coordinates supplied by the user
+public/data/modern/town-points.json
+# Local design notes
+docs/原始设计文档.txt
