@@ -6,6 +6,14 @@
 - **战役推演**　跟着地图和逐句讲解看 34 场战事。点击一句话暂停看图，还能沿长征路线查看海拔。
 - **当代中国**　从省市下钻到区县，查看省界、乡镇和交通。街道、道路与地点详图需联网。
 
+## 功能演示
+
+| 拖动卷帘，对比南宋与明朝 | 沿长征路线查看海拔变化 |
+| :---: | :---: |
+| [![左侧为 1142 年的南宋，右侧为 1424 年的明朝](docs/demo/dynasties.jpg)](docs/demo/dynasties.jpg) | [![红军长征推演，地图旁有战局讲解和行军海拔曲线](docs/demo/long-march.jpg)](docs/demo/long-march.jpg) |
+| **查看长安一带的历代地名** | **在今天的西安定位汉长安城** |
+| [![长安的历代地名、所属政权和相关战役](docs/demo/changan.jpg)](docs/demo/changan.jpg) | [![汉长安城未央宫遗址在今天的陕西省西安市未央区](docs/demo/xian.jpg)](docs/demo/xian.jpg) |
+
 ## 在电脑上运行
 
 先安装 [Node.js](https://nodejs.org/) 22.18 或更高版本，再在终端运行以下命令。
