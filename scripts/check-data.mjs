@@ -491,3 +491,4 @@ console.log('已校验 ' + names.length + ' 条分期地名和 ' + cueCount + ' 
 }
 
 await import('./check-historical.mjs')
+await import('./check-regions.mjs')

@@ -28,6 +28,11 @@
   margin-block: 4px 1px;
   color: var(--fg);
 }
+.layers .switches > button.region-example {
+  color: var(--accent);
+  font-size: 13px;
+  text-align: left;
+}
 .layers .switches:has(.history-option) {
   padding-bottom: 5px;
 }
@@ -40,6 +45,24 @@
 .history-option.wall i {
   border-color: #98411a;
   border-top-style: dotted;
+}
+.history-option.regions i,
+.map-key .region-key i {
+  width: 18px;
+  height: 0;
+  border: 0;
+  border-top: 2px solid #503961;
+  border-radius: 0;
+  box-shadow: 0 0 0 1px #fff3d8b8;
+}
+[data-theme='night'] :is(.history-option.regions, .map-key .region-key) i {
+  border-color: #dbc5ff;
+  box-shadow: 0 0 0 1px #18162dd4;
+}
+@media (max-width: 420px) {
+  .map-key:has(.region-key) .pass-key {
+    display: none;
+  }
 }
 .history-option.canal i {
   border-color: #006e61;

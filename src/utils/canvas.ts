@@ -121,6 +121,20 @@ function build(g: Geometry, round: boolean) {
   cache.set(g, obj)
   return obj
 }
+// Use the same world-space path as the fill, including detached islands and holes.
+export function clipTo(v: View, geometry: Geometry, paint: () => void) {
+  const { ctx, z, project } = v
+  const scale = 512 * 2 ** z
+  const [cx, cy] = project([0, 0])
+  ctx.save()
+  const screen = ctx.getTransform()
+  ctx.translate(cx - scale / 2, cy - scale / 2)
+  ctx.scale(scale, scale)
+  ctx.clip(build(geometry, false).path, 'evenodd')
+  ctx.setTransform(screen)
+  paint()
+  ctx.restore()
+}
 export function feature(
   v: View,
   g: Geometry,

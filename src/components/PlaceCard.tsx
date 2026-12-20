@@ -6,6 +6,8 @@ import { yearLabel } from '../types/dynasty'
 import { placeKinds } from '../utils/places'
 import { ChronicleButton, ChroniclePortal } from '../chronicle/Chronicle'
 import { referencePin } from '../chronicle/model'
+import { historicalRegion } from './TerritoryLayer'
+import { useHistoryLayers } from '../historical/model'
 
 export default function PlaceCard() {
   // The portal remains mounted when a search result or a region opens the timeline without a pin.
@@ -27,6 +29,7 @@ function CardContents() {
   const battle = useAtlas((s) => s.campaign)
   const spot = useModern((s) => s.spot)
   const province = useProvince((s) => s.selected)
+  const showRegions = useHistoryLayers((s) => s.regions)
   const place = today ? (spot?.historical ? saved?.pin : null) : pin
   const close = (
     <button
@@ -74,6 +77,7 @@ function CardContents() {
         ? placeKinds[place.kind]
         : ''
   const region = place.kind === 'region'
+  const division = !today && !site && showRegions && historicalRegion(place.coord)
   const aliases = place.kind || site ? '' : place.detail
   const uncertain = place.modernName && /争议|待考|推测/.test(place.modernName)
   const note = site
@@ -93,6 +97,7 @@ function CardContents() {
       {close}
       <div className="place-date">{[era, when, label].filter(Boolean).join(' · ')}</div>
       <b>{place.name}</b>
+      {division && <div className="old-names">图示政区 · {division}</div>}
       {reference && (
         <>
           <div className="old-names">图示点归属 · {reference.estimated}</div>

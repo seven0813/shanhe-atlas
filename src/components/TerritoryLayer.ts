@@ -2,6 +2,8 @@ import { applies, focusPlace } from '../utils/places'
 import { drawPlaces } from './PlaceLayer'
 import type { Coord } from '../types/map'
 import { mainIds, territoryAt } from '../historical/territory'
+import { regionAt, regionsFor } from '../historical/regions'
+import { drawRegionEdges, drawRegionNames } from '../historical/regionPaint'
 import { useHistoryLayers, routesAt } from '../historical/model'
 import { drawRoutes, drawRouteNames, upstream } from '../historical/paint'
 import { drawChanges } from './YearChanges'
@@ -70,6 +72,13 @@ export function hitTerritory(coord: Coord, right = false): PolityInfo | undefine
   if (f) return (current?.polities ?? d.polities).find((p) => p.id === f.properties.polityId)
 }
 
+export function historicalRegion(coord: Coord, right = false, polity = hitTerritory(coord, right)) {
+  if (!polity || !useHistoryLayers.getState().regions) return
+  const { current, index } = frame(right)
+  const d = atlas().data.dynasties[index]
+  return regionAt(regionsFor(d.id, current?.year ?? d.snapshotYear), polity.id, coord)
+}
+
 function highlight(id: string, right = false) {
   const s = atlas()
   if (right && s.second) {
@@ -136,6 +145,8 @@ export function renderAtlas(v: View, o: Overlays, right = false) {
   const d = data.dynasties[index]
   if (!d) return
   const settings = useHistoryLayers.getState()
+  const regions =
+    !campaign && settings.regions ? regionsFor(d.id, current?.year ?? d.snapshotYear) : undefined
   const focus = second && settings.mainOnly
   const ids = focus ? mainIds(d, current) : null
   const compareIds = focus ? mainIds(data.dynasties[atlas().compare], second?.current) : null
@@ -178,6 +189,8 @@ export function renderAtlas(v: View, o: Overlays, right = false) {
         night ? '#16161399' : '#fff0c984',
         night ? 3.2 : 3.6,
       )
+      const group = regions?.groups[p.id]
+      if (group) drawRegionEdges(v, f.geometry, group)
     }
     for (const f of geo.features) {
       const p = polity(f.properties.polityId)
@@ -253,6 +266,7 @@ export function renderAtlas(v: View, o: Overlays, right = false) {
             (p.role === 'primary' ? 37 : p.role === 'neighbor' ? 24 : 30) *
               (name.length > 5 ? 0.57 : name.length > 3 ? 0.8 : 1) *
               density *
+              (regions?.groups[p.id] ? 0.8 : 1) *
               clamp(1 + (z - 3.8) * 0.12, 0.8, 1.3),
             13,
             44,
@@ -357,6 +371,7 @@ export function renderAtlas(v: View, o: Overlays, right = false) {
           click: () => atlas().enter(id),
         })
       }
+    if (regions) drawRegionNames(v, geo, regions.groups, ids, selected)
     drawRouteNames(v, lines)
     if (l.names) {
       if (right && second) {

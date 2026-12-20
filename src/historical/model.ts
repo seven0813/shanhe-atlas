@@ -4,9 +4,10 @@ import type { FeatureCollection, MultiLineString } from 'geojson'
 import raw from './routes.geojson?raw'
 
 export type Topic = 'yellow' | 'canal' | 'wall'
-type Flag = Topic | 'mainOnly' | 'swipe'
+type Flag = Topic | 'mainOnly' | 'swipe' | 'regions'
 type Settings = Record<Flag, boolean> & { toggle: (flag: Flag) => void }
 export const useHistoryLayers = create<Settings>((set, get) => ({
+  regions: true,
   yellow: false,
   canal: false,
   wall: false,

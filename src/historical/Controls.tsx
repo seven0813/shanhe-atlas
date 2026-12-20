@@ -3,6 +3,7 @@ import { atlas, useAtlasStore as useAtlas } from '../store/useAtlasStore'
 import { yearLabel } from '../types/dynasty'
 import { useHistoryLayers, routesAt, type Topic } from './model'
 import { mainIds } from './territory'
+import { regionsFor } from './regions'
 import './historical.css'
 
 function FocusSwitch() {
@@ -82,8 +83,18 @@ const topics: [Topic, string, string][] = [
 
 export function HistoricalLayers() {
   const year = useAtlas((s) => s.current?.year ?? s.data.dynasties[s.index].snapshotYear)
+  const dynasty = useAtlas((s) => s.data.dynasties[s.index])
+  const other = useAtlas((s) => s.second && s.data.dynasties[s.compare])
+  const otherYear = useAtlas((s) => s.second?.current?.year)
   const compare = useAtlas((s) => s.compare >= 0)
   const settings = useHistoryLayers()
+  const sheet = regionsFor(dynasty.id, year)
+  const example = !sheet && regionsFor(dynasty.id, dynasty.snapshotYear)
+  const here = sheet?.title ?? '本期未绘省级分区'
+  const there =
+    other &&
+    settings.swipe &&
+    (regionsFor(other.id, otherYear ?? other.snapshotYear)?.title ?? '本期未绘省级分区')
   const slices = routesAt(year)
   return (
     <>
@@ -91,6 +102,39 @@ export function HistoricalLayers() {
       <div className="history-heading">
         历史专题 <small>随年份切换 · 示意</small>
       </div>
+      <button
+        className="history-option regions"
+        role="switch"
+        aria-checked={settings.regions}
+        aria-label="历史一级政区"
+        onClick={() => settings.toggle('regions')}
+      >
+        <div>
+          <i />
+          历史一级政区
+          <small>{there ? '左 · ' + here : here}</small>
+          {there && <small>右 · {there}</small>}
+          {settings.regions && (
+            <small className="route-info">
+              {sheet || there
+                ? '只标州、道、路、行省等大区，界线仅供示意。'
+                : '切换到有资料的年份后自动显示。'}
+            </small>
+          )}
+        </div>
+        <span>{settings.regions && <Check size={11} />}</span>
+      </button>
+      {example && settings.regions && (
+        <button
+          className="region-example"
+          onClick={() => {
+            const index = dynasty.epochs?.findIndex((e) => e.year === dynasty.snapshotYear)
+            if (index != null && index >= 0) atlas().seekYear(index)
+          }}
+        >
+          查看{yearLabel(dynasty.snapshotYear)} · {example.title}
+        </button>
+      )}
       {topics.map(([key, title, hint]) => {
         const line = slices.find((f) => f.properties.topic === key)
         const detail = line?.properties.name ?? '本期无图 · ' + hint

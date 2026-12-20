@@ -1,6 +1,27 @@
 import { useState } from 'react'
 import { Crosshair, Minus, Plus, Undo2, Copy, Trash, Star, Swords } from 'lucide-react'
 import { atlas, useAtlasStore as useAtlas } from '../store/useAtlasStore'
+import { useHistoryLayers } from '../historical/model'
+import { regionsFor } from '../historical/regions'
+
+function RegionKey() {
+  const enabled = useHistoryLayers((s) => s.regions)
+  const swipe = useHistoryLayers((s) => s.swipe)
+  const active = useAtlas((s) => {
+    const d = s.data.dynasties[s.index],
+      other = s.second && s.data.dynasties[s.compare]
+    return !!(
+      (d && regionsFor(d.id, s.current?.year ?? d.snapshotYear)) ||
+      (swipe && other && regionsFor(other.id, s.second?.current?.year ?? other.snapshotYear))
+    )
+  })
+  return enabled && active ? (
+    <span className="region-key">
+      <i />
+      政区示意
+    </span>
+  ) : null
+}
 function Compass() {
   return (
     <svg viewBox="-44 -51 88 95" className="compass" fill="none" stroke="currentColor">
@@ -102,6 +123,7 @@ export default function MapTools() {
             ))
           ) : (
             <>
+              <RegionKey />
               {l.capitals && (
                 <span>
                   <Star size={12} fill="currentColor" />

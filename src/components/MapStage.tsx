@@ -7,7 +7,13 @@ import { useModern, modern, fitModern, clearSpot, mapCenter } from '../modern/mo
 import { useEffect, useRef } from 'react'
 import { atlas, useAtlasStore } from '../store/useAtlasStore'
 import { createHost } from '../utils/mapHost'
-import { renderAtlas, pickTerritory, hitTerritory, type Overlays } from './TerritoryLayer'
+import {
+  renderAtlas,
+  pickTerritory,
+  hitTerritory,
+  historicalRegion,
+  type Overlays,
+} from './TerritoryLayer'
 import { YearTransition } from './YearChanges'
 import { renderBattle } from './CampaignEngine'
 import { overlay } from '../utils/dataLoader'
@@ -194,7 +200,13 @@ export default function MapStage() {
         draw()
     })
     const sub = useAtlasStore.subscribe((s, b) => {
-      if (s.phase !== b.phase || s.campaign !== b.campaign || s.modern !== b.modern) {
+      if (
+        s.phase !== b.phase ||
+        s.campaign !== b.campaign ||
+        s.modern !== b.modern ||
+        s.geo !== b.geo ||
+        s.second !== b.second
+      ) {
         hoverRoute = undefined
         trackProvince()
         tip.hidden = true
@@ -279,14 +291,15 @@ export default function MapStage() {
         if (e.buttons) return
         if (atlas().modern && e.pointerType !== 'touch') trackProvince([x, y])
         hover(h?.routeId)
-        el.style.cursor = atlas().dev
-          ? 'crosshair'
-          : h || hitTerritory(pt, referenceSide(x))
-            ? 'pointer'
-            : 'grab'
-        tip.hidden = !h
-        if (h) {
-          tip.textContent = h.hint
+        const right = referenceSide(x)
+        const polity = h ? undefined : hitTerritory(pt, right)
+        const region = polity && historicalRegion(pt, right, polity)
+        el.style.cursor = atlas().dev ? 'crosshair' : h || polity ? 'pointer' : 'grab'
+        const hint =
+          h?.hint ?? (region && polity ? [polity.name, region, '政区示意'].join(' · ') : '')
+        tip.hidden = !hint
+        if (hint) {
+          tip.textContent = hint
           const edge =
             document.querySelector('.timeline, .mode-bar, .caption')?.getBoundingClientRect().top ??
             innerHeight
